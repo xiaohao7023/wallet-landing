@@ -26,7 +26,7 @@ def head(title, desc, path, img="/assets/app-icon.png", hreflang=""):
 <link rel="icon" href="/assets/app-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/style.css?v=5">
 </head>'''
 
 NAV = f'''<body id="main">
@@ -142,6 +142,7 @@ def page(path, title, desc, body, extra_head=""):
 
 # ================= HOME (7 locales) =================
 import i18n
+QR_CAP = {'en': 'Scan to open on your phone', 'zh-hans': '扫码，手机上直接打开', 'zh-hant': '掃碼，手機上直接開啟', 'ja': 'スキャンしてスマホで開く', 'de': 'Scannen, aufs Handy öffnen', 'fr': 'Scanner pour ouvrir sur le téléphone', 'es': 'Escanea y ábrelo en tu iPhone'}
 LOCS = ["en","zh-hans","zh-hant","ja","de","fr","es"]
 def shot(loc, n): return f"/assets/shots/{loc}/{n}.jpg"
 def nav_i18n(S, cur):
@@ -225,7 +226,10 @@ def home_html(loc):
 <div class="final grain">
 <h2>{S["final_h2"]}</h2>
 <p>{S["final_p"]}</p>
-<a class="btn" href="{S["store"]}">{S["nav_download"]}</a>
+<div class="cta-dl">
+  <a class="btn" href="{S["store"]}">{S["nav_download"]}</a>
+  <div class="qr"><img src="/assets/qr/{loc}.png" alt="QR"><span>{QR_CAP.get(loc,"")}</span></div>
+</div>
 </div></div></section>'''
 
 def home_page(loc):
