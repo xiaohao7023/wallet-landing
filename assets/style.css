@@ -140,3 +140,10 @@ ul.plain li::before{content:"\2713";position:absolute;left:0;color:var(--blue);f
 body{overflow-x:clip}
 .shotrow{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:560px){.brand span{display:none}.nav-links-m{gap:10px}.nav-links-m a{display:none}}
+
+.fcell{display:flex;flex-direction:column;gap:14px}
+.fcell .shot{max-width:240px}
+.grid.c3 .fcell .card{margin-top:0}
+.fcell .shot{max-width:210px;border-radius:22px;box-shadow:0 16px 34px rgba(15,17,88,.14)}
+.grid.c3{align-items:start}
+.hero-shot{max-width:340px;border-radius:28px}

@@ -26,7 +26,7 @@ def head(title, desc, path, img="/assets/app-icon.png", hreflang=""):
 <link rel="icon" href="/assets/app-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=2">
+<link rel="stylesheet" href="/assets/style.css?v=4">
 </head>'''
 
 NAV = f'''<body id="main">
@@ -161,8 +161,10 @@ def home_html(loc):
     alts = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}{("" if c=="en" else "/"+c)}/">' for c in LOCS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}/">'
     faq = "".join(f'<details><summary>{q}</summary><div class="a">{a.format(priv=PRIV)}</div></details>' for q, a in S["faq"])
-    s2 = "".join(f'<a class="card" href="{h}" style="color:inherit;text-decoration:none"><h3>{ti}</h3><p>{b}</p></a>'
-                 for (h, ti, b) in zip(["/features/passwords-and-ids/","/id-vault-app/","/subscription-tracker/"], [c[0] for c in S["s2_cards"]], [c[1] for c in S["s2_cards"]]))
+    _hrefs = ["/features/passwords-and-ids/","/id-vault-app/","/subscription-tracker/"]
+    _shots = ["2","3","5"]
+    s2 = "".join(f'<div class="fcell"><img class="shot" src="{shot(loc,_n)}" alt="{ti}"><a class="card" href="{h}" style="color:inherit;text-decoration:none"><h3>{ti}</h3><p>{bd}</p></a></div>'
+                 for h, _n, (ti, bd) in zip(_hrefs, _shots, S["s2_cards"]))
     s3 = "".join(f'<div class="card"><span class="ico">{ic}</span><h3>{ti}</h3><p>{b}</p></div>'
                  for ic, (ti, b) in zip(["&#128211;","&#128179;","&#128274;","&#128197;","&#128106;","&#128221;"], S["s3_cards"]))
     exp = "".join(card(h, ic, ti, b) for (h, ic), (ti, b) in zip(zip(["/features/expiry-reminders/","/subscription-tracker/","/family-document-organizer/"], ["&#9200;","&#128176;","&#128102;"]), S["exp_cards"]))
@@ -178,14 +180,13 @@ def home_html(loc):
 <ul>{bl}</ul>
 <div class="cta-row"><a class="btn" href="{S["store"]}">{S["nav_download"]}</a><span class="cta-note">{S["hero_note"]}</span></div>
 </div>
-<div><img class="shot" src="{shot(loc,3)}" alt="{S["hero_h1"]}"><div style="text-align:center;margin-top:8px"><span class="annot">{S["hero_annot"]}</span></div></div>
+<div><img class="shot hero-shot" src="{shot(loc,1)}" alt="{S["hero_h1"]}"><div style="text-align:center;margin-top:8px"><span class="annot">{S["hero_annot"]}</span></div></div>
 </div></section>
 
 <section><div class="wrap">
 <h2>{S["s2_h2"]}</h2>
 <p class="lede">{S["s2_lede"]}</p>
 <div class="grid c3">{s2}</div>
-<div class="shotrow"><img class="shot" src="{shot(loc,2)}" alt=""><img class="shot" src="{shot(loc,5)}" alt=""></div>
 </div></section>
 
 <section class="alt grain"><div class="wrap">
