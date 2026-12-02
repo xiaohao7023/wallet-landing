@@ -1,0 +1,549 @@
+# -*- coding: utf-8 -*-
+"""Generate Password & ID Wallet site (wallet.haoapps.tech), 1:1 structure replica of receipt-genie.com."""
+import os, json, textwrap
+BASE = "https://wallet.haoapps.tech"
+STORE = "https://apps.apple.com/app/id6793384013"
+MAIL = "mailto:huangxiaohao7023@icloud.com"
+PRIV = "https://password.haoapps.tech/privacy.html"
+TERMS = "https://password.haoapps.tech/terms.html"
+ROOT = os.path.dirname(os.path.abspath(__file__))
+
+def head(title, desc, path, img="/assets/app-icon.png"):
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{BASE}{path}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{BASE}{path}">
+<meta property="og:image" content="{BASE}{img}">
+<link rel="icon" href="/assets/app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>'''
+
+NAV = f'''<body id="main">
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Password &amp; ID Wallet app icon">Password &amp; ID Wallet</a>
+<nav class="nav-links"><a href="/features/">Features</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a></nav>
+<a class="btn small" href="{STORE}">Download</a>
+</div></header>'''
+
+def footer():
+    return f'''<footer><div class="wrap">
+<div class="f-grid">
+<div><div class="f-brand">Password &amp; ID Wallet</div>
+<p>A private vault app for iPhone and iPad. Keep your identity documents, passwords and subscriptions on your device. No account, no cloud, no ads.</p></div>
+<div><h2>Product</h2><ul>
+<li><a href="{STORE}">Download on the App Store</a></li>
+<li><a href="/docs/faq/">FAQ</a></li>
+<li><a href="/docs/">Documentation</a></li></ul></div>
+<div><h2>Features</h2><ul>
+<li><a href="/features/">All features</a></li>
+<li><a href="/features/offline-storage/">On-device storage</a></li>
+<li><a href="/features/face-id-lock/">Face ID lock</a></li>
+<li><a href="/features/expiry-reminders/">Expiry reminders</a></li>
+<li><a href="/features/encrypted-backup/">Encrypted backup</a></li>
+<li><a href="/features/passwords-and-ids/">Passwords and IDs together</a></li></ul></div>
+<div><h2>Solutions</h2><ul>
+<li><a href="/id-vault-app/">ID vault app</a></li>
+<li><a href="/document-vault-app/">Document vault</a></li>
+<li><a href="/subscription-tracker/">Subscription tracker</a></li>
+<li><a href="/family-document-organizer/">Family document organizer</a></li></ul></div>
+<div><h2>Resources</h2><ul>
+<li><a href="/blog/">Blog</a></li>
+<li><a href="{PRIV}">Privacy Policy</a></li>
+<li><a href="{TERMS}">Terms of Service</a></li>
+<li><a href="{MAIL}">Contact Support</a></li></ul></div>
+</div>
+<div class="f-bottom"><span>&copy; 2026 Xiaohao Huang</span><span>Everything stays on your device.</span></div>
+</div></footer>
+</body></html>'''
+
+def store_btn(label="Download on the App Store"):
+    return f'<a class="btn" href="{STORE}">{label}</a>'
+
+# ---------- phone mockups (pure CSS, from real app screenshots v3.2+) ----------
+def phone_docs():
+    return '''<div class="phone">
+<div class="bar"><span>9:41</span><span>&#9679;&#9679;&#9679; WiFi &#128267;</span></div>
+<div class="apphead"><div class="t"><img src="/assets/app-icon.png" alt="">Documents</div><div class="tools">&#128269; &#9881;</div></div>
+<div class="chips"><span class="chip on">All</span><span class="chip">Driver License</span><span class="chip">Passport &amp; Visa</span><span class="chip">State ID</span></div>
+<div class="list">
+<div class="item"><div class="nm">&#128211; Passport &nbsp;<span class="badge">Expires in 7 days</span><span class="thumb"></span></div>
+<div class="fld">&#128100; Owner: Me</div><div class="fld warn">&#128197; Document Validity: Jan 9, 2027</div>
+<div class="row"><span class="num">INT-DEMO-PASSPORT</span><span class="cp">Copy Number</span></div></div>
+<div class="item"><div class="nm">&#128179; State ID (Sample)<span class="thumb"></span></div>
+<div class="fld">&#128100; Owner: Me</div><div class="fld">&#128197; Document Validity: Oct 31, 2031</div>
+<div class="row"><span class="num">US-DEMO-ID-01</span><span class="cp">Copy Number</span></div></div>
+<div class="item"><div class="nm">&#128697; Driver License (Sample)<span class="thumb"></span></div>
+<div class="fld">&#128100; Owner: Spouse</div><div class="fld">&#128197; Document Validity: Dec 30, 2030</div>
+<div class="row"><span class="num">US-DEMO-LIC</span><span class="cp">Copy Number</span></div></div>
+</div>
+<div class="fab">+</div>
+<div class="tabs"><div class="tab">&#128273;</div><div class="tab on">&#128196;</div><div class="tab">&#128179;</div></div>
+</div>'''
+
+def phone_accounts():
+    return '''<div class="phone">
+<div class="bar"><span>9:41</span><span>&#9679;&#9679;&#9679; WiFi &#128267;</span></div>
+<div class="apphead"><div class="t"><img src="/assets/app-icon.png" alt="">Accounts</div><div class="tools">&#128269; &#9881;</div></div>
+<div class="chips"><span class="chip on">All</span><span class="chip">Social</span><span class="chip">Work &amp; Study</span><span class="chip">Finance</span><span class="chip">Shopping</span></div>
+<div class="list">
+<div class="item"><div class="nm">Google<span class="thumb"></span></div>
+<div class="fld">&#127760; Website: gmail.com</div>
+<div class="row"><span class="num">demo@gmail.com</span><span class="cp">Copy Password</span></div></div>
+<div class="item"><div class="nm">GitHub<span class="thumb"></span></div>
+<div class="fld">&#127760; Website: github.com</div>
+<div class="row"><span class="num">demo_dev</span><span class="cp">Copy Password</span></div></div>
+<div class="item"><div class="nm">Netflix &nbsp;<span class="badge">Renews in 12 days</span><span class="thumb"></span></div>
+<div class="fld">&#128197; Next charge: Jan 14, 2027</div>
+<div class="row"><span class="num">Family plan</span><span class="cp">Copy Password</span></div></div>
+</div>
+<div class="fab">+</div>
+<div class="tabs"><div class="tab on">&#128273;</div><div class="tab">&#128196;</div><div class="tab">&#128179;</div></div>
+</div>'''
+
+def phone_lock():
+    return '''<div class="phone">
+<div class="bar"><span>9:41</span><span>&#9679;&#9679;&#9679; WiFi &#128267;</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:78%;gap:18px">
+<div style="width:88px;height:88px;border-radius:26px;background:linear-gradient(150deg,#126afa,#0f1158);display:flex;align-items:center;justify-content:center;font-size:42px;box-shadow:0 14px 30px rgba(18,106,250,.35)">&#128274;</div>
+<div style="font-weight:800;font-size:20px;color:#0f1158;font-family:Urbanist">Password &amp; ID Wallet</div>
+<div style="font-size:13px;color:#5b6270;text-align:center;padding:0 40px">Unlock with Face ID.<br>Your vault opens only for you.</div>
+<div style="margin-top:10px;font-size:13px;font-weight:600;color:#126afa;background:#fff;border-radius:999px;padding:10px 26px;box-shadow:0 4px 12px rgba(15,17,88,.1)">&#128100; Unlock</div>
+</div>
+<div class="tabs"><div class="tab">&#128273;</div><div class="tab">&#128196;</div><div class="tab">&#128179;</div></div>
+</div>'''
+
+def card(href, ico, title, body):
+    return f'<a class="card" href="{href}" style="color:inherit;text-decoration:none"><span class="ico">{ico}</span><h3>{title}</h3><p>{body}</p></a>'
+
+def page(path, title, desc, body, extra_head=""):
+    html = head(title, desc, path) + "\n" + extra_head + "\n" + NAV + "\n" + body + "\n" + footer()
+    if path == "/":
+        out = os.path.join(ROOT, "index.html")
+    else:
+        d = os.path.join(ROOT, path.strip("/"))
+        os.makedirs(d, exist_ok=True)
+        out = os.path.join(d, "index.html")
+    open(out, "w", encoding="utf-8").write(html)
+    print("wrote", out, len(html))
+
+# ================= HOME =================
+home = f'''
+<section class="hero grain"><div class="wrap hero-grid">
+<div>
+<h1>The vault app that keeps your IDs, passwords and subscriptions on your phone</h1>
+<p class="sub">Add a document once. Password &amp; ID Wallet keeps your identity documents, your logins and your recurring subscriptions in one encrypted place. No account, no cloud, no ads. Nothing leaves your device unless you export it yourself.</p>
+<ul><li>Works offline, stored on your device</li><li>Face ID lock on open and on return</li><li>Reminders before documents and plans renew</li><li>Encrypted backup you can export and restore</li></ul>
+<div class="cta-row">{store_btn()}<span class="cta-note">Free to download. iPhone and iPad.</span></div>
+</div>
+<div>{phone_docs()}<div style="text-align:center;margin-top:14px"><span class="annot">expiry warnings, built in</span></div></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>One vault, three kinds of important things</h2>
+<p class="lede">Most people keep these in three different messy places: screenshots in the photo roll, passwords in a notes app, subscriptions in your memory. The vault keeps them together, each in its own structured record.</p>
+<div class="grid c3">
+{card("/features/passwords-and-ids/","&#128273;","Accounts","Usernames, passwords, websites and notes for every login. Matched brand icons, one-tap copy, instant search.")}
+{card("/id-vault-app/","&#128196;","Documents","Passports, ID cards, driver licenses, insurance cards and certificates. Photo of each side, document number, validity date, owner and notes.")}
+{card("/subscription-tracker/","&#128179;","Subscriptions","Recurring plans with their renewal date. You see what charges next and get a reminder before it does.")}
+</div></div></section>
+
+<section class="alt grain"><div class="wrap">
+<h2>What people put in the vault</h2>
+<div class="grid c3">
+<div class="card"><span class="ico">&#128211;</span><h3>Passports &amp; national IDs</h3><p>Both sides photographed, number and expiry saved. Fill in a booking form by copying from the vault instead of digging through the camera roll.</p></div>
+<div class="card"><span class="ico">&#128179;</span><h3>Bank &amp; membership cards</h3><p>Card numbers, holder and expiry. The photo stays with the record, not loose in your gallery.</p></div>
+<div class="card"><span class="ico">&#128274;</span><h3>Passwords &amp; logins</h3><p>Each account keeps its website, username and password together, with a note field for recovery hints you control.</p></div>
+<div class="card"><span class="ico">&#128197;</span><h3>Subscriptions</h3><p>Streaming, software, insurance renewals. Add the renewal date once, stop being surprised by charges.</p></div>
+<div class="card"><span class="ico">&#128106;</span><h3>Family documents</h3><p>Assign documents to yourself, your spouse, your parents or your children. One vault, everyone's papers.</p></div>
+<div class="card"><span class="ico">&#128221;</span><h3>Certificates &amp; contracts</h3><p>Diplomas, deeds, policies, contracts. Each gets a category, a validity date and searchable notes.</p></div>
+</div></div></section>
+
+<section><div class="wrap hero-grid">
+<div>{phone_lock()}</div>
+<div>
+<h2>Locked the way a vault should be</h2>
+<p class="lede">The app asks for Face ID when it opens from cold, and again when you bring it back from the background. There is no account to create and no server to trust.</p>
+<ul><li>No sign-up, no email, no password to forget</li><li>No cloud database, no analytics, no ads, no tracking</li><li>Your data lives in the app's private container on your device</li></ul>
+<p style="margin-top:18px"><a href="/features/face-id-lock/">How the lock works &rarr;</a> &nbsp;&middot;&nbsp; <a href="/features/offline-storage/">Why on-device storage matters &rarr;</a></p>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Before things expire, not after</h2>
+<p class="lede">Every document and subscription can carry a date. The vault reminds you 30 days before it matters &mdash; the passport you only check at the airport, the insurance that quietly renews, the trial that turns into a paid plan.</p>
+<div class="grid c3">
+{card("/features/expiry-reminders/","&#9200;","Expiry reminders","A local notification before each validity date. One list shows everything that renews next.")}
+{card("/subscription-tracker/","&#128176;","Subscription renewals","See the next charge coming while you can still cancel it in time.")}
+{card("/family-document-organizer/","&#128102;","The whole family","Children's passports expire fast. Track each member's documents in the same vault.")}
+</div></div></section>
+
+<section><div class="wrap hero-grid">
+<div>
+<h2>Back up on your terms</h2>
+<p class="lede">The vault exports an encrypted <strong>.pvault</strong> file. Keep it on a drive you own, in a folder you control. On a new phone, import it and pick what to do: add to the vault, merge, or replace everything.</p>
+<ul><li>Encrypted export, import, merge and replace</li><li>The backup file is yours &mdash; not a company's server</li><li>Set up a new iPhone in minutes</li></ul>
+<p style="margin-top:18px"><a href="/docs/backup-your-vault/">Read the backup guide &rarr;</a></p>
+</div>
+<div>{phone_accounts()}</div>
+</div></section>
+
+<section class="alt"><div class="wrap narrow faq">
+<h2>Questions before you download</h2>
+<details><summary>Does anything sync to the cloud?</summary><div class="a">No. There is no account and no server. Everything is stored in the app's private container on your device. You can back up by exporting an encrypted file yourself. <a href="{PRIV}">Read the privacy policy</a>.</div></details>
+<details><summary>What happens if I lose my phone?</summary><div class="a">Your data lives only on the device, so keep an exported <strong>.pvault</strong> copy somewhere you own. On a new phone, import it. <a href="/docs/backup-your-vault/">Backup guide</a>.</div></details>
+<details><summary>Is this a password manager?</summary><div class="a">It stores logins like one &mdash; username, password, website, notes, one-tap copy. It adds what most password managers skip: ID documents, card photos, validity dates and family members. <a href="/features/passwords-and-ids/">Passwords and IDs together</a>.</div></details>
+<details><summary>Can the developer see my data?</summary><div class="a">No. The app has no server that receives your content, and the developer cannot read what is on your device. <a href="/docs/delete-account/">Deleting the app deletes the data</a>.</div></details>
+<details><summary>Does it work offline?</summary><div class="a">Yes. Add, search, edit and copy everything without a network. Reminders are local notifications.</div></details>
+<details><summary>Is my phone enough, or do I need a computer?</summary><div class="a">The app is iPhone and iPad. Backups are files you can move anywhere.</div></details>
+</div></section>
+
+<section><div class="wrap">
+<h2>More ways people use Password &amp; ID Wallet</h2>
+<div class="grid c2">
+{card("/id-vault-app/","&#128179;","ID vault","Keep scans of your identity documents behind Face ID.")}
+{card("/document-vault-app/","&#128218;","Document vault","The papers you must not lose, organized and searchable.")}
+{card("/subscription-tracker/","&#128197;","Subscription tracker","Renewal dates and reminders, with no bank login.")}
+{card("/family-document-organizer/","&#128106;","Family document organizer","Passports, insurance and certificates for everyone at home.")}
+</div></div></section>
+
+<section><div class="wrap">
+<div class="final grain">
+<h2>Set up your vault in five minutes</h2>
+<p>Add your passport. Add the two logins you use every day. Add the subscription that renews next month. That is the whole start &mdash; everything you put in stays on your phone.</p>
+{store_btn()}
+</div></div></section>
+'''
+
+page("/", "Password & ID Wallet: Keep IDs, Passwords and Subscriptions on Your Device",
+     "Private vault app for iPhone and iPad. Store identity documents, logins and subscriptions on your device. Face ID lock, expiry reminders, encrypted backup. No account, no cloud.", home)
+
+# ============ keyword page builder ============
+def kw_page(path, kicker, h1, lede, mock, sections, faqs, more, title, desc, cta_h, cta_p):
+    s = f'''
+<section class="hero grain"><div class="wrap hero-grid">
+<div><div class="kicker">{kicker}</div><h1>{h1}</h1><p class="sub">{lede}</p>
+<div class="cta-row">{store_btn()}<span class="cta-note">Free to download. iPhone and iPad.</span></div></div>
+<div>{mock}</div></div></section>'''
+    for (cls, wrap_cls, body) in sections:
+        s += f'\n<section class="{cls}"><div class="wrap {wrap_cls}">{body}</div></section>'
+    if faqs:
+        f = "".join(f'<details><summary>{q}</summary><div class="a">{a}</div></details>' for q, a in faqs)
+        s += f'\n<section class="alt"><div class="wrap narrow faq"><h2>Questions</h2>{f}</div></section>'
+    cards = "".join(card(*c) for c in more)
+    s += f'\n<section><div class="wrap"><h2>More ways people use Password &amp; ID Wallet</h2><div class="grid c2">{cards}</div></div></section>'
+    s += f'''
+<section><div class="wrap"><div class="final grain"><h2>{cta_h}</h2><p>{cta_p}</p>{store_btn()}</div></div></section>'''
+    page(path, title, desc, s)
+
+# ---- /id-vault-app ----
+kw_page("/id-vault-app/", "ID vault app",
+ "The ID vault app that keeps your identity documents on your phone",
+ "A photo of your ID in the camera roll is not a vault. Password &amp; ID Wallet stores each document as a structured record: both sides photographed, number, holder, validity date and notes &mdash; behind Face ID, on your device.",
+ phone_docs(),
+ [("","", '''<h2>What an ID vault actually holds</h2><div class="grid c3">
+ <div class="card"><h3>The images</h3><p>Front and back of the card, or the data page of a passport, attached to the record instead of lost in your gallery.</p></div>
+ <div class="card"><h3>The fields</h3><p>Document type, number, owner, validity date and free notes. Copy the number straight into a form.</p></div>
+ <div class="card"><h3>The lock</h3><p>Face ID on open and on return from background. Hand your phone to someone without opening the vault.</p></div></div>'''),
+ ("alt","", '''<h2>When you reach for an ID vault</h2>
+ <ol class="steps">
+ <li><strong>Filling a booking form</strong> &mdash; passport number and expiry, copied from the vault in one tap.</li>
+ <li><strong>Sending a copy to a landlord or hotel</strong> &mdash; pull the saved image, not a blurry gallery shot.</li>
+ <li><strong>Replacing a lost wallet</strong> &mdash; every card number and issuer in one list.</li>
+ <li><strong>Renewing on time</strong> &mdash; a reminder 30 days before the document expires.</li>
+ </ol>'''),
+ ("","", '''<h2>On-device, not on-server</h2><p class="lede">Cloud vaults trade one risk (your phone) for another (their servers, their staff, their breach). The ID vault keeps copies in your device's private storage. There is no account to breach. You decide where copies go, via your own encrypted export. <a href="/features/offline-storage/">Why on-device storage matters</a>.</p>''')],
+ [("Is a photo of my ID safe in this app?","The photos and fields stay on your device, inside the app's private container, behind Face ID. Nothing is uploaded. <a href='%s'>Read the privacy policy</a>." % PRIV),
+  ("Can I still use the app at the airport with no network?","Yes. Everything works offline, including search and copy."),
+  ("What if my passport is about to expire?","Save the validity date and the vault reminds you 30 days before. <a href='/features/expiry-reminders/'>Expiry reminders</a>.")],
+ [("/document-vault-app/","&#128218;","Document vault","Beyond IDs: certificates, policies and contracts."),
+  ("/family-document-organizer/","&#128106;","Family documents","Track IDs for your spouse, parents and children."),
+  ("/features/face-id-lock/","&#128274;","Face ID lock","How the vault opens only for you."),
+  ("/features/encrypted-backup/","&#128190;","Encrypted backup","Move your vault to a new phone yourself.")],
+ "ID vault app: store ID, passport and card scans on your iPhone",
+ "Keep identity documents in a private ID vault on your device. Photos, numbers and expiry dates behind Face ID, with reminders before anything expires. No cloud, no account.",
+ "Put your IDs in the vault tonight",
+ "Photograph your passport and your ID card once. From then on, the number, the copy and the expiry date are one Face ID away.",
+)
+
+# ---- /document-vault-app ----
+kw_page("/document-vault-app/", "Document vault",
+ "A private document vault for the papers you cannot afford to lose",
+ "Birth certificates, deeds, insurance policies, contracts, diplomas, medical records. A document vault keeps each one photographed, titled, dated and searchable &mdash; on your device, behind a lock.",
+ phone_accounts(),
+ [("","", '''<h2>What goes in a document vault</h2><div class="grid c3">
+ <div class="card"><h3>Records that last a lifetime</h3><p>Birth and marriage certificates, deeds, wills, diplomas. You need them rarely and suddenly.</p></div>
+ <div class="card"><h3>Papers with a date</h3><p>Insurance policies, passports, vehicle documents. Save the validity date, get the reminder.</p></div>
+ <div class="card"><h3>Everything else</h3><p>Contracts, receipts that matter, medical records, tax documents. Categories and search keep them findable.</p></div></div>'''),
+ ("alt","", '''<h2>Find it in seconds, not Sunday afternoons</h2>
+ <p class="lede">Search matches the title, the number and your notes. Categories group the vault the way you think: documents, accounts, cards. The same search covers your logins, so one box answers &ldquo;where is my insurer's policy number&rdquo; and &ldquo;what's the wifi password&rdquo;.</p>
+ <p><a href="/features/passwords-and-ids/">Passwords and IDs together</a> &nbsp;&middot;&nbsp; <a href="/blog/where-to-store-digital-copies-of-your-id/">Where should digital copies of your ID live? &rarr;</a></p>'''),
+ ("","", '''<h2>A vault, not a folder</h2><p class="lede">A cloud folder is open whenever your account is open. A vault is closed until you unlock it, on one device you hold. Export an encrypted <strong>.pvault</strong> copy when you want redundancy on your own terms. <a href="/docs/backup-your-vault/">Backup guide</a>.</p>''')],
+ [("Does the app upload my documents?","No. There is no server holding your files. Storage is on-device, and exports are encrypted files you create yourself."),
+  ("How many documents can I store?","The free version holds a starter set; the paid version is unlimited. Pricing is shown in the App Store listing.")],
+ [("/id-vault-app/","&#128179;","ID vault","Passports, licenses and cards, structured."),
+  ("/family-document-organizer/","&#128106;","Family organizer","One vault for the household's papers."),
+  ("/features/encrypted-backup/","&#128190;","Encrypted backup","Your copies, your drive."),
+  ("/features/expiry-reminders/","&#9200;","Expiry reminders","Never discover an expired policy late.")],
+ "Document vault app for iPhone: private storage for important papers",
+ "A document vault app for the papers you cannot lose. Photos, categories, search and expiry reminders, stored on your device behind Face ID. No cloud, no account.",
+ "Start the vault with three documents",
+ "Pick the three papers you would panic to lose. Photograph them, save the dates, and stop keeping them in a drawer you never open.",
+)
+
+# ---- /subscription-tracker ----
+kw_page("/subscription-tracker/", "Subscription tracker",
+ "A subscription tracker that never asks for your bank login",
+ "Bank-connected trackers find your subscriptions by opening your accounts. This one asks for nothing: you add each plan with its renewal date, and the vault reminds you before the next charge.",
+ phone_accounts(),
+ [("","", '''<h2>How it works</h2>
+ <ol class="steps">
+ <li><strong>Add a subscription</strong> &mdash; the name, the service, the renewal date. Netflix, iCloud+, Adobe, your gym, that app trial.</li>
+ <li><strong>Keep it with its login</strong> &mdash; the account record holds the credentials you need when you go to cancel.</li>
+ <li><strong>Get the reminder</strong> &mdash; a local notification before the renewal, while cancelling in time is still possible.</li>
+ </ol>'''),
+ ("alt","", '''<h2>The trade, stated plainly</h2><p class="lede">A tracker that reads your bank sees everything, including the things you forgot you signed up for. A manual tracker sees nothing &mdash; and only knows what you tell it. If you want the first kind, use a bank-connected app. If you want the second, this vault is built for it: <a href="/features/offline-storage/">nothing leaves the device</a>.</p>'''),
+ ("","", '''<h2>One list of what charges next</h2><p class="lede">Every dated record &mdash; subscriptions, insurance renewals, passports, driver licenses &mdash; shares one reminder engine. Open the vault and see what renews next month, for the whole family. <a href="/features/expiry-reminders/">Expiry reminders</a>.</p>''')],
+ [("Does it cancel subscriptions for me?","No. It tells you what renews and keeps the login you need to cancel it yourself."),
+  ("Does it connect to my bank or email?","Never. No account, no permissions, no server. You add each subscription by hand."),
+  ("Will it remind me about document expiry too?","Yes. The same reminders cover documents, cards and subscriptions. <a href='/features/expiry-reminders/'>How reminders work</a>.")],
+ [("/id-vault-app/","&#128179;","ID vault","The identity half of the same vault."),
+  ("/document-vault-app/","&#128218;","Document vault","Papers with dates that matter."),
+  ("/features/expiry-reminders/","&#9200;","Expiry reminders","The engine behind every alert."),
+  ("/family-document-organizer/","&#128106;","Family organizer","Track plans per family member.")],
+ "Subscription tracker app for iPhone: renewals without bank access",
+ "Track subscriptions and renewal dates in a private app. Reminders before each charge, stored on your device. No bank login, no account, no cloud.",
+ "Write down what renews next month",
+ "Five minutes with your card statement, and the surprise charges stop being surprises.",
+)
+
+# ---- /family-document-organizer ----
+kw_page("/family-document-organizer/", "Family document organizer",
+ "One vault for the whole family's documents",
+ "Your passport, your spouse's license, your children's IDs, your parents' insurance cards. Password &amp; ID Wallet assigns each document to a family member, so the papers are organized by person &mdash; the way you actually need them.",
+ phone_docs(),
+ [("","", '''<h2>Members, not folders</h2><div class="grid c3">
+ <div class="card"><h3>Assign owners</h3><p>Every document records who it belongs to: self, spouse, parents or children.</p></div>
+ <div class="card"><h3>Filter per person</h3><p>Booking a flight? Pull up everyone's passport numbers and expiries in one pass.</p></div>
+ <div class="card"><h3>Reminders that matter</h3><p>Children's passports expire on a short clock. The vault reminds you 30 days ahead.</p></div></div>'''),
+ ("alt","", '''<h2>The emergency drawer, in your pocket</h2><p class="lede">Most families keep a box of copies &mdash; birth certificates, insurance policies, deeds, vaccination records. A vault does the same job and adds dates, search and a lock. Read the practical version: <a href="/blog/where-to-store-digital-copies-of-your-id/">where digital copies of your ID should live</a>.</p>'''),
+ ("","", '''<h2>Kept on one device, backed up by you</h2><p class="lede">The family vault lives on your phone. Export an encrypted copy and keep it where the family keeps the important things. <a href="/features/encrypted-backup/">Encrypted backup</a>.</p>''')],
+ [("Can other family members open the vault on their phones?","The vault is per-device with Face ID. Share an encrypted backup file to set up another device; each person's data stays local."),
+  ("Is it safe to keep children's documents in an app?","It is stored the same way as your own: on-device, encrypted at rest by iOS, behind your lock. Nothing is uploaded.")],
+ [("/id-vault-app/","&#128179;","ID vault","Structured copies of every ID."),
+  ("/document-vault-app/","&#128218;","Document vault","Certificates, policies and deeds."),
+  ("/subscription-tracker/","&#128197;","Subscription tracker","Family plans and renewal dates."),
+  ("/features/expiry-reminders/","&#9200;","Expiry reminders","For every member's papers.")],
+ "Family document organizer app: IDs and papers for everyone at home",
+ "Organize passports, IDs, insurance and certificates by family member in one private vault. Owner fields, per-document reminders and encrypted backup on your iPhone.",
+ "Get the family's papers in order this weekend",
+ "Photograph each member's documents once. The next trip, claim or renewal stops being a scavenger hunt.",
+)
+
+# ============ feature pages ============
+def feat(path, h1, lede, blocks, title, desc, back=("/features/","All features")):
+    s = f'''
+<section class="hero grain"><div class="wrap narrow pagehead">
+<div class="crumb"><a href="/">Home</a> &rsaquo; <a href="{back[0]}">{back[1]}</a></div>
+<h1>{h1}</h1><p class="sub">{lede}</p>
+<div class="cta-row">{store_btn()}<span class="cta-note">Free to download. iPhone and iPad.</span></div>
+</div></section>'''
+    for b in blocks:
+        cls, body = (b[1], b[2]) if len(b) == 3 else b
+        s += f'\n<section class="{cls}"><div class="wrap">{body}</div></section>'
+    s += f'''
+<section><div class="wrap"><div class="final grain"><h2>Try it with one document</h2><p>Add the ID you use most. The feature above is live from the first record.</p>{store_btn()}</div></div></section>'''
+    page(path, title, desc, s)
+
+feat("/features/offline-storage/",
+ "Everything stays on your device",
+ "No account, no server, no sync. The vault's data lives in the app's private container on your iPhone or iPad &mdash; the same place iOS protects your own app data.",
+ [("","", '<h2>What &ldquo;local only&rdquo; buys you</h2><div class="grid c3"><div class="card"><h3>No breach at the vendor</h3><p>There is no company database of your IDs to leak. The risk you keep is the risk you already manage: your phone.</p></div><div class="card"><h3>No account to lose</h3><p>No email, no password reset, no recovery question, no subscription to a cloud plan that changes terms.</p></div><div class="card"><h3>Works everywhere</h3><p>Planes, basements, borders. Search, copy, edit and add &mdash; all offline.</p></div></div>'),
+ ("alt","", '<h2>What it costs you, honestly</h2><p class="lede">One device holds the vault, so a lost phone without a backup means losing the records. That is why the app ships with encrypted export: keep a <strong>.pvault</strong> copy on a drive you own. <a href="/docs/backup-your-vault/">Backup guide</a>. And if you want cloud sync as the default model, a cloud vault is a fine choice &mdash; this page is for people who would rather not.</p>'),
+ ("", '<h2>Where the data physically is</h2><p class="lede">iOS gives every app a private storage container, sandboxed from other apps and encrypted at rest by the device key. The vault stores its database and your document photos there. Nothing is uploaded, and the app does not track you across other apps. <a href="%s">Privacy policy</a>.' % PRIV)],
+ "On-device storage: a vault with no server | Password & ID Wallet",
+ "Why local-only storage matters for IDs and passwords. No vendor database, no account, works offline, encrypted at rest by iOS. Encrypted export for redundancy.")
+
+feat("/features/face-id-lock/",
+ "Locked on open, locked on return",
+ "Face ID guards the vault at the two moments it matters: when the app starts cold, and when you bring it back from the background after a call.",
+ [("","", '<h2>The two doors</h2><div class="grid c2"><div class="card"><h3>Cold start</h3><p>Open the app and it asks before it shows anything. No preview, no cached screen.</p></div><div class="card"><h3>Back from background</h3><p>Switch away, take a call, come back &mdash; locked again. The classic leak of &ldquo;I left it open&rdquo; is closed.</p></div></div>'),
+ ("alt","", '<h2>What the lock is not</h2><p class="lede">It is not a decoy vault, not a panic PIN, not protection against someone who already has your unlocked phone and your face. It is the same bar Apple sets for its own Wallet: fast, frictionless, and closed when you are not holding it. <a href="/features/offline-storage/">On-device storage</a> does the rest.</p>'),
+ ("", '<h2>Passcode fallback</h2><p class="lede">Face ID with your device passcode underneath, the way iOS does it. No extra master password to forget, and no recovery email that could be read by anyone with your inbox.</p>')],
+ "Face ID lock: how the vault opens only for you | Password & ID Wallet",
+ "Face ID unlock on cold start and on return from background, with the device passcode as fallback. Fast biometric protection for IDs, passwords and subscriptions.")
+
+feat("/features/expiry-reminders/",
+ "A reminder before the renewal, not after",
+ "Every dated record in the vault &mdash; passport, license, insurance, subscription &mdash; can raise a local notification 30 days before its date.",
+ [("","", '<h2>What gets a date</h2><ul class="steps"><li><strong>Documents</strong> &mdash; validity date on each ID, passport, policy and certificate.</li><li><strong>Subscriptions</strong> &mdash; renewal date on each recurring plan.</li><li><strong>Cards</strong> &mdash; expiry on the card record, so renewals at the bank stop being surprises.</li></ul>'),
+ ("alt","", '<h2>Local notifications, no email spam</h2><p class="lede">Reminders fire on the device, from the device. Nothing is scheduled on a server, because there is no server. Turn the volume down on your desk and the reminder still waits for you on your phone. <a href="/features/offline-storage/">On-device storage</a>.</p>'),
+ ("", '<h2>One list of what comes next</h2><p class="lede">The badge on a record tells you what is close &mdash; &ldquo;Expires in 7 days&rdquo;. For a family vault, that list covers every member\'s passports in one screen. <a href="/family-document-organizer/">Family document organizer</a>.</p>')],
+ "Expiry reminders for passports, IDs and subscriptions | Password & ID Wallet",
+ "Local notifications 30 days before any document or subscription renews. Expiry badges, one upcoming list, per-family-member tracking. No server, no email.")
+
+feat("/features/encrypted-backup/",
+ "Back up on your terms: the .pvault file",
+ "Export the whole vault as one encrypted file. Keep it wherever you keep the things that matter. Import it on a new device and choose how it lands.",
+ [("","", '<h2>Four operations</h2><div class="grid c2"><div class="card"><h3>Export</h3><p>One encrypted <strong>.pvault</strong> file with your records and photos. Save it to Files, a drive, a disk.</p></div><div class="card"><h3>Import</h3><p>Load a .pvault file into the app on any iPhone or iPad you own.</p></div><div class="card"><h3>Merge</h3><p>Add a backup into an existing vault without duplicating what is already there.</p></div><div class="card"><h3>Replace</h3><p>Restore the vault to exactly what the file holds.</p></div></div>'),
+ ("alt","", '<h2>A routine, not a chore</h2><p class="lede">Export once after you finish setting up, and once after any big change &mdash; a new baby\'s ID, a new passport. Two minutes. <a href="/docs/backup-your-vault/">The full backup guide</a> covers what to do first on a new phone.</p>')],
+ "Encrypted backup: export and restore your vault (.pvault) | Password & ID Wallet",
+ "Encrypted .pvault export, import, merge and replace. Back up IDs, passwords and subscriptions to a file you own, restore on a new iPhone in minutes.")
+
+feat("/features/passwords-and-ids/",
+ "Passwords and IDs in one app",
+ "Password managers skip documents. Scanner apps skip logins. The vault treats both as the same job: your credentials, organized and on-device.",
+ [("","", '<h2>What an account record holds</h2><p class="lede">Name, website, username, password, and notes. Matched brand icons make the list readable at a glance. Search covers titles, numbers and notes. Copy the username or the password in one tap, then paste wherever you need it.</p>'),
+ ("alt","", '<h2>Why one app instead of two</h2><p class="lede">Cancelling a subscription needs both halves at once: the renewal date, and the login to the account that bills you. Booking travel needs the passport number and the airline login. Splitting these across two apps turns every errand into app-hopping. <a href="/subscription-tracker/">Subscription tracker</a> &nbsp;&middot;&nbsp; <a href="/id-vault-app/">ID vault</a>.</p>'),
+ ("", '<h2>What it does not do</h2><p class="lede">It does not autofill web forms, does not generate passwords, does not sync across devices. It is a vault you read from and copy into place &mdash; deliberately offline, deliberately yours. If you need browser autofill, a cloud password manager is the right tool; this one is for the things a password manager was never built to hold.</p>')],
+ "Passwords and IDs in one app: offline vault for logins and documents | Password & ID Wallet",
+ "Store logins with brand icons, one-tap copy and search, next to your ID documents and subscriptions. One offline vault instead of two separate apps.")
+
+# ---- features index ----
+f_cards = "".join(card(*c) for c in [
+ ("/features/offline-storage/","&#128274;","On-device storage","No account, no server, works offline. Your call on where copies go."),
+ ("/features/face-id-lock/","&#128100;","Face ID lock","Locked on cold start and on return from background."),
+ ("/features/expiry-reminders/","&#9200;","Expiry reminders","30 days before documents, cards and subscriptions renew."),
+ ("/features/encrypted-backup/","&#128190;","Encrypted backup",".pvault export, import, merge and replace."),
+ ("/features/passwords-and-ids/","&#128273;","Passwords and IDs together","Logins and documents in one structured vault."),
+])
+page("/features/", "Features: what Password & ID Wallet does | Password & ID Wallet",
+ "On-device storage, Face ID lock, expiry reminders, encrypted .pvault backup, and passwords and IDs in one app. The feature set of Password & ID Wallet.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead">
+<div class="crumb"><a href="/">Home</a> &rsaquo; Features</div>
+<h1>Everything the vault does</h1><p class="sub">Five features, one idea: your important records, structured and locked, on a device you already trust.</p>
+</div></section>
+<section><div class="wrap"><div class="grid c2">{f_cards}</div></div></section>
+<section class="alt"><div class="wrap"><h2>How people combine them</h2><div class="grid c2">
+{card("/id-vault-app/","&#128179;","ID vault","Face ID lock + documents + reminders.")}
+{card("/document-vault-app/","&#128218;","Document vault","Categories + search + backup.")}
+{card("/subscription-tracker/","&#128197;","Subscription tracker","Accounts + renewal dates + reminders.")}
+{card("/family-document-organizer/","&#128106;","Family organizer","Owner fields + per-member expiry.")}
+</div></div></section>''')
+
+# ============ docs ============
+page("/docs/", "Documentation | Password & ID Wallet",
+ "Guides for Password & ID Wallet: FAQ, backup and restore, deleting your data, privacy and terms.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; Docs</div>
+<h1>Documentation</h1><p class="sub">Short guides for the things you will want to know on day one.</p></div></section>
+<section><div class="wrap"><div class="grid c2">
+{card("/docs/faq/","&#10067;","FAQ","Cloud, backups, offline, privacy &mdash; the questions before downloading.")}
+{card("/docs/backup-your-vault/","&#128190;","Backup &amp; restore","Export .pvault, import, merge or replace, and the routine that keeps you safe.")}
+{card("/docs/delete-account/","&#129529;","Deleting your data","There is no account to delete. Here is what deleting the app does.")}
+{card(PRIV,"&#128737;","Privacy policy","What the app collects: nothing. The full text.")}
+{card(TERMS,"&#128220;","Terms of service","The agreement.")}
+{card(MAIL,"&#9993;","Contact support","huangxiaohao7023@icloud.com &mdash; answered by the developer.")}
+</div></div></section>''')
+
+page("/docs/faq/", "FAQ | Password & ID Wallet",
+ "Frequently asked questions: cloud sync, lost phones, offline use, privacy, backups and family sharing for Password & ID Wallet.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/docs/">Docs</a> &rsaquo; FAQ</div>
+<h1>Questions, answered straight</h1></div></section>
+<section><div class="wrap narrow faq">
+<details open><summary>Does anything sync to the cloud?</summary><div class="a">No. There is no account and no server. Everything is stored in the app's private container on your device. Backups are files you export yourself. <a href="{PRIV}">Privacy policy</a>.</div></details>
+<details><summary>What happens if I lose my phone?</summary><div class="a">Your data lives only on the device. This is why the backup guide exists: keep an exported <strong>.pvault</strong> copy on a drive you own, and restoring on a new phone takes minutes. <a href="/docs/backup-your-vault/">Backup &amp; restore</a>.</div></details>
+<details><summary>Can the developer see my data?</summary><div class="a">No. The app has no server that receives your content. Nothing is uploaded, logged or analyzed. <a href="/docs/delete-account/">Deleting your data</a>.</div></details>
+<details><summary>Does it work on Android?</summary><div class="a">No. Password &amp; ID Wallet is iPhone and iPad only.</div></details>
+<details><summary>Is it a password manager?</summary><div class="a">Partly. It stores logins with one-tap copy and search, but it does not autofill web forms or sync across devices. Its other half is what most managers skip: ID documents, card photos, validity dates and family members. <a href="/features/passwords-and-ids/">Passwords and IDs together</a>.</div></details>
+<details><summary>What does it cost?</summary><div class="a">The app is free to download with a starter set. The full vault unlocks in the app &mdash; see the App Store listing for current pricing and terms.</div></details>
+<details><summary>How do reminders work?</summary><div class="a">Any record with a date can notify you 30 days before it, locally on your device. <a href="/features/expiry-reminders/">Expiry reminders</a>.</div></details>
+</div></section>
+<section><div class="wrap"><div class="final grain"><h2>Ready to look?</h2><p>The answers above are the whole design: local, locked, yours.</p>{store_btn()}</div></div></section>''')
+
+page("/docs/backup-your-vault/", "Backup & restore your vault (.pvault) | Password & ID Wallet",
+ "How to export an encrypted .pvault backup, import it on a new iPhone, and choose between merge and replace. The backup routine for Password & ID Wallet.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/docs/">Docs</a> &rsaquo; Backup</div>
+<h1>Backup &amp; restore: the .pvault file</h1><p class="sub">A local vault is only as safe as your backup habit. This one takes two minutes.</p></div></section>
+<section><div class="wrap narrow prose">
+<h2>Export</h2><p>Open Settings in the app, choose <strong>Export Data</strong>, and save the encrypted <strong>.pvault</strong> file to the Files app, a folder, or a drive you own. The file contains your records and document photos, encrypted.</p>
+<h2>Import on a new device</h2><ol class="steps">
+<li>Install Password &amp; ID Wallet on the new iPhone or iPad.</li>
+<li>Open Settings &rarr; <strong>Import Data</strong> and pick your .pvault file.</li>
+<li>Choose <strong>Merge</strong> to add it to what is already there, or <strong>Replace all</strong> to restore exactly the backup.</li>
+<li>Turn on Face ID lock and re-enable reminders for your dated records.</li></ol>
+<h2>The routine</h2><p>Export once when the vault is set up, and once after any big change &mdash; a new passport, a new family member, a moved house. Two minutes, and the worst day becomes a fifteen-minute restore.</p>
+<div class="card"><h3>What a .pvault is not</h3><p>It is not a cloud backup and not a live sync. It is a snapshot you own. Keep it somewhere that survives the phone: a disk, a private folder, a trusted drive.</p></div>
+<p style="margin-top:18px"><a href="/features/encrypted-backup/">Why encrypted export</a> &nbsp;&middot;&nbsp; <a href="{MAIL}">Stuck? Write to support</a></p>
+</div></section>''')
+
+page("/docs/delete-account/", "Deleting your data | Password & ID Wallet",
+ "There is no account to delete. What deleting the app does to your data, and how to keep a copy first.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/docs/">Docs</a> &rsaquo; Delete</div>
+<h1>Deleting your data</h1></div></section>
+<section><div class="wrap narrow prose">
+<p>Password &amp; ID Wallet has no accounts. There is nothing on a server to delete, because nothing is on a server.</p>
+<h2>To remove everything</h2><ol class="steps">
+<li><strong>Optional &mdash; keep a copy:</strong> Settings &rarr; Export Data, and save the .pvault file. <a href="/docs/backup-your-vault/">Backup guide</a>.</li>
+<li><strong>Remove the app:</strong> long-press the icon &rarr; Remove App &rarr; Delete App. iOS deletes the app's private container with it &mdash; records, photos and settings.</li>
+<li><strong>Backups you exported</strong> are files you hold. Delete them wherever you kept them.</li></ol>
+<p>If you want written confirmation that no data of yours exists on our side: there is none to confirm. The app never received your content. Questions: <a href="{MAIL}">huangxiaohao7023@icloud.com</a>.</p>
+</div></section>''')
+
+# ============ blog ============
+page("/blog/", "Blog | Password & ID Wallet",
+ "Practical guides on keeping IDs, documents and subscriptions in order, from the makers of Password & ID Wallet.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; Blog</div>
+<h1>The blog</h1><p class="sub">Short, practical answers about the things in your drawer and your accounts.</p></div></section>
+<section><div class="wrap"><div class="grid c2">
+{card("/blog/where-to-store-digital-copies-of-your-id/","&#128179;","Where should digital copies of your ID live?","Notes app, camera roll, cloud drive or password manager &mdash; what each option actually risks, and the boring right answer.")}
+{card("/blog/passport-expiry-reminder/","&#9992;","The passport expiry trap","The six-month rule, kids' short passports, and a reminder system that survives a busy year.")}
+</div></div></section>''')
+
+page("/blog/where-to-store-digital-copies-of-your-id/", "Where should digital copies of your ID live? | Password & ID Wallet",
+ "Notes app, camera roll, cloud drive, password manager or an offline vault: what each option risks when you keep scans of your ID, passport and cards.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a></div>
+<h1>Where should digital copies of your ID live?</h1><p class="sub">You already have them somewhere. This is the audit.</p></div></section>
+<section><div class="wrap narrow prose">
+<p>Almost everyone has a photo of their ID card. It went there for one reason &mdash; someone asked for a copy &mdash; and stayed because moving it felt like work. Here is what each hiding place actually costs.</p>
+<h3>The camera roll</h3><p>Your most sensitive images sit in the least protected place on the phone. Anyone holding your unlocked phone can scroll to them. Shared photo albums can quietly include them. Screenshots of chats include them. <strong>Fix:</strong> take them out of the gallery and into something with its own lock.</p>
+<h3>Notes app, locked notes</h3><p>Apple's locked notes are genuinely encrypted and convenient. Two limits: a locked note is still one search away from your inbox password habits, and notes were not built for structure &mdash; no expiry dates, no reminders, no owner field for a family's documents.</p>
+<h3>Cloud drive (Google Drive, Dropbox, iCloud)</h3><p>Convenient and sync-ready, and every breach headline about identity theft starts here. A cloud account is only as strong as its weakest login, and the copies exist on every device signed into it. If you must use a drive, encrypt the file itself first &mdash; a folder of ID photos is a burglar's kit.</p>
+<h3>A password manager's secure notes</h3><p>A decent middle ground for text: passport number, card numbers. But photos of both sides of a card, organized by family member with expiry reminders, is not what form-filling tools were built for.</p>
+<h3>The boring right answer</h3><p>A document vault on your phone: images and fields together, locked with Face ID, nothing uploaded, dates that remind you, and an encrypted file you export as the backup. That is the shape of <a href="/document-vault-app/">Password &amp; ID Wallet</a> &mdash; which is, transparently, the app this blog belongs to. The advice holds either way: <strong>get the ID photos out of the camera roll.</strong></p>
+<div class="card"><h3>Five-minute move</h3><ol class="steps"><li>Add each ID to the vault: photo of both sides, number, validity date, owner.</li><li>Check the vault shows it correctly.</li><li>Delete the loose photos from the gallery &mdash; including Recently Deleted.</li><li>Export a .pvault backup and keep it somewhere that survives the phone. <a href="/docs/backup-your-vault/">Guide</a>.</li></ol></div>
+<p style="margin-top:14px"><em>Related:</em> <a href="/id-vault-app/">ID vault app</a> &nbsp;&middot;&nbsp; <a href="/features/offline-storage/">on-device storage</a> &nbsp;&middot;&nbsp; <a href="/blog/passport-expiry-reminder/">the passport expiry trap</a></p>
+</div></section>
+<section><div class="wrap"><div class="final grain"><h2>Move them tonight</h2><p>Three documents, ten minutes, one less thing loose on your phone.</p>{store_btn()}</div></div></section>''')
+
+page("/blog/passport-expiry-reminder/", "The passport expiry trap | Password & ID Wallet",
+ "The six-month rule, children's five-year passports, and a reminder system that actually catches expiries before a trip is booked.",
+ f'''
+<section class="hero grain"><div class="wrap narrow pagehead"><div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a></div>
+<h1>The passport expiry trap</h1><p class="sub">Nobody plans to be the family stuck at check-in. It just happens on a date nobody watched.</p></div></section>
+<section><div class="wrap narrow prose">
+<h3>The rule nobody reads until the gate</h3><p>Many countries require your passport to be valid for <strong>six months beyond your entry date</strong>, not just during the trip. A passport that looks &ldquo;fine&rdquo; for a March holiday can be a denied boarding for the same trip in September. The real deadline is earlier than the printed one.</p>
+<h3>Children expire faster</h3><p>Most countries issue children's passports for five years, adults' for ten. A family that renewed together in 2021 has an adult passport good until 2031 and a child's that died in 2026. The family calendar usually only remembers one of them.</p>
+<h3>Why reminders fail</h3><p>A calendar alert set once gets snoozed into silence. A reminder attached to the document itself works, because it lives where you look: the record you open when you book the flight. The pattern that holds:</p>
+<ol class="steps">
+<li><strong>Save the date at issue</strong> &mdash; when the passport arrives, photograph the data page and store the expiry date with it.</li>
+<li><strong>Let the document remind you</strong> &mdash; 30 days before the date, and again when you book anything international.</li>
+<li><strong>Track the whole family in one list</strong> &mdash; each member's passport, its own expiry, its own alert.</li>
+</ol>
+<p>This is exactly what the <a href="/features/expiry-reminders/">expiry reminders</a> in <a href="/family-document-organizer/">Password &amp; ID Wallet</a> do &mdash; local notifications, no email, nothing uploaded. If you keep passports in a drawer of paper copies instead: write the dates on the cover in pen. The reminder still has to live somewhere you will look.</p>
+<p style="margin-top:14px"><em>Related:</em> <a href="/blog/where-to-store-digital-copies-of-your-id/">where ID copies should live</a> &nbsp;&middot;&nbsp; <a href="/id-vault-app/">ID vault app</a></p>
+</div></section>
+<section><div class="wrap"><div class="final grain"><h2>Check the dates this week</h2><p>Every passport in the house, photographed, dated, reminded. Twenty minutes, once a decade of stress cancelled.</p>{store_btn()}</div></div></section>''')
+
+# ============ sitemap / robots ============
+paths = ["/","/id-vault-app/","/document-vault-app/","/subscription-tracker/","/family-document-organizer/",
+ "/features/","/features/offline-storage/","/features/face-id-lock/","/features/expiry-reminders/","/features/encrypted-backup/","/features/passwords-and-ids/",
+ "/docs/","/docs/faq/","/docs/backup-your-vault/","/docs/delete-account/",
+ "/blog/","/blog/where-to-store-digital-copies-of-your-id/","/blog/passport-expiry-reminder/"]
+open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>2026-12-02</lastmod></url>" for p in paths) + "\n</urlset>\n")
+open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+print("sitemap+robots done,", len(paths), "urls")
