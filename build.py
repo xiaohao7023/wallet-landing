@@ -26,13 +26,14 @@ def head(title, desc, path, img="/assets/app-icon.png", hreflang=""):
 <link rel="icon" href="/assets/app-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=2">
 </head>'''
 
 NAV = f'''<body id="main">
 <header class="nav"><div class="wrap nav-in">
-<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Password &amp; ID Wallet app icon">Password &amp; ID Wallet</a>
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Password &amp; ID Wallet app icon"><span>Password &amp; ID Wallet</span></a>
 <nav class="nav-links"><a href="/features/">Features</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a></nav>
+<div class="nav-links-m"><a href="/features/" style="font-size:14px;font-weight:500;color:var(--ink)">Features</a><details class="langsw"><summary>EN</summary><select onchange="location.href=this.value"><option value="/">English</option><option value="/zh-hans/">简体中文</option><option value="/zh-hant/">繁體中文</option><option value="/ja/">日本語</option><option value="/de/">Deutsch</option><option value="/fr/">Français</option><option value="/es/">Español</option></select></details></div>
 <a class="btn small" href="{STORE}">Download</a>
 </div></header>'''
 
@@ -147,9 +148,10 @@ def nav_i18n(S, cur):
     opts = "".join(f'<option value="/{"" if c==cur else c+"/"}"{" selected" if c==cur else ""}>{i18n.L[c]["name"]}</option>' for c in LOCS)
     return f'''<body id="main">
 <header class="nav"><div class="wrap nav-in">
-<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Password &amp; ID Wallet app icon">Password &amp; ID Wallet</a>
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Password &amp; ID Wallet app icon"><span>Password &amp; ID Wallet</span></a>
 <nav class="nav-links"><a href="/features/">{S["nav_features"]}</a><a href="/blog/">{S["nav_blog"]}</a><a href="/docs/">{S["nav_docs"]}</a>
 <details class="langsw"><summary>{S["nav_lang"]}</summary><select onchange="location.href=this.value">{opts}</select></details></nav>
+<div class="nav-links-m"><details class="langsw"><summary>{S["name"]}</summary><select onchange="location.href=this.value">{opts}</select></details></div>
 <a class="btn small" href="{S["store"]}">{S["nav_download"]}</a>
 </div></header>'''
 

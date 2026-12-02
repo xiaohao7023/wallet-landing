@@ -118,3 +118,25 @@ footer a:hover{color:#fff}
 .crumb{font-size:13px;color:#6b7280;margin-bottom:10px}
 .pagehead{padding:56px 0 8px}
 .kicker{font-size:13px;font-weight:700;color:var(--blue);letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+/* localized homes + layout polish (12/2) */
+.shot{width:100%;max-width:300px;border-radius:26px;box-shadow:0 24px 50px rgba(15,17,88,.18);display:block;margin:0 auto}
+.shotrow{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:34px auto 0;max-width:720px}
+.shotrow .shot{max-width:none}
+ul.plain{list-style:none;margin:0 0 8px}
+ul.plain li{padding:6px 0 6px 26px;position:relative;font-weight:500;color:var(--navy)}
+ul.plain li::before{content:"\2713";position:absolute;left:0;color:var(--blue);font-weight:700}
+.langsw{position:relative}
+.langsw summary{cursor:pointer;font-size:14px;font-weight:500;color:var(--ink);list-style:none}
+.langsw summary::after{content:" \25BE"}
+.langsw[open]{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;box-shadow:0 10px 24px rgba(15,17,88,.12)}
+.langsw select{margin-top:6px;font-size:14px;padding:6px 8px;border-radius:8px;border:1px solid var(--line)}
+.nav-in{gap:10px}
+.brand span{white-space:nowrap}
+.nav-links-m{display:none}
+@media(max-width:860px){.nav-links{display:none}.nav-links-m{display:flex !important;gap:14px;align-items:center;margin-left:auto}.shot{max-width:280px}}
+@media(max-width:560px){.shotrow{gap:10px}.annot{font-size:18px}.hero{padding:44px 0 28px}.hero-grid{gap:30px}section{padding:48px 0}}
+@media(max-width:430px){.brand span{font-size:15px}.btn.small{padding:8px 12px;font-size:12px}}
+/* mobile polish round 2 */
+body{overflow-x:clip}
+.shotrow{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:560px){.brand span{display:none}.nav-links-m{gap:10px}.nav-links-m a{display:none}}
