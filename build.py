@@ -2,13 +2,13 @@
 """Generate Password & ID Wallet site (wallet.haoapps.tech), 1:1 structure replica of receipt-genie.com."""
 import os, json, textwrap
 BASE = "https://wallet.haoapps.tech"
-STORE = "https://apps.apple.com/app/id6793384013"
+STORE = "https://apps.apple.com/us/app/password-id-wallet/id6793384013"
 MAIL = "mailto:huangxiaohao7023@icloud.com"
 PRIV = "https://password.haoapps.tech/privacy.html"
 TERMS = "https://password.haoapps.tech/terms.html"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
-def head(title, desc, path, img="/assets/app-icon.png"):
+def head(title, desc, path, img="/assets/app-icon.png", hreflang=""):
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,6 +17,7 @@ def head(title, desc, path, img="/assets/app-icon.png"):
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{BASE}{path}">
+{hreflang}
 <meta property="og:type" content="website">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -35,34 +36,36 @@ NAV = f'''<body id="main">
 <a class="btn small" href="{STORE}">Download</a>
 </div></header>'''
 
-def footer():
+FOOT_EN = {"foot_desc":"A private vault app for iPhone and iPad. Keep your identity documents, passwords and subscriptions on your device. No account, no cloud, no ads.","foot_copy":"&copy; 2026 Xiaohao Huang","foot_tag":"Everything stays on your device.","nav_features":"Features","nav_blog":"Blog","nav_docs":"Docs","nav_download":"Download"}
+def footer(S=None):
+    F = dict(FOOT_EN, **(S or {}))
     return f'''<footer><div class="wrap">
 <div class="f-grid">
 <div><div class="f-brand">Password &amp; ID Wallet</div>
-<p>A private vault app for iPhone and iPad. Keep your identity documents, passwords and subscriptions on your device. No account, no cloud, no ads.</p></div>
-<div><h2>Product</h2><ul>
+<p>{F["foot_desc"]}</p></div>
+<div><h2>{("Product" if S is None else S.get("f_product","Product"))}</h2><ul>
 <li><a href="{STORE}">Download on the App Store</a></li>
 <li><a href="/docs/faq/">FAQ</a></li>
-<li><a href="/docs/">Documentation</a></li></ul></div>
-<div><h2>Features</h2><ul>
-<li><a href="/features/">All features</a></li>
+<li><a href="/docs/">{F["nav_docs"]}</a></li></ul></div>
+<div><h2>{F["nav_features"]}</h2><ul>
+<li><a href="/features/">{("All features" if S is None else S.get("f_all","All features"))}</a></li>
 <li><a href="/features/offline-storage/">On-device storage</a></li>
 <li><a href="/features/face-id-lock/">Face ID lock</a></li>
 <li><a href="/features/expiry-reminders/">Expiry reminders</a></li>
 <li><a href="/features/encrypted-backup/">Encrypted backup</a></li>
 <li><a href="/features/passwords-and-ids/">Passwords and IDs together</a></li></ul></div>
-<div><h2>Solutions</h2><ul>
+<div><h2>{("Solutions" if S is None else S.get("f_solutions","Solutions"))}</h2><ul>
 <li><a href="/id-vault-app/">ID vault app</a></li>
 <li><a href="/document-vault-app/">Document vault</a></li>
 <li><a href="/subscription-tracker/">Subscription tracker</a></li>
 <li><a href="/family-document-organizer/">Family document organizer</a></li></ul></div>
-<div><h2>Resources</h2><ul>
-<li><a href="/blog/">Blog</a></li>
+<div><h2>{("Resources" if S is None else S.get("f_resources","Resources"))}</h2><ul>
+<li><a href="/blog/">{F["nav_blog"]}</a></li>
 <li><a href="{PRIV}">Privacy Policy</a></li>
 <li><a href="{TERMS}">Terms of Service</a></li>
 <li><a href="{MAIL}">Contact Support</a></li></ul></div>
 </div>
-<div class="f-bottom"><span>&copy; 2026 Xiaohao Huang</span><span>Everything stays on your device.</span></div>
+<div class="f-bottom"><span>{F["foot_copy"]}</span><span>{F["foot_tag"]}</span></div>
 </div></footer>
 </body></html>'''
 
@@ -136,95 +139,105 @@ def page(path, title, desc, body, extra_head=""):
     open(out, "w", encoding="utf-8").write(html)
     print("wrote", out, len(html))
 
-# ================= HOME =================
-home = f'''
+# ================= HOME (7 locales) =================
+import i18n
+LOCS = ["en","zh-hans","zh-hant","ja","de","fr","es"]
+def shot(loc, n): return f"/assets/shots/{loc}/{n}.jpg"
+def nav_i18n(S, cur):
+    opts = "".join(f'<option value="/{"" if c==cur else c+"/"}"{" selected" if c==cur else ""}>{i18n.L[c]["name"]}</option>' for c in LOCS)
+    return f'''<body id="main">
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="/"><img src="/assets/app-icon.png" alt="Password &amp; ID Wallet app icon">Password &amp; ID Wallet</a>
+<nav class="nav-links"><a href="/features/">{S["nav_features"]}</a><a href="/blog/">{S["nav_blog"]}</a><a href="/docs/">{S["nav_docs"]}</a>
+<details class="langsw"><summary>{S["nav_lang"]}</summary><select onchange="location.href=this.value">{opts}</select></details></nav>
+<a class="btn small" href="{S["store"]}">{S["nav_download"]}</a>
+</div></header>'''
+
+def home_html(loc):
+    S = i18n.L[loc]
+    pre = "" if loc == "en" else f"/{loc}"
+    alts = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}{("" if c=="en" else "/"+c)}/">' for c in LOCS)
+    alts += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}/">'
+    faq = "".join(f'<details><summary>{q}</summary><div class="a">{a.format(priv=PRIV)}</div></details>' for q, a in S["faq"])
+    s2 = "".join(f'<a class="card" href="{h}" style="color:inherit;text-decoration:none"><h3>{ti}</h3><p>{b}</p></a>'
+                 for (h, ti, b) in zip(["/features/passwords-and-ids/","/id-vault-app/","/subscription-tracker/"], [c[0] for c in S["s2_cards"]], [c[1] for c in S["s2_cards"]]))
+    s3 = "".join(f'<div class="card"><span class="ico">{ic}</span><h3>{ti}</h3><p>{b}</p></div>'
+                 for ic, (ti, b) in zip(["&#128211;","&#128179;","&#128274;","&#128197;","&#128106;","&#128221;"], S["s3_cards"]))
+    exp = "".join(card(h, ic, ti, b) for (h, ic), (ti, b) in zip(zip(["/features/expiry-reminders/","/subscription-tracker/","/family-document-organizer/"], ["&#9200;","&#128176;","&#128102;"]), S["exp_cards"]))
+    more = "".join(card(h, ic, ti, b) for (h, ti, b), ic in zip(S["more"], ["&#128179;","&#128218;","&#128197;","&#128106;"]))
+    bl = "".join(f"<li>{x}</li>" for x in S["hero_b"])
+    lb = "".join(f"<li>{x}</li>" for x in S["lock_b"])
+    bb = "".join(f"<li>{x}</li>" for x in S["bk_b"])
+    return f'''
 <section class="hero grain"><div class="wrap hero-grid">
 <div>
-<h1>The vault app that keeps your IDs, passwords and subscriptions on your phone</h1>
-<p class="sub">Add a document once. Password &amp; ID Wallet keeps your identity documents, your logins and your recurring subscriptions in one encrypted place. No account, no cloud, no ads. Nothing leaves your device unless you export it yourself.</p>
-<ul><li>Works offline, stored on your device</li><li>Face ID lock on open and on return</li><li>Reminders before documents and plans renew</li><li>Encrypted backup you can export and restore</li></ul>
-<div class="cta-row">{store_btn()}<span class="cta-note">Free to download. iPhone and iPad.</span></div>
+<h1>{S["hero_h1"]}</h1>
+<p class="sub">{S["hero_sub"]}</p>
+<ul>{bl}</ul>
+<div class="cta-row"><a class="btn" href="{S["store"]}">{S["nav_download"]}</a><span class="cta-note">{S["hero_note"]}</span></div>
 </div>
-<div>{phone_docs()}<div style="text-align:center;margin-top:14px"><span class="annot">expiry warnings, built in</span></div></div>
+<div><img class="shot" src="{shot(loc,3)}" alt="{S["hero_h1"]}"><div style="text-align:center;margin-top:8px"><span class="annot">{S["hero_annot"]}</span></div></div>
 </div></section>
 
 <section><div class="wrap">
-<h2>One vault, three kinds of important things</h2>
-<p class="lede">Most people keep these in three different messy places: screenshots in the photo roll, passwords in a notes app, subscriptions in your memory. The vault keeps them together, each in its own structured record.</p>
-<div class="grid c3">
-{card("/features/passwords-and-ids/","&#128273;","Accounts","Usernames, passwords, websites and notes for every login. Matched brand icons, one-tap copy, instant search.")}
-{card("/id-vault-app/","&#128196;","Documents","Passports, ID cards, driver licenses, insurance cards and certificates. Photo of each side, document number, validity date, owner and notes.")}
-{card("/subscription-tracker/","&#128179;","Subscriptions","Recurring plans with their renewal date. You see what charges next and get a reminder before it does.")}
-</div></div></section>
+<h2>{S["s2_h2"]}</h2>
+<p class="lede">{S["s2_lede"]}</p>
+<div class="grid c3">{s2}</div>
+<div class="shotrow"><img class="shot" src="{shot(loc,2)}" alt=""><img class="shot" src="{shot(loc,5)}" alt=""></div>
+</div></section>
 
 <section class="alt grain"><div class="wrap">
-<h2>What people put in the vault</h2>
-<div class="grid c3">
-<div class="card"><span class="ico">&#128211;</span><h3>Passports &amp; national IDs</h3><p>Both sides photographed, number and expiry saved. Fill in a booking form by copying from the vault instead of digging through the camera roll.</p></div>
-<div class="card"><span class="ico">&#128179;</span><h3>Bank &amp; membership cards</h3><p>Card numbers, holder and expiry. The photo stays with the record, not loose in your gallery.</p></div>
-<div class="card"><span class="ico">&#128274;</span><h3>Passwords &amp; logins</h3><p>Each account keeps its website, username and password together, with a note field for recovery hints you control.</p></div>
-<div class="card"><span class="ico">&#128197;</span><h3>Subscriptions</h3><p>Streaming, software, insurance renewals. Add the renewal date once, stop being surprised by charges.</p></div>
-<div class="card"><span class="ico">&#128106;</span><h3>Family documents</h3><p>Assign documents to yourself, your spouse, your parents or your children. One vault, everyone's papers.</p></div>
-<div class="card"><span class="ico">&#128221;</span><h3>Certificates &amp; contracts</h3><p>Diplomas, deeds, policies, contracts. Each gets a category, a validity date and searchable notes.</p></div>
-</div></div></section>
+<h2>{S["s3_h2"]}</h2>
+<div class="grid c3">{s3}</div></div></section>
 
 <section><div class="wrap hero-grid">
-<div>{phone_lock()}</div>
+<div><img class="shot" src="{shot(loc,4)}" alt=""></div>
 <div>
-<h2>Locked the way a vault should be</h2>
-<p class="lede">The app asks for Face ID when it opens from cold, and again when you bring it back from the background. There is no account to create and no server to trust.</p>
-<ul><li>No sign-up, no email, no password to forget</li><li>No cloud database, no analytics, no ads, no tracking</li><li>Your data lives in the app's private container on your device</li></ul>
-<p style="margin-top:18px"><a href="/features/face-id-lock/">How the lock works &rarr;</a> &nbsp;&middot;&nbsp; <a href="/features/offline-storage/">Why on-device storage matters &rarr;</a></p>
+<h2>{S["lock_h2"]}</h2>
+<p class="lede">{S["lock_lede"]}</p>
+<ul class="plain">{lb}</ul>
+<p style="margin-top:18px"><a href="/features/face-id-lock/">{S["lock_l1"]} &rarr;</a> &nbsp;&middot;&nbsp; <a href="/features/offline-storage/">{S["lock_l2"]} &rarr;</a></p>
 </div></div></section>
 
 <section class="alt"><div class="wrap">
-<h2>Before things expire, not after</h2>
-<p class="lede">Every document and subscription can carry a date. The vault reminds you 30 days before it matters &mdash; the passport you only check at the airport, the insurance that quietly renews, the trial that turns into a paid plan.</p>
-<div class="grid c3">
-{card("/features/expiry-reminders/","&#9200;","Expiry reminders","A local notification before each validity date. One list shows everything that renews next.")}
-{card("/subscription-tracker/","&#128176;","Subscription renewals","See the next charge coming while you can still cancel it in time.")}
-{card("/family-document-organizer/","&#128102;","The whole family","Children's passports expire fast. Track each member's documents in the same vault.")}
-</div></div></section>
+<h2>{S["exp_h2"]}</h2>
+<p class="lede">{S["exp_lede"]}</p>
+<div class="grid c3">{exp}</div></div></section>
 
-<section><div class="wrap hero-grid">
-<div>
-<h2>Back up on your terms</h2>
-<p class="lede">The vault exports an encrypted <strong>.pvault</strong> file. Keep it on a drive you own, in a folder you control. On a new phone, import it and pick what to do: add to the vault, merge, or replace everything.</p>
-<ul><li>Encrypted export, import, merge and replace</li><li>The backup file is yours &mdash; not a company's server</li><li>Set up a new iPhone in minutes</li></ul>
-<p style="margin-top:18px"><a href="/docs/backup-your-vault/">Read the backup guide &rarr;</a></p>
-</div>
-<div>{phone_accounts()}</div>
+<section><div class="wrap narrow">
+<h2>{S["bk_h2"]}</h2>
+<p class="lede">{S["bk_lede"]}</p>
+<ul class="plain">{bb}</ul>
+<p style="margin-top:18px"><a href="/docs/backup-your-vault/">{S["bk_link"]} &rarr;</a></p>
 </div></section>
 
 <section class="alt"><div class="wrap narrow faq">
-<h2>Questions before you download</h2>
-<details><summary>Does anything sync to the cloud?</summary><div class="a">No. There is no account and no server. Everything is stored in the app's private container on your device. You can back up by exporting an encrypted file yourself. <a href="{PRIV}">Read the privacy policy</a>.</div></details>
-<details><summary>What happens if I lose my phone?</summary><div class="a">Your data lives only on the device, so keep an exported <strong>.pvault</strong> copy somewhere you own. On a new phone, import it. <a href="/docs/backup-your-vault/">Backup guide</a>.</div></details>
-<details><summary>Is this a password manager?</summary><div class="a">It stores logins like one &mdash; username, password, website, notes, one-tap copy. It adds what most password managers skip: ID documents, card photos, validity dates and family members. <a href="/features/passwords-and-ids/">Passwords and IDs together</a>.</div></details>
-<details><summary>Can the developer see my data?</summary><div class="a">No. The app has no server that receives your content, and the developer cannot read what is on your device. <a href="/docs/delete-account/">Deleting the app deletes the data</a>.</div></details>
-<details><summary>Does it work offline?</summary><div class="a">Yes. Add, search, edit and copy everything without a network. Reminders are local notifications.</div></details>
-<details><summary>Is my phone enough, or do I need a computer?</summary><div class="a">The app is iPhone and iPad. Backups are files you can move anywhere.</div></details>
-</div></section>
+<h2>{S["faq_h2"]}</h2>{faq}</div></section>
 
 <section><div class="wrap">
-<h2>More ways people use Password &amp; ID Wallet</h2>
-<div class="grid c2">
-{card("/id-vault-app/","&#128179;","ID vault","Keep scans of your identity documents behind Face ID.")}
-{card("/document-vault-app/","&#128218;","Document vault","The papers you must not lose, organized and searchable.")}
-{card("/subscription-tracker/","&#128197;","Subscription tracker","Renewal dates and reminders, with no bank login.")}
-{card("/family-document-organizer/","&#128106;","Family document organizer","Passports, insurance and certificates for everyone at home.")}
-</div></div></section>
+<h2>{S["more_h2"]}</h2>
+<div class="grid c2">{more}</div></div></section>
 
 <section><div class="wrap">
 <div class="final grain">
-<h2>Set up your vault in five minutes</h2>
-<p>Add your passport. Add the two logins you use every day. Add the subscription that renews next month. That is the whole start &mdash; everything you put in stays on your phone.</p>
-{store_btn()}
-</div></div></section>
-'''
+<h2>{S["final_h2"]}</h2>
+<p>{S["final_p"]}</p>
+<a class="btn" href="{S["store"]}">{S["nav_download"]}</a>
+</div></div></section>'''
 
-page("/", "Password & ID Wallet: Keep IDs, Passwords and Subscriptions on Your Device",
-     "Private vault app for iPhone and iPad. Store identity documents, logins and subscriptions on your device. Face ID lock, expiry reminders, encrypted backup. No account, no cloud.", home)
+def home_page(loc):
+    S = i18n.L[loc]
+    pre = "" if loc == "en" else f"/{loc}"
+    path = pre + "/"
+    alts = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{BASE}{("" if c=="en" else "/"+c)}/">' for c in LOCS) + f'\n<link rel="alternate" hreflang="x-default" href="{BASE}/">'
+    html = head(S["title"], S["desc"], path, img=shot(loc,3), hreflang=alts) + "\n" + nav_i18n(S, loc) + "\n" + home_html(loc) + "\n" + footer(S)
+    out = os.path.join(ROOT, "index.html") if loc == "en" else os.path.join(ROOT, loc, "index.html")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, "w", encoding="utf-8").write(html)
+    print("wrote", out, len(html))
+
+for _loc in LOCS:
+    home_page(_loc)
 
 # ============ keyword page builder ============
 def kw_page(path, kicker, h1, lede, mock, sections, faqs, more, title, desc, cta_h, cta_p):
@@ -540,7 +553,7 @@ page("/blog/passport-expiry-reminder/", "The passport expiry trap | Password & I
 <section><div class="wrap"><div class="final grain"><h2>Check the dates this week</h2><p>Every passport in the house, photographed, dated, reminded. Twenty minutes, once a decade of stress cancelled.</p>{store_btn()}</div></div></section>''')
 
 # ============ sitemap / robots ============
-paths = ["/","/id-vault-app/","/document-vault-app/","/subscription-tracker/","/family-document-organizer/",
+paths = ["/","/zh-hans/","/zh-hant/","/ja/","/de/","/fr/","/es/","/id-vault-app/","/document-vault-app/","/subscription-tracker/","/family-document-organizer/",
  "/features/","/features/offline-storage/","/features/face-id-lock/","/features/expiry-reminders/","/features/encrypted-backup/","/features/passwords-and-ids/",
  "/docs/","/docs/faq/","/docs/backup-your-vault/","/docs/delete-account/",
  "/blog/","/blog/where-to-store-digital-copies-of-your-id/","/blog/passport-expiry-reminder/"]
