@@ -8,6 +8,9 @@ PRIV = "https://password.haoapps.tech/privacy.html"
 TERMS = "https://password.haoapps.tech/terms.html"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
+# human-visitor-beacon
+BEACON_HTML = '''<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>'''
+
 def head(title, desc, path, img="/assets/app-icon.png", hreflang=""):
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -27,6 +30,7 @@ def head(title, desc, path, img="/assets/app-icon.png", hreflang=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=5">
+{BEACON_HTML}
 </head>'''
 
 NAV = f'''<body id="main">
