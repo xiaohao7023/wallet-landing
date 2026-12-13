@@ -525,6 +525,18 @@ page("/blog/", "Blog | Password & ID Wallet",
 <section><div class="wrap"><div class="grid c2">
 {card("/blog/where-to-store-digital-copies-of-your-id/","&#128179;","Where should digital copies of your ID live?","Notes app, camera roll, cloud drive or password manager &mdash; what each option actually risks, and the boring right answer.")}
 {card("/blog/passport-expiry-reminder/","&#9992;","The passport expiry trap","The six-month rule, kids' short passports, and a reminder system that survives a busy year.")}
+{card("/blog/ssn-card-where-to-keep/","&#128179;","Where should your Social Security card be kept?","Wallet, home safe, bank box, cloud, or an on-device vault &mdash; what each option risks, and what to do after a theft.")}
+{card("/blog/how-long-to-keep-tax-returns/","&#128196;","How long should you keep tax returns and supporting documents?","The IRS three-year, six-year and no-limit clocks, which papers inherit the return's clock, and what to keep longer &mdash; in one table.")}
+{card("/blog/family-emergency-binder-checklist/","&#128203;","Family emergency binder checklist that actually gets used","What belongs in the binder, what must stay outside it, and how to keep it honest when the power is off and the road is closed.")}
+{card("/blog/photograph-id-for-apartment-application/","&#128247;","Is It Safe to Photograph Your ID for an Apartment Application?","Who legitimately needs an ID photo in a rental process, how to send a watermarked minimum copy, and the fake-listing red flags that mean stop.")}
+{card("/blog/where-to-keep-your-passport-when-not-traveling/","&#128706;","Where should you keep your passport when you're not traveling?","Wallet, glovebox, nightstand or a locked home spot &mdash; every option compared, the silent expiry trap, and the theft checklist.")}
+{card("/blog/how-long-to-keep-medical-records/","&#129658;","How long to keep medical records? (US, UK & Australia rules)","What HIPAA really says, the NHS and NSW clocks, and the short list of health papers worth keeping for life.")}
+{card("/blog/what-to-grab-first-in-a-house-fire-or-flood/","&#128293;","What to grab first in a house fire or flood: document priority list","What replaces in days, weeks, or never &mdash; the priority table, why the safe may not save your papers, and the 72-hour recovery order.")}
+{card("/blog/scanning-vs-photographing-paper-records/","&#128247;","Scanning vs photographing paper records: what counts as a copy?","A sharp photo passes most everyday checks &mdash; and fails a short, knowable list. Where the IRS, courts and agencies draw the line, in one table.")}
+{card("/blog/where-to-store-a-birth-certificate-safely-at-home/","&#128196;","How to store a birth certificate safely at home","Certified vs informational copies, every storage option compared, and what replacement looks like when the paper is gone.")}
+{card("/blog/how-long-to-keep-car-titles-deeds-and-insurance-paperwork/","&#128663;","How long to keep car titles, deeds, and insurance paperwork?","Which papers inherit the tax clock, which live as long as the car or the house, and which are safe to shred once the claim is paid.")}
+{card("/blog/identity-theft-after-a-stolen-wallet/","&#128274;","Identity theft after a stolen wallet: the paperwork trail","The FTC report, the freeze, the disputes &mdash; who to contact first, what proof each step needs, and the order that holds up.")}
+{card("/blog/can-a-digital-copy-replace-the-paper-rules-by-country/","&#128214;","Can a digital copy replace the paper? Rules by country","What passes in place of an original in the US, UK, EU, Australia and Canada &mdash; certified copies, eIDAS wallets, and the moments a scan never counts.")}
 </div></div></section>''')
 
 page("/blog/where-to-store-digital-copies-of-your-id/", "Where should digital copies of your ID live? | Password & ID Wallet",
@@ -567,7 +579,8 @@ page("/blog/passport-expiry-reminder/", "The passport expiry trap | Password & I
 paths = ["/","/zh-hans/","/zh-hant/","/ja/","/de/","/fr/","/es/","/id-vault-app/","/document-vault-app/","/subscription-tracker/","/family-document-organizer/",
  "/features/","/features/offline-storage/","/features/face-id-lock/","/features/expiry-reminders/","/features/encrypted-backup/","/features/passwords-and-ids/",
  "/docs/","/docs/faq/","/docs/backup-your-vault/","/docs/delete-account/",
- "/blog/","/blog/where-to-store-digital-copies-of-your-id/","/blog/passport-expiry-reminder/"]
+ "/blog/","/blog/where-to-store-digital-copies-of-your-id/","/blog/passport-expiry-reminder/",
+ "/blog/ssn-card-where-to-keep/","/blog/how-long-to-keep-tax-returns/","/blog/family-emergency-binder-checklist/","/blog/photograph-id-for-apartment-application/","/blog/where-to-keep-your-passport-when-not-traveling/","/blog/how-long-to-keep-medical-records/","/blog/what-to-grab-first-in-a-house-fire-or-flood/","/blog/scanning-vs-photographing-paper-records/","/blog/where-to-store-a-birth-certificate-safely-at-home/","/blog/how-long-to-keep-car-titles-deeds-and-insurance-paperwork/","/blog/identity-theft-after-a-stolen-wallet/","/blog/can-a-digital-copy-replace-the-paper-rules-by-country/"]
 open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>2026-12-02</lastmod></url>" for p in paths) + "\n</urlset>\n")
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 print("sitemap+robots done,", len(paths), "urls")
