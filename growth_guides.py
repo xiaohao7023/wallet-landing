@@ -1,5 +1,6 @@
 """Localized, individually edited user guides. Append to existing site only."""
 import html, json, pathlib, xml.etree.ElementTree as ET
+from growth_tools import tool
 BASE="https://wallet.haoapps.tech"
 LOCALES={
 "en":("English","Home","Practical guides","Steps","Example","How the app helps","Source","Related feature","Download on the App Store"),
@@ -25,14 +26,14 @@ def generate(root):
             alternates="\n".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{locpath(slug,l)}">' for l in LOCALES)
             alternates+=f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{locpath(slug,"en")}">'
             langlinks=" · ".join(f'<a href="{locpath(slug,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())
-            siblings="".join(f'<li><a href="{locpath(k,lang)}">{esc(v[lang][0])}</a></li>' for k,v in data.items() if k!=slug)
+            siblings="".join(f'<li><a href="{locpath(k,lang)}">{esc(v[lang][0])}</a></li>' for k,v in list((k,v) for k,v in data.items() if k!=slug)[:3])
             body=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | Password &amp; ID Wallet</title>
 <meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE}{path}">{alternates}
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}">
 <link rel="stylesheet" href="/assets/style.css?v=5"><link rel="icon" href="/assets/app-icon.png">
 <style>.guide {{max-width:720px;margin:auto;padding:30px 20px 48px;overflow-wrap:anywhere}}.guide h1{{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15}}.guide h2{{font-size:1.4rem;margin-top:30px}}.guide li{{margin-bottom:10px}}.guide nav{{margin:18px 0}}.guide .langlinks{{line-height:2}}.guide a{{text-decoration:underline}}</style></head>
-<body><main class="guide"><nav><a href="{"/" if lang=="en" else "/"+lang+"/"}">{home}</a> · <a href="/blog/">{guides}</a></nav><h1>{esc(title)}</h1><p>{esc(desc)}</p><p>{esc(intro)}</p>
+<body><main class="guide"><nav><a href="{"/" if lang=="en" else "/"+lang+"/"}">{home}</a> · <a href="/blog/">{guides}</a></nav><h1>{esc(title)}</h1><p>{esc(desc)}</p><p>{esc(intro)}</p>{tool(slug,lang)}
 <h2>{steps}</h2><ol>{"".join(f"<li>{esc(x)}</li>" for x in bullets)}</ol>
 <h2>{example}</h2><p>{esc(ex)}</p><h2>{app}</h2><p>{esc(about)}</p><p><a href="{item["related"]}">{related}</a> · <a href="https://apps.apple.com/app/id6793384013">{download}</a></p>
 <p><a href="{item["source"]}">{source}</a></p><h2>{guides}</h2><ul>{siblings}</ul>

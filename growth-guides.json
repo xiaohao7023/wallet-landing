@@ -1,24 +1,1086 @@
 {
-  "multiple-logins-same-website": {
-    "source": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf",
-    "related": "/features/passwords-and-ids/",
-    "en": ["How to organize multiple logins for the same website", "Keep personal, work and family accounts separate without mixing up passwords.", "If the same service has two accounts, the website name alone does not tell you which login to use. Give each account its own record, and name it by purpose rather than storing two passwords in one note.", ["Create one entry per username. Use a title such as Mail — personal or Mail — work; these are fictional labels.", "Record the official login address and corresponding username. Avoid copying passwords into shared notes or spreadsheets.", "Give each account a unique password. Enable the service’s own multifactor authentication if offered.", "When a password changes, update only that matching account record after confirming the new login works."], "Example: a personal mailbox and a second mailbox for freelance invoices have different email addresses. Searching for the service should reveal two clearly named records, not one mixed entry.", "Password & ID Wallet supports manually organized login records, usernames, websites and search. It does not change the website password for you. Use an employer-approved vault for work accounts if required."],
-    "de": ["Mehrere Konten derselben Website übersichtlich verwalten", "Private und berufliche Logins unterscheiden, ohne Passwörter zu verwechseln.", "Wenn Sie bei demselben Dienst zwei Konten haben, reicht der Name der Website nicht aus. Führen Sie für jedes Konto einen eigenen Eintrag mit einem eindeutigen Zweck.", ["Legen Sie pro Benutzername einen Eintrag an, etwa E-Mail – privat und E-Mail – beruflich (fiktive Beispiele).", "Notieren Sie die offizielle Anmeldeadresse und den passenden Benutzernamen. Keine Passwörter in gemeinsam genutzte Tabellen kopieren.", "Verwenden Sie für jedes Konto ein eigenes Passwort und aktivieren Sie nach Möglichkeit die Mehrfaktor-Authentifizierung beim Anbieter.", "Ändern Sie nach einem Passwortwechsel nur den passenden Eintrag, sobald die neue Anmeldung funktioniert."], "Ein Postfach für private Nachrichten und eines für Rechnungen haben unterschiedliche Adressen. Die Suche nach dem Dienst sollte beide eindeutig benannten Einträge zeigen.", "Password & ID Wallet unterstützt manuell angelegte Zugangsdaten, Website-Adressen und die Suche. Die App ändert keine Passwörter beim Anbieter. Für Arbeitskonten gelten die Regeln Ihres Arbeitgebers."],
-    "ja": ["同じサイトにある複数アカウントを整理する方法", "個人用・仕事用のログイン情報を混同しないための管理手順。", "同じサービスを複数のアカウントで利用する場合、サービス名だけではどのアカウントか分かりません。用途ごとに別の記録を作りましょう。", ["ユーザー名ごとに記録を1件作成し、例として「メール・個人用」「メール・仕事用」と名前を付けます。", "正規のログインURLと対応するユーザー名を記録します。共有メモや表計算ファイルにパスワードを書かないでください。", "アカウントごとに異なるパスワードを使い、可能な場合はサービス側で多要素認証を設定します。", "パスワード変更後は、新しい情報でログインできることを確認し、該当する記録だけを更新します。"], "個人のメールと請求書用メールでは、メールアドレスが異なります。サービス名で検索したとき、用途の違う2件が見つかるように命名すると便利です。", "Password & ID Walletではログイン情報、ユーザー名、サイトURLを手動で管理・検索できます。サービス側のパスワードを変更する機能ではありません。業務アカウントは勤務先の規定に従ってください。"],
-    "fr": ["Organiser plusieurs comptes sur un même site", "Distinguer les identifiants personnels et professionnels sans les confondre.", "Lorsque deux comptes utilisent le même service, le nom du site ne suffit pas. Créez une fiche par compte, avec un nom qui précise son usage.", ["Créez une fiche par identifiant : par exemple Courriel – personnel et Courriel – professionnel, deux exemples fictifs.", "Notez l’adresse officielle de connexion et l’identifiant correspondant. Évitez les mots de passe dans un tableau partagé.", "Utilisez un mot de passe différent pour chaque compte et activez l’authentification multifacteur auprès du service si possible.", "Après un changement de mot de passe, vérifiez la connexion puis modifiez uniquement la fiche du compte concerné."], "Une boîte personnelle et une boîte destinée aux factures ont des adresses distinctes. En recherchant le nom du service, vous devez retrouver les deux fiches clairement nommées.", "Password & ID Wallet permet d’organiser manuellement les identifiants, sites et mots de passe, et de les rechercher. L’app ne modifie pas les mots de passe sur les sites. Pour un compte professionnel, respectez les règles de votre employeur."],
-    "es": ["Cómo organizar varias cuentas del mismo sitio web", "Separa los accesos personales y laborales sin confundir contraseñas.", "Si utilizas dos cuentas en el mismo servicio, el nombre de la web no basta. Crea una ficha independiente por cuenta y nómbrala según su función.", ["Crea una ficha por nombre de usuario, por ejemplo Correo – personal y Correo – trabajo (etiquetas ficticias).", "Anota la URL oficial de acceso y el nombre de usuario adecuado; evita guardar contraseñas en hojas compartidas.", "Usa una contraseña distinta para cada cuenta y activa la autenticación multifactor en el propio servicio cuando esté disponible.", "Después de cambiar una contraseña, prueba el acceso nuevo y actualiza solamente la ficha correspondiente."], "Una dirección de correo personal y otra dedicada a facturas son cuentas separadas. Una búsqueda del servicio debe mostrar ambas fichas con nombres claros.", "Password & ID Wallet permite organizar y buscar credenciales introducidas manualmente, nombres de usuario y sitios web. No modifica contraseñas en los servicios. En cuentas laborales, respeta las normas de tu organización."],
-    "zh-hans": ["同一个网站有多个账号，怎么整理密码？", "区分个人与工作账号，避免登录时选错密码。", "不止一个账号时，仅按照网站名保存很容易混淆。按账号用途分别建一条记录，而不是把多个密码挤在同一条备注里。", ["每个用户名单独建一条记录，例如“邮箱·个人”“邮箱·工作”，均为虚构示例名称。", "填写网站的官方登录地址及对应用户名，不将密码复制到共享笔记或表格。", "不同账号使用不同密码；网站支持多因素验证时，在网站自身设置中开启。", "改密码时先在网站确认新密码可登录，再只更新相应的那条记录。"], "比如个人邮箱和自由职业收发账单的邮箱，登录地址相同而邮箱地址不同。搜索服务名称时，两条清晰区分用途的记录比一条混合备注更实用。", "密码证件夹支持手动整理账号、用户名、网站与密码并搜索记录；不会自动为你修改网站密码。工作账号请遵守所在单位的密码管理制度。"],
-    "zh-hant": ["同一個網站有多個帳號，如何整理密碼？", "區分個人與工作帳號，避免登入時選錯密碼。", "同一服務有多個帳號時，單靠網站名稱很容易混淆。依照帳號用途各建立一筆記錄，而不是把多組密碼放進同一則備註。", ["每個使用者名稱各建一筆，例如「信箱・個人」「信箱・工作」，皆為虛構示例。", "填寫官方登入網址及對應使用者名稱；不要將密碼複製到共用筆記或試算表。", "每個帳號使用不同密碼，若服務支援多因素驗證，請在服務本身設定。", "變更密碼後先確認可用新密碼登入，再只修改對應的那筆記錄。"], "個人信箱和用於收發帳單的信箱可能使用相同登入網址，但電子郵件地址不同。搜尋服務名稱時，應看見用途清楚的兩筆記錄。", "密碼證件夾支援手動整理登入資訊、使用者名稱、網站及密碼，並搜尋記錄；不會替你變更網站密碼。工作帳號須遵守組織規範。"]
-  },
-  "subscription-renewal-audit": {
-    "source": "https://support.apple.com/en-us/118428",
-    "related": "/subscription-tracker/",
-    "en": ["How to audit subscription renewals before the next charge", "A practical checklist for finding renewals and recording the real billing date.", "A subscription list is only useful if it includes the subscriptions billed outside Apple as well as those billed through your Apple Account. Start with the source of each charge instead of guessing from its app icon.", ["Open iPhone Settings, select your Apple Account name, then Subscriptions. Review active plans and the displayed renewal or expiry date.", "Check recent statements and service receipts for plans billed directly by the provider. Verify the amount, currencies and billing interval with the provider.", "Create a private record for each plan with its name, cost, billing interval and next renewal. Mark the date you need to decide before renewing.", "If you want to stop a plan, cancel through the actual billing provider and check its confirmation; update your own record afterwards."], "Example: one $6 monthly plan and one $48 annual plan cost $120 over a full year if prices stay unchanged. They need separate dates; the annual charge is not $4 every month.", "Password & ID Wallet can hold manually recorded recurring plans and dates. It is not connected to your bank or Apple billing history, does not automatically discover plans, and does not cancel them."],
-    "de": ["Abos vor der nächsten Abbuchung überprüfen", "Eine Checkliste für Verlängerungen, Kosten und tatsächliche Abrechnungstermine.", "Eine Aboliste sollte auch Verträge enthalten, die nicht über Apple bezahlt werden. Beginnen Sie mit der tatsächlichen Abrechnung und nicht mit dem App-Symbol.", ["Öffnen Sie Einstellungen, tippen Sie auf Ihren Apple-Account-Namen und dann auf Abonnements. Prüfen Sie die angezeigten Verlängerungs- oder Ablaufdaten.", "Suchen Sie in Abrechnungen und Kaufbelegen nach direkt beim Anbieter bezahlten Verträgen. Prüfen Sie Betrag, Währung und Abrechnungsintervall.", "Notieren Sie für jedes Abo Namen, Kosten, Intervall und nächstes Verlängerungsdatum. Planen Sie einen Termin für Ihre Entscheidung davor.", "Kündigen Sie beim tatsächlich abrechnenden Anbieter, prüfen Sie die Kündigungsbestätigung und aktualisieren Sie anschließend Ihre Liste."], "Ein Abo für 6 € monatlich und eines für 48 € jährlich kosten bei unveränderten Preisen insgesamt 120 € pro Jahr. Für die beiden Verträge sind unterschiedliche Termine nötig.", "Password & ID Wallet kann manuell erfasste Abos und Termine speichern. Die App liest keine Bank- oder Apple-Abrechnungen aus, entdeckt keine automatisch und kündigt keine Verträge."],
-    "ja": ["次回の請求前にサブスクを見直す方法", "料金と更新日を確認して、継続するか判断するためのチェックリスト。", "Apple経由のサブスクリプションだけでなく、サービス会社と直接契約したプランも確認することが大切です。アプリ名だけで請求元を判断しないようにしましょう。", ["iPhoneの設定で自分のApple Account名を開き、「サブスクリプション」を選んで更新日や終了日を確認します。", "利用明細や購入メールから直接契約のプランも見つけ、料金、通貨、請求周期を公式の契約情報で確認します。", "各プランの名前、料金、請求周期、次回更新日を自分用のリストに記録し、更新前に判断する日を決めます。", "解約する場合は実際の請求元で手続きし、解約完了を確認してから記録を更新します。"], "たとえば月額600円と年額4,800円の契約は、料金が変わらなければ年額合計12,000円です。それぞれ実際の請求日を別々に管理しましょう。", "Password & ID Walletではサブスク情報や日付を手動で管理できます。銀行やAppleの請求履歴とは連携せず、契約の自動検出や解約は行いません。"],
-    "fr": ["Faire le point sur ses abonnements avant le renouvellement", "Une liste pratique pour retrouver les dépenses récurrentes et leurs dates de facturation.", "Une bonne liste comprend aussi les abonnements facturés directement par un fournisseur, pas seulement ceux payés via Apple. Vérifiez d’abord la source réelle de chaque prélèvement.", ["Sur iPhone, ouvrez Réglages, votre nom puis Abonnements. Vérifiez les dates de renouvellement ou de fin affichées.", "Consultez les relevés et reçus des services facturés directement. Confirmez le montant, la devise et la périodicité auprès du fournisseur.", "Créez une fiche privée par abonnement avec le nom, le coût, la périodicité et la prochaine échéance. Fixez une date de décision avant celle-ci.", "Pour arrêter une offre, résiliez-la auprès du fournisseur qui facture, vérifiez la confirmation, puis mettez votre fiche à jour."], "Un abonnement de 6 € par mois et un autre de 48 € par an représentent 120 € sur douze mois si les prix restent inchangés. Leurs dates réelles de débit sont différentes.", "Password & ID Wallet permet de mémoriser les abonnements et dates saisis manuellement. L’app ne consulte pas vos factures ni votre banque et ne détecte ou résilie aucun abonnement automatiquement."],
-    "es": ["Cómo revisar las suscripciones antes del próximo cobro", "Una lista para comprobar precios, periodos y fechas reales de renovación.", "Tu lista debe incluir los servicios facturados directamente, además de los que pagas mediante Apple. El icono de una aplicación no identifica necesariamente quién te cobra.", ["En el iPhone, abre Ajustes, pulsa tu nombre y después Suscripciones. Comprueba la fecha de renovación o vencimiento.", "Revisa recibos y extractos para encontrar servicios facturados directamente; confirma el importe, la moneda y la periodicidad con el proveedor.", "Crea una ficha privada por suscripción con nombre, coste, periodo y próxima renovación. Elige un día anterior para decidir si continuar.", "Si quieres cancelar, hazlo con el proveedor que factura, comprueba la confirmación y actualiza tu lista después."], "Un plan de 6 € al mes y otro de 48 € al año cuestan en total 120 € al año si no cambian los precios. Los cobros tienen fechas diferentes; regístralas por separado.", "Password & ID Wallet permite guardar manualmente planes y fechas. No accede a tu cuenta bancaria ni al historial de facturación de Apple, y no detecta ni cancela suscripciones automáticamente."],
-    "zh-hans": ["如何在扣款前整理和检查订阅续费？", "按真实账单整理费用、周期和续费日期，不漏掉直接向商家购买的订阅。", "只查苹果订阅不一定完整，有些服务是直接向商家付费的。整理时先确认实际扣款方，别只看App名称。", ["打开iPhone设置，点击自己的Apple账户名称，进入订阅，查看实际显示的续费或到期日期。", "核对近期账单和服务商的收据，找到直接向商家付费的项目；以官方信息确认金额、币种和周期。", "为每项订阅建一条私人记录：名称、金额、周期、下次续费日，并在续费前留出决定时间。", "不想继续付费时，到实际扣款的服务商取消，确认取消结果后再更新自己的记录。"], "示例：一个每月6美元的订阅和一个每年48美元的订阅，如果价格不变，每年合计120美元。但两者实际扣款日必须分开记录。", "密码证件夹可手动记录订阅及日期；不连接银行或苹果账单历史，不自动发现订阅，也不会替你取消。"],
-    "zh-hant": ["如何在扣款前整理及檢查訂閱續約？", "依實際帳單整理金額、週期與續約日，避免漏掉直接向服務商付費的項目。", "只查 Apple 訂閱未必完整，部分服務是直接向商家付費。請先確認實際扣款的服務商，而不是只看 App 名稱。", ["開啟 iPhone 設定，點一下 Apple 帳號名稱，再開啟訂閱，查看續約或到期日期。", "核對近期帳單與服務收據，找出直接向商家付費的項目；依官方資料確認金額、幣別和週期。", "每項訂閱各建一筆私人記錄：名稱、費用、週期、下次續約日，並提前安排決定是否續約的日期。", "若不想繼續付費，請到實際扣款的服務商取消，確認取消結果後再更新記錄。"], "例如一項每月 6 美元的訂閱與一項每年 48 美元的訂閱，價格不變時一年合計 120 美元。兩項扣款日期需分別記錄。", "密碼證件夾可手動記錄訂閱和日期，不會讀取銀行或 Apple 帳單紀錄，也不會自動偵測或取消訂閱。"]
-  }
+ "multiple-logins-same-website": {
+  "source": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf",
+  "related": "/features/passwords-and-ids/",
+  "en": [
+   "How to organize multiple logins for the same website",
+   "Keep personal, work and family accounts separate without mixing up passwords.",
+   "If the same service has two accounts, the website name alone does not tell you which login to use. Give each account its own record, and name it by purpose rather than storing two passwords in one note.",
+   [
+    "Create one entry per username. Use a title such as Mail — personal or Mail — work; these are fictional labels.",
+    "Record the official login address and corresponding username. Avoid copying passwords into shared notes or spreadsheets.",
+    "Give each account a unique password. Enable the service’s own multifactor authentication if offered.",
+    "When a password changes, update only that matching account record after confirming the new login works."
+   ],
+   "Example: a personal mailbox and a second mailbox for freelance invoices have different email addresses. Searching for the service should reveal two clearly named records, not one mixed entry.",
+   "Password & ID Wallet supports manually organized login records, usernames, websites and search. It does not change the website password for you. Use an employer-approved vault for work accounts if required."
+  ],
+  "de": [
+   "Mehrere Konten derselben Website übersichtlich verwalten",
+   "Private und berufliche Logins unterscheiden, ohne Passwörter zu verwechseln.",
+   "Wenn Sie bei demselben Dienst zwei Konten haben, reicht der Name der Website nicht aus. Führen Sie für jedes Konto einen eigenen Eintrag mit einem eindeutigen Zweck.",
+   [
+    "Legen Sie pro Benutzername einen Eintrag an, etwa E-Mail – privat und E-Mail – beruflich (fiktive Beispiele).",
+    "Notieren Sie die offizielle Anmeldeadresse und den passenden Benutzernamen. Keine Passwörter in gemeinsam genutzte Tabellen kopieren.",
+    "Verwenden Sie für jedes Konto ein eigenes Passwort und aktivieren Sie nach Möglichkeit die Mehrfaktor-Authentifizierung beim Anbieter.",
+    "Ändern Sie nach einem Passwortwechsel nur den passenden Eintrag, sobald die neue Anmeldung funktioniert."
+   ],
+   "Ein Postfach für private Nachrichten und eines für Rechnungen haben unterschiedliche Adressen. Die Suche nach dem Dienst sollte beide eindeutig benannten Einträge zeigen.",
+   "Password & ID Wallet unterstützt manuell angelegte Zugangsdaten, Website-Adressen und die Suche. Die App ändert keine Passwörter beim Anbieter. Für Arbeitskonten gelten die Regeln Ihres Arbeitgebers."
+  ],
+  "ja": [
+   "同じサイトにある複数アカウントを整理する方法",
+   "個人用・仕事用のログイン情報を混同しないための管理手順。",
+   "同じサービスを複数のアカウントで利用する場合、サービス名だけではどのアカウントか分かりません。用途ごとに別の記録を作りましょう。",
+   [
+    "ユーザー名ごとに記録を1件作成し、例として「メール・個人用」「メール・仕事用」と名前を付けます。",
+    "正規のログインURLと対応するユーザー名を記録します。共有メモや表計算ファイルにパスワードを書かないでください。",
+    "アカウントごとに異なるパスワードを使い、可能な場合はサービス側で多要素認証を設定します。",
+    "パスワード変更後は、新しい情報でログインできることを確認し、該当する記録だけを更新します。"
+   ],
+   "個人のメールと請求書用メールでは、メールアドレスが異なります。サービス名で検索したとき、用途の違う2件が見つかるように命名すると便利です。",
+   "Password & ID Walletではログイン情報、ユーザー名、サイトURLを手動で管理・検索できます。サービス側のパスワードを変更する機能ではありません。業務アカウントは勤務先の規定に従ってください。"
+  ],
+  "fr": [
+   "Organiser plusieurs comptes sur un même site",
+   "Distinguer les identifiants personnels et professionnels sans les confondre.",
+   "Lorsque deux comptes utilisent le même service, le nom du site ne suffit pas. Créez une fiche par compte, avec un nom qui précise son usage.",
+   [
+    "Créez une fiche par identifiant : par exemple Courriel – personnel et Courriel – professionnel, deux exemples fictifs.",
+    "Notez l’adresse officielle de connexion et l’identifiant correspondant. Évitez les mots de passe dans un tableau partagé.",
+    "Utilisez un mot de passe différent pour chaque compte et activez l’authentification multifacteur auprès du service si possible.",
+    "Après un changement de mot de passe, vérifiez la connexion puis modifiez uniquement la fiche du compte concerné."
+   ],
+   "Une boîte personnelle et une boîte destinée aux factures ont des adresses distinctes. En recherchant le nom du service, vous devez retrouver les deux fiches clairement nommées.",
+   "Password & ID Wallet permet d’organiser manuellement les identifiants, sites et mots de passe, et de les rechercher. L’app ne modifie pas les mots de passe sur les sites. Pour un compte professionnel, respectez les règles de votre employeur."
+  ],
+  "es": [
+   "Cómo organizar varias cuentas del mismo sitio web",
+   "Separa los accesos personales y laborales sin confundir contraseñas.",
+   "Si utilizas dos cuentas en el mismo servicio, el nombre de la web no basta. Crea una ficha independiente por cuenta y nómbrala según su función.",
+   [
+    "Crea una ficha por nombre de usuario, por ejemplo Correo – personal y Correo – trabajo (etiquetas ficticias).",
+    "Anota la URL oficial de acceso y el nombre de usuario adecuado; evita guardar contraseñas en hojas compartidas.",
+    "Usa una contraseña distinta para cada cuenta y activa la autenticación multifactor en el propio servicio cuando esté disponible.",
+    "Después de cambiar una contraseña, prueba el acceso nuevo y actualiza solamente la ficha correspondiente."
+   ],
+   "Una dirección de correo personal y otra dedicada a facturas son cuentas separadas. Una búsqueda del servicio debe mostrar ambas fichas con nombres claros.",
+   "Password & ID Wallet permite organizar y buscar credenciales introducidas manualmente, nombres de usuario y sitios web. No modifica contraseñas en los servicios. En cuentas laborales, respeta las normas de tu organización."
+  ],
+  "zh-hans": [
+   "同一个网站有多个账号，怎么整理密码？",
+   "区分个人与工作账号，避免登录时选错密码。",
+   "不止一个账号时，仅按照网站名保存很容易混淆。按账号用途分别建一条记录，而不是把多个密码挤在同一条备注里。",
+   [
+    "每个用户名单独建一条记录，例如“邮箱·个人”“邮箱·工作”，均为虚构示例名称。",
+    "填写网站的官方登录地址及对应用户名，不将密码复制到共享笔记或表格。",
+    "不同账号使用不同密码；网站支持多因素验证时，在网站自身设置中开启。",
+    "改密码时先在网站确认新密码可登录，再只更新相应的那条记录。"
+   ],
+   "比如个人邮箱和自由职业收发账单的邮箱，登录地址相同而邮箱地址不同。搜索服务名称时，两条清晰区分用途的记录比一条混合备注更实用。",
+   "密码证件夹支持手动整理账号、用户名、网站与密码并搜索记录；不会自动为你修改网站密码。工作账号请遵守所在单位的密码管理制度。"
+  ],
+  "zh-hant": [
+   "同一個網站有多個帳號，如何整理密碼？",
+   "區分個人與工作帳號，避免登入時選錯密碼。",
+   "同一服務有多個帳號時，單靠網站名稱很容易混淆。依照帳號用途各建立一筆記錄，而不是把多組密碼放進同一則備註。",
+   [
+    "每個使用者名稱各建一筆，例如「信箱・個人」「信箱・工作」，皆為虛構示例。",
+    "填寫官方登入網址及對應使用者名稱；不要將密碼複製到共用筆記或試算表。",
+    "每個帳號使用不同密碼，若服務支援多因素驗證，請在服務本身設定。",
+    "變更密碼後先確認可用新密碼登入，再只修改對應的那筆記錄。"
+   ],
+   "個人信箱和用於收發帳單的信箱可能使用相同登入網址，但電子郵件地址不同。搜尋服務名稱時，應看見用途清楚的兩筆記錄。",
+   "密碼證件夾支援手動整理登入資訊、使用者名稱、網站及密碼，並搜尋記錄；不會替你變更網站密碼。工作帳號須遵守組織規範。"
+  ]
+ },
+ "subscription-renewal-audit": {
+  "source": "https://support.apple.com/en-us/118428",
+  "related": "/subscription-tracker/",
+  "en": [
+   "How to audit subscription renewals before the next charge",
+   "A practical checklist for finding renewals and recording the real billing date.",
+   "A subscription list is only useful if it includes the subscriptions billed outside Apple as well as those billed through your Apple Account. Start with the source of each charge instead of guessing from its app icon.",
+   [
+    "Open iPhone Settings, select your Apple Account name, then Subscriptions. Review active plans and the displayed renewal or expiry date.",
+    "Check recent statements and service receipts for plans billed directly by the provider. Verify the amount, currencies and billing interval with the provider.",
+    "Create a private record for each plan with its name, cost, billing interval and next renewal. Mark the date you need to decide before renewing.",
+    "If you want to stop a plan, cancel through the actual billing provider and check its confirmation; update your own record afterwards."
+   ],
+   "Example: one $6 monthly plan and one $48 annual plan cost $120 over a full year if prices stay unchanged. They need separate dates; the annual charge is not $4 every month.",
+   "Password & ID Wallet can hold manually recorded recurring plans and dates. It is not connected to your bank or Apple billing history, does not automatically discover plans, and does not cancel them."
+  ],
+  "de": [
+   "Abos vor der nächsten Abbuchung überprüfen",
+   "Eine Checkliste für Verlängerungen, Kosten und tatsächliche Abrechnungstermine.",
+   "Eine Aboliste sollte auch Verträge enthalten, die nicht über Apple bezahlt werden. Beginnen Sie mit der tatsächlichen Abrechnung und nicht mit dem App-Symbol.",
+   [
+    "Öffnen Sie Einstellungen, tippen Sie auf Ihren Apple-Account-Namen und dann auf Abonnements. Prüfen Sie die angezeigten Verlängerungs- oder Ablaufdaten.",
+    "Suchen Sie in Abrechnungen und Kaufbelegen nach direkt beim Anbieter bezahlten Verträgen. Prüfen Sie Betrag, Währung und Abrechnungsintervall.",
+    "Notieren Sie für jedes Abo Namen, Kosten, Intervall und nächstes Verlängerungsdatum. Planen Sie einen Termin für Ihre Entscheidung davor.",
+    "Kündigen Sie beim tatsächlich abrechnenden Anbieter, prüfen Sie die Kündigungsbestätigung und aktualisieren Sie anschließend Ihre Liste."
+   ],
+   "Ein Abo für 6 € monatlich und eines für 48 € jährlich kosten bei unveränderten Preisen insgesamt 120 € pro Jahr. Für die beiden Verträge sind unterschiedliche Termine nötig.",
+   "Password & ID Wallet kann manuell erfasste Abos und Termine speichern. Die App liest keine Bank- oder Apple-Abrechnungen aus, entdeckt keine automatisch und kündigt keine Verträge."
+  ],
+  "ja": [
+   "次回の請求前にサブスクを見直す方法",
+   "料金と更新日を確認して、継続するか判断するためのチェックリスト。",
+   "Apple経由のサブスクリプションだけでなく、サービス会社と直接契約したプランも確認することが大切です。アプリ名だけで請求元を判断しないようにしましょう。",
+   [
+    "iPhoneの設定で自分のApple Account名を開き、「サブスクリプション」を選んで更新日や終了日を確認します。",
+    "利用明細や購入メールから直接契約のプランも見つけ、料金、通貨、請求周期を公式の契約情報で確認します。",
+    "各プランの名前、料金、請求周期、次回更新日を自分用のリストに記録し、更新前に判断する日を決めます。",
+    "解約する場合は実際の請求元で手続きし、解約完了を確認してから記録を更新します。"
+   ],
+   "たとえば月額600円と年額4,800円の契約は、料金が変わらなければ年額合計12,000円です。それぞれ実際の請求日を別々に管理しましょう。",
+   "Password & ID Walletではサブスク情報や日付を手動で管理できます。銀行やAppleの請求履歴とは連携せず、契約の自動検出や解約は行いません。"
+  ],
+  "fr": [
+   "Faire le point sur ses abonnements avant le renouvellement",
+   "Une liste pratique pour retrouver les dépenses récurrentes et leurs dates de facturation.",
+   "Une bonne liste comprend aussi les abonnements facturés directement par un fournisseur, pas seulement ceux payés via Apple. Vérifiez d’abord la source réelle de chaque prélèvement.",
+   [
+    "Sur iPhone, ouvrez Réglages, votre nom puis Abonnements. Vérifiez les dates de renouvellement ou de fin affichées.",
+    "Consultez les relevés et reçus des services facturés directement. Confirmez le montant, la devise et la périodicité auprès du fournisseur.",
+    "Créez une fiche privée par abonnement avec le nom, le coût, la périodicité et la prochaine échéance. Fixez une date de décision avant celle-ci.",
+    "Pour arrêter une offre, résiliez-la auprès du fournisseur qui facture, vérifiez la confirmation, puis mettez votre fiche à jour."
+   ],
+   "Un abonnement de 6 € par mois et un autre de 48 € par an représentent 120 € sur douze mois si les prix restent inchangés. Leurs dates réelles de débit sont différentes.",
+   "Password & ID Wallet permet de mémoriser les abonnements et dates saisis manuellement. L’app ne consulte pas vos factures ni votre banque et ne détecte ou résilie aucun abonnement automatiquement."
+  ],
+  "es": [
+   "Cómo revisar las suscripciones antes del próximo cobro",
+   "Una lista para comprobar precios, periodos y fechas reales de renovación.",
+   "Tu lista debe incluir los servicios facturados directamente, además de los que pagas mediante Apple. El icono de una aplicación no identifica necesariamente quién te cobra.",
+   [
+    "En el iPhone, abre Ajustes, pulsa tu nombre y después Suscripciones. Comprueba la fecha de renovación o vencimiento.",
+    "Revisa recibos y extractos para encontrar servicios facturados directamente; confirma el importe, la moneda y la periodicidad con el proveedor.",
+    "Crea una ficha privada por suscripción con nombre, coste, periodo y próxima renovación. Elige un día anterior para decidir si continuar.",
+    "Si quieres cancelar, hazlo con el proveedor que factura, comprueba la confirmación y actualiza tu lista después."
+   ],
+   "Un plan de 6 € al mes y otro de 48 € al año cuestan en total 120 € al año si no cambian los precios. Los cobros tienen fechas diferentes; regístralas por separado.",
+   "Password & ID Wallet permite guardar manualmente planes y fechas. No accede a tu cuenta bancaria ni al historial de facturación de Apple, y no detecta ni cancela suscripciones automáticamente."
+  ],
+  "zh-hans": [
+   "如何在扣款前整理和检查订阅续费？",
+   "按真实账单整理费用、周期和续费日期，不漏掉直接向商家购买的订阅。",
+   "只查苹果订阅不一定完整，有些服务是直接向商家付费的。整理时先确认实际扣款方，别只看App名称。",
+   [
+    "打开iPhone设置，点击自己的Apple账户名称，进入订阅，查看实际显示的续费或到期日期。",
+    "核对近期账单和服务商的收据，找到直接向商家付费的项目；以官方信息确认金额、币种和周期。",
+    "为每项订阅建一条私人记录：名称、金额、周期、下次续费日，并在续费前留出决定时间。",
+    "不想继续付费时，到实际扣款的服务商取消，确认取消结果后再更新自己的记录。"
+   ],
+   "示例：一个每月6美元的订阅和一个每年48美元的订阅，如果价格不变，每年合计120美元。但两者实际扣款日必须分开记录。",
+   "密码证件夹可手动记录订阅及日期；不连接银行或苹果账单历史，不自动发现订阅，也不会替你取消。"
+  ],
+  "zh-hant": [
+   "如何在扣款前整理及檢查訂閱續約？",
+   "依實際帳單整理金額、週期與續約日，避免漏掉直接向服務商付費的項目。",
+   "只查 Apple 訂閱未必完整，部分服務是直接向商家付費。請先確認實際扣款的服務商，而不是只看 App 名稱。",
+   [
+    "開啟 iPhone 設定，點一下 Apple 帳號名稱，再開啟訂閱，查看續約或到期日期。",
+    "核對近期帳單與服務收據，找出直接向商家付費的項目；依官方資料確認金額、幣別和週期。",
+    "每項訂閱各建一筆私人記錄：名稱、費用、週期、下次續約日，並提前安排決定是否續約的日期。",
+    "若不想繼續付費，請到實際扣款的服務商取消，確認取消結果後再更新記錄。"
+   ],
+   "例如一項每月 6 美元的訂閱與一項每年 48 美元的訂閱，價格不變時一年合計 120 美元。兩項扣款日期需分別記錄。",
+   "密碼證件夾可手動記錄訂閱和日期，不會讀取銀行或 Apple 帳單紀錄，也不會自動偵測或取消訂閱。"
+  ]
+ },
+ "update-saved-password-after-reset": {
+  "source": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf",
+  "related": "/features/passwords-and-ids/",
+  "en": [
+   "How to update a saved password after resetting it",
+   "Avoid keeping the old password in your private records after a successful reset.",
+   "A successful password reset changes the service’s credentials, not the notes or vault record you created earlier. Updating the right record is a separate task.",
+   [
+    "Open the service directly from its official website or app rather than following an unexpected reset link.",
+    "Complete the service’s reset with a new unique password, and verify that the new login works.",
+    "Search your private records by service and username. Edit the matching record only; do not overwrite another account on the same website.",
+    "Remove obsolete copies from your own unsecured notes once you have confirmed access. Keep any recovery information according to the provider’s guidance."
+   ],
+   "Fictional example: the account called “Email — personal” was reset; the separate “Email — invoices” record remains unchanged.",
+   "Password & ID Wallet lets you edit manually saved credentials and find them by search. It cannot reset passwords, detect a provider-side change, or recover a forgotten service password."
+  ],
+  "de": [
+   "Gespeichertes Passwort nach dem Zurücksetzen aktualisieren",
+   "So bleibt der passende private Eintrag nach einer Passwortänderung aktuell.",
+   "Das Zurücksetzen beim Anbieter ändert nicht automatisch einen zuvor manuell erfassten Tresoreintrag. Die eigene Dokumentation muss separat aktualisiert werden.",
+   [
+    "Öffnen Sie die offizielle Website oder App des Anbieters, nicht einen unerwarteten Link aus einer Nachricht.",
+    "Setzen Sie dort das Passwort zurück, wählen Sie ein neues, einzigartiges Passwort und prüfen Sie die Anmeldung.",
+    "Suchen Sie in Ihren privaten Einträgen nach Dienst und Benutzername. Ändern Sie nur das betreffende Konto.",
+    "Entfernen Sie unnötige alte Kopien aus ungeschützten Notizen, wenn der neue Zugang funktioniert."
+   ],
+   "Fiktiv: Das Passwort für „E-Mail – privat“ wurde geändert; der Eintrag „E-Mail – Rechnungen“ bleibt unverändert.",
+   "Password & ID Wallet ermöglicht die Bearbeitung und Suche manuell gespeicherter Zugänge. Die App setzt keine Passwörter beim Anbieter zurück und erkennt Änderungen dort nicht automatisch."
+  ],
+  "ja": [
+   "パスワード再設定後に保存済みの情報を更新する方法",
+   "古いパスワードを残さず、正しいアカウント情報だけを更新する手順。",
+   "サービス側で再設定しても、手動で作成した記録の内容は自動では変わりません。ログインを確認してから記録を更新しましょう。",
+   [
+    "不審な通知のリンクではなく、公式サイトや公式アプリを直接開きます。",
+    "サービス側で新しい固有のパスワードを設定し、ログインできることを確認します。",
+    "サービス名とユーザー名で自分の記録を検索し、対象のアカウントだけを編集します。",
+    "新しい情報でアクセス可能になったら、保護されていない古いメモなどに不要なコピーが残っていないか確認します。"
+   ],
+   "例：「メール・個人用」のパスワードを変更しても「メール・請求書用」の記録は変更しません。",
+   "Password & ID Walletでは手動で保存したログイン情報を検索・編集できます。サービス側での変更の自動検出、再設定、忘れたパスワードの復旧は行いません。"
+  ],
+  "fr": [
+   "Mettre à jour un mot de passe enregistré après sa réinitialisation",
+   "Éviter de conserver un ancien mot de passe dans sa fiche privée.",
+   "Lorsque vous réinitialisez un mot de passe sur un service, la fiche créée manuellement auparavant ne change pas. Il faut la mettre à jour séparément.",
+   [
+    "Ouvrez directement le site ou l’application officielle, plutôt qu’un lien de réinitialisation inattendu.",
+    "Choisissez un nouveau mot de passe unique auprès du service et vérifiez la connexion.",
+    "Recherchez le nom du service et l’identifiant dans vos fiches privées. Modifiez uniquement le compte concerné.",
+    "Lorsque l’accès est confirmé, éliminez les anciennes copies inutiles conservées dans des notes non protégées."
+   ],
+   "Exemple fictif : le mot de passe de « Courriel – personnel » est modifié ; la fiche « Courriel – factures » reste identique.",
+   "Password & ID Wallet permet de rechercher et modifier les identifiants saisis manuellement. L’application ne réinitialise pas les mots de passe et ne détecte pas automatiquement les changements du fournisseur."
+  ],
+  "es": [
+   "Cómo actualizar una contraseña guardada después de restablecerla",
+   "Evita conservar la contraseña antigua en tu ficha privada.",
+   "Cambiar la contraseña en un servicio no modifica automáticamente una ficha que creaste manualmente. Actualízala después de confirmar el nuevo acceso.",
+   [
+    "Abre directamente la web o aplicación oficial del servicio, no un enlace inesperado de restablecimiento.",
+    "Completa el proceso con una contraseña nueva y única; comprueba que puedes entrar.",
+    "Busca el servicio y nombre de usuario en tus fichas; modifica solo la cuenta que corresponde.",
+    "Cuando confirmes el acceso, elimina copias antiguas innecesarias de notas sin protección."
+   ],
+   "Ejemplo ficticio: cambia «Correo – personal», no la ficha independiente de «Correo – facturas».",
+   "Password & ID Wallet permite buscar y editar credenciales guardadas manualmente. No restablece contraseñas en otros servicios ni detecta automáticamente sus cambios."
+  ],
+  "zh-hans": [
+   "重置密码后，如何更新已保存的账号记录？",
+   "确认新密码可用后，只更新正确的那一条记录。",
+   "在网站完成密码重置，并不意味着之前手动记录的密码也自动修改了。确认登录成功之后再整理自己的记录。",
+   [
+    "直接打开服务的官方网站或官方App，不要随意点开陌生的重置链接。",
+    "在服务商页面完成重置并使用新的独立密码，确认新密码可以登录。",
+    "按照服务名和用户名搜索私人记录，只编辑这一个账号。",
+    "确认恢复访问后，检查未受保护的笔记中是否还保留不再需要的旧密码副本。"
+   ],
+   "虚构示例：“邮箱·个人”的密码修改了，但“邮箱·账单”是另一个账号，不需要一起修改。",
+   "密码证件夹支持搜索和编辑手动记录的账号信息；不替你重置、找回网站密码，也不会自动感知服务商端的密码变化。"
+  ],
+  "zh-hant": [
+   "重設密碼後，如何更新已儲存的帳號記錄？",
+   "確認新密碼可登入後，只更新正確的那筆資料。",
+   "在網站完成密碼重設，不代表之前手動儲存的資料會自動更動。需要在確認登入成功後再整理自己的記錄。",
+   [
+    "直接開啟服務的官方網站或 App，不要點選陌生的重設連結。",
+    "在服務商網站完成重設，設定新的獨立密碼，確認可以登入。",
+    "按服務名稱和使用者名稱搜尋私人記錄，只編輯這個帳號。",
+    "確認恢復存取後，查看未受保護的筆記是否仍留有不必要的舊副本。"
+   ],
+   "虛構範例：「信箱・個人」的密碼已變更，但「信箱・帳單」是另一個帳號，不需要一起更動。",
+   "密碼證件夾支援搜尋與編輯手動記錄的帳號資訊，不代替你重設或取回網站密碼，也不會自動偵測服務商的變更。"
+  ]
+ },
+ "membership-card-renewal-checklist": {
+  "source": "https://apps.apple.com/app/id6793384013",
+  "related": "/features/expiry-reminders/",
+  "en": [
+   "How to organize membership cards and renewal dates",
+   "Keep gym, club and professional membership cards easy to find when they expire.",
+   "A membership card can contain a different date from the membership contract, and an automatic renewal may have its own conditions. Keep the issuer’s actual membership dates separate from a card’s printed validity.",
+   [
+    "Check each provider’s active membership status and the validity printed on the card.",
+    "Create a record containing the issuer, member name or alias, relevant membership ID and expiration date. Avoid recording unnecessary information.",
+    "Choose a review date ahead of renewal; check if a reminder is enabled on your device.",
+    "After renewing, confirm the new date with the issuer and replace the old details. A photograph or private record is not guaranteed to be accepted for admission."
+   ],
+   "Fictional example: a fitness club card says valid until 31 March, but a separate contract bills every month. Track the card date and contract renewal as different facts.",
+   "Password & ID Wallet supports saving membership card information, document photos and validity dates. It does not verify membership status, renew a membership or replace an official access credential."
+  ],
+  "de": [
+   "Mitgliedskarten und Verlängerungstermine organisieren",
+   "Fitnessstudio-, Vereins- und andere Mitgliedskarten mit den richtigen Terminen erfassen.",
+   "Das Ablaufdatum der Karte kann vom Vertrag abweichen. Eine automatische Verlängerung hat eigene Bedingungen. Halten Sie die Angaben des Ausstellers auseinander.",
+   [
+    "Prüfen Sie beim Anbieter den Mitgliedsstatus und das auf der Karte angegebene Gültigkeitsdatum.",
+    "Erfassen Sie Anbieter, Mitgliedsname oder Kürzel, Mitgliedsnummer falls erforderlich und Ablaufdatum. Verzichten Sie auf unnötige Daten.",
+    "Planen Sie rechtzeitig einen Prüftermin; kontrollieren Sie, ob Erinnerungen auf dem Gerät aktiviert sind.",
+    "Bestätigen Sie nach einer Verlängerung das neue Datum beim Anbieter und aktualisieren Sie die Einträge. Ein privater Kartenscan garantiert keinen Zutritt."
+   ],
+   "Fiktiv: Die Studiokarte ist bis 31. März gültig, während der Vertrag monatlich abgerechnet wird. Das sind zwei verschiedene Termine.",
+   "Password & ID Wallet kann Mitgliedskarten, Dokumentfotos und Gültigkeitsdaten speichern. Die App prüft keine Mitgliedschaft, verlängert sie nicht und ersetzt keine offizielle Zutrittskarte."
+  ],
+  "ja": [
+   "会員証と更新日を整理する方法",
+   "ジムやクラブなどの会員証を、更新時にすぐ確認できるようにしましょう。",
+   "会員証に印字された有効期限と、会費の契約期間が異なる場合があります。会員証の期限と契約更新の条件を別に確認しましょう。",
+   [
+    "発行元で現在の会員資格とカードに記載された有効期限を確認します。",
+    "発行元、会員名または識別用の名前、必要な会員番号、有効期限を記録します。不要な個人情報は入れないようにします。",
+    "更新前に確認する日を決め、端末側で必要な通知が使える状態か確認します。",
+    "更新後は新しい期限を発行元で確認して記録を変更します。写真や個人用の記録が入館時に使えるとは限りません。"
+   ],
+   "例：ジムの会員証は3月31日まで、契約は毎月請求される場合があります。この2つの日付は別物です。",
+   "Password & ID Walletでは会員証情報、書類写真、有効期限を保存できます。会員資格の確認や更新を行うものではなく、公式の入館証に代わるものでもありません。"
+  ],
+  "fr": [
+   "Organiser ses cartes de membre et leurs dates de renouvellement",
+   "Retrouvez les cartes de club, de salle de sport ou d’association quand leur validité arrive à échéance.",
+   "La date imprimée sur une carte peut différer de la durée du contrat d’adhésion. Un renouvellement automatique a parfois ses propres conditions.",
+   [
+    "Vérifiez auprès de l’organisme le statut de votre adhésion et la date imprimée sur la carte.",
+    "Créez une fiche avec l’organisme, le nom ou pseudonyme du membre, le numéro nécessaire et la date de fin. Limitez les données aux informations utiles.",
+    "Choisissez une date de vérification avant l’échéance et contrôlez les réglages de rappel de votre appareil.",
+    "Après le renouvellement, confirmez la nouvelle date auprès de l’organisme puis actualisez la fiche. Une photo n’est pas forcément acceptée à l’entrée."
+   ],
+   "Exemple fictif : une carte de salle est valide jusqu’au 31 mars, mais le contrat est facturé tous les mois. Notez ces deux informations séparément.",
+   "Password & ID Wallet peut enregistrer les cartes de membre, photos et dates de validité. L’application ne confirme pas l’adhésion, ne la renouvelle pas et ne remplace pas un justificatif officiel."
+  ],
+  "es": [
+   "Cómo organizar carnés de socio y fechas de renovación",
+   "Localiza tus carnés de gimnasio, club y asociación antes de que pierdan vigencia.",
+   "La fecha impresa en un carné puede ser distinta de la duración del contrato. La renovación automática puede tener condiciones propias.",
+   [
+    "Comprueba con la entidad el estado de tu afiliación y la fecha impresa en el carné.",
+    "Crea una ficha con entidad, nombre o alias, número de socio si es necesario y caducidad. Evita guardar datos innecesarios.",
+    "Elige una fecha de revisión antes de la renovación y comprueba los avisos disponibles en tu dispositivo.",
+    "Tras renovar, verifica la nueva fecha con la entidad y actualiza los datos. Una fotografía no garantiza que te permitan acceder."
+   ],
+   "Ejemplo ficticio: el carné del gimnasio vence el 31 de marzo pero el contrato se cobra cada mes. Son dos datos distintos.",
+   "Password & ID Wallet permite guardar datos del carné, fotos y fechas de validez. No verifica afiliaciones, no las renueva y no sustituye una credencial de acceso oficial."
+  ],
+  "zh-hans": [
+   "会员卡和续费日期怎么整理？",
+   "整理健身房、俱乐部等会员卡，提前检查有效期限。",
+   "卡面有效期与会员协议可能不是一回事，自动续费也可能有单独条款。核对发卡机构的真实日期，不要混淆。",
+   [
+    "向服务商核对当前会员状态和卡面有效期。",
+    "记录发卡机构、会员名或方便识别的简称、必要的会员编号与有效期，尽量不保存无关信息。",
+    "在到期前留出检查时间，确认设备上的提醒是否开启。",
+    "续费之后向发卡方确认日期，再更新自己的记录。保存的照片不一定能作为入场凭证。"
+   ],
+   "虚构示例：健身会籍卡面有效至3月31日，但合同按月扣款；卡面期限和合同扣款应分开记录。",
+   "密码证件夹支持保存会员卡信息、证件照片和有效日期；不核验会员资格、不代办续费，也不替代官方入场证件。"
+  ],
+  "zh-hant": [
+   "會員卡及續約日期如何整理？",
+   "整理健身房、俱樂部等會員卡，到期前及時檢查。",
+   "卡面有效日期可能與會員合約不同，自動續約也有自己的條款。請核對發卡機構的真實日期。",
+   [
+    "向服務商確認目前會員資格及卡面有效日期。",
+    "記錄發卡機構、會員姓名或方便識別的簡稱、必要會員編號及有效期，避免儲存無關資料。",
+    "在到期前安排檢查日期，確認裝置的提醒設定。",
+    "續約後向發卡方確認新日期，再更新私人記錄。照片不一定可當作入場憑證。"
+   ],
+   "虛構範例：健身房會員卡有效至3月31日，但合約按月扣款；這是不同的資訊，應分開記錄。",
+   "密碼證件夾支援儲存會員卡資訊、證件照片及有效日期；不驗證會員資格、不代辦續約，也不代替官方入場憑證。"
+  ]
+ },
+ "subscription-cancellation-record": {
+  "source": "https://support.apple.com/en-us/118428",
+  "related": "/subscription-tracker/",
+  "en": [
+   "How to keep a record of a cancelled subscription",
+   "Record the confirmation and actual end date rather than assuming you will not be charged again.",
+   "A plan may remain accessible until the end of its billing period even after cancellation. Keep a written record of what the billing provider actually confirmed.",
+   [
+    "Cancel at the provider that bills you, not by deleting the app.",
+    "Check the confirmation and the displayed expiry date. If you cannot find the plan in Apple Subscriptions, check your receipts for the billing provider.",
+    "Update your private subscription record with the cancellation date, confirmed expiry and any confirmation reference. Check the next statement if necessary."
+   ],
+   "Example: cancellation on 3 May, access confirmed until 20 May. The cancellation and access end dates are different.",
+   "Password & ID Wallet lets you manually record a subscription and notes. It cannot determine billing status, guarantee refunds or cancel services."
+  ],
+  "de": [
+   "Eine gekündigte Mitgliedschaft oder ein Abo dokumentieren",
+   "Kündigung und bestätigtes Ablaufdatum getrennt festhalten.",
+   "Ein Abo kann nach der Kündigung bis zum Ende des bezahlten Zeitraums nutzbar bleiben. Maßgeblich ist die Bestätigung des abrechnenden Anbieters.",
+   [
+    "Kündigen Sie beim abrechnenden Anbieter, nicht durch Löschen der App.",
+    "Prüfen Sie Bestätigung und Ablaufdatum. Fehlt ein Abo in Apple, suchen Sie auf dem Beleg nach dem Anbieter.",
+    "Notieren Sie Kündigungsdatum, bestätigtes Vertragsende und gegebenenfalls Bestätigungsnummer. Prüfen Sie bei Bedarf die nächste Abrechnung."
+   ],
+   "Beispiel: Kündigung am 3. Mai, Zugang bis 20. Mai bestätigt. Die beiden Daten sind verschieden.",
+   "Password & ID Wallet ermöglicht manuell erfasste Abos und Notizen, prüft aber keine Abrechnung, garantiert keine Erstattung und veranlasst keine Kündigung."
+  ],
+  "ja": [
+   "解約したサブスクの記録を残す方法",
+   "解約日と実際の利用終了日を分けて管理する方法。",
+   "解約しても支払い済みの期間は利用できる場合があります。請求元から確認できた内容を記録しましょう。",
+   [
+    "アプリの削除ではなく、実際に請求しているサービス側で解約します。",
+    "解約完了の案内と有効期限を確認します。Appleの一覧にない契約は領収書で請求元を確認します。",
+    "自分用のサブスク記録に解約日、確認済みの終了日、必要に応じて受付番号を記入します。必要なら次の明細も確認します。"
+   ],
+   "例：5月3日に解約したが、5月20日まで利用可能と確認できた場合、解約日と利用終了日は異なります。",
+   "Password & ID Walletはサブスクとメモを手動で管理するためのアプリです。請求状況の確認、返金の保証、契約解除は行いません。"
+  ],
+  "fr": [
+   "Conserver une trace d’un abonnement résilié",
+   "Distinguer la date de résiliation et la fin d’accès confirmée.",
+   "Après résiliation, une offre peut rester active jusqu’à la fin de la période payée. Conservez les informations confirmées par le fournisseur qui facture.",
+   [
+    "Résiliez auprès de ce fournisseur, et non en supprimant l’application.",
+    "Vérifiez la confirmation et la date de fin. Si l’offre n’apparaît pas chez Apple, retrouvez le fournisseur à partir du reçu.",
+    "Notez la date de résiliation, la date de fin et, si nécessaire, la référence de confirmation. Vérifiez le relevé suivant si besoin."
+   ],
+   "Exemple : résiliation le 3 mai, accès confirmé jusqu’au 20 mai. Il s’agit bien de dates différentes.",
+   "Password & ID Wallet permet de conserver une fiche et des notes saisies manuellement. L’app ne vérifie pas la facturation, ne garantit pas le remboursement et ne résilie aucun service."
+  ],
+  "es": [
+   "Cómo guardar un registro de una suscripción cancelada",
+   "Separa la fecha de cancelación de la fecha de finalización confirmada.",
+   "Después de cancelar, un plan puede seguir disponible hasta el fin del periodo pagado. Guarda lo que confirme el proveedor que realmente factura.",
+   [
+    "Cancela con el proveedor de facturación; borrar la app no equivale a cancelar.",
+    "Comprueba la confirmación y la caducidad. Si no aparece en Apple, identifica al proveedor con el recibo.",
+    "Anota la fecha de cancelación, la fecha de fin confirmada y la referencia si la necesitas. Revisa el próximo extracto cuando proceda."
+   ],
+   "Ejemplo: cancelación el 3 de mayo, acceso confirmado hasta el 20 de mayo. Las fechas son distintas.",
+   "Password & ID Wallet permite guardar registros y notas manuales. No comprueba el estado de cobro, no garantiza reembolsos ni cancela servicios."
+  ],
+  "zh-hans": [
+   "取消订阅之后，应该记录哪些信息？",
+   "区分取消日期和实际权益到期日期，留好确认记录。",
+   "取消后，已付费的时间段可能仍可使用。应当以真正扣款方发出的取消确认及结束日期为准。",
+   [
+    "在实际扣款的服务商处取消，而不是直接删除App。",
+    "核对取消确认和到期日；如果在苹果订阅列表里找不到，检查收据上的扣款方。",
+    "在私人订阅记录中注明取消日期、已确认的结束日期及必要的确认编号；有需要时检查下一期账单。"
+   ],
+   "例如5月3日取消，但服务商确认可以使用到5月20日。这是两个不同的日期。",
+   "密码证件夹可以手动保存订阅记录和备注，不确认账单状态、不保证退款，也不会代替用户取消。"
+  ],
+  "zh-hant": [
+   "取消訂閱之後，應該記錄哪些資訊？",
+   "區分取消日期與實際使用期限，保留確認記錄。",
+   "取消後，已付費的期間可能仍可使用。請以實際扣款方確認的取消結果和終了日期為準。",
+   [
+    "向實際扣款的服務商取消，而不是直接刪除 App。",
+    "核對取消確認和到期日；若 Apple 訂閱找不到該項目，查看收據上的扣款方。",
+    "在私人訂閱記錄注明取消日期、確認的終了日期及必要確認編號；如有需要，查看下期帳單。"
+   ],
+   "例如5月3日取消，但服務商確認可使用至5月20日。兩個日期並不相同。",
+   "密碼證件夾可以手動記錄訂閱及備註，不確認帳單狀態、不保證退款，也不代辦取消。"
+  ]
+ },
+ "close-unused-online-accounts": {
+  "source": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf",
+  "related": "/features/passwords-and-ids/",
+  "en": [
+   "A checklist for closing unused online accounts",
+   "Clear old logins without deleting the wrong record or leaving an account active.",
+   "Removing a saved login is not the same as closing the account with the provider. Check what you still need before removing an entry.",
+   [
+    "Identify the service and username, and confirm whether you still have active orders, recurring plans or data you need.",
+    "Use the service's official account settings to request closure if you choose, and review the provider's conditions. Save any necessary records separately.",
+    "After closure is confirmed, update or delete your private login record as appropriate. Do not delete another account with the same provider."
+   ],
+   "Example: a test shopping account uses an old email; your everyday account uses a different email. Close the exact unwanted account, not both.",
+   "Password & ID Wallet helps find and edit local login records. Removing its record does not close the external account."
+  ],
+  "de": [
+   "Checkliste zum Schließen ungenutzter Online-Konten",
+   "Alte Zugänge aufräumen, ohne versehentlich das falsche Konto zu löschen.",
+   "Das Entfernen eines gespeicherten Zugangs schließt kein Konto beim Anbieter. Prüfen Sie, was Sie vor einer Löschung noch benötigen.",
+   [
+    "Ermitteln Sie Dienst und Benutzername. Prüfen Sie laufende Bestellungen, Abos und benötigte Daten.",
+    "Nutzen Sie bei einer gewünschten Schließung die offiziellen Kontoeinstellungen, prüfen Sie die Bedingungen und sichern Sie erforderliche Unterlagen separat.",
+    "Aktualisieren oder entfernen Sie nach bestätigter Kontoschließung den passenden privaten Eintrag; lassen Sie andere Konten beim gleichen Anbieter unangetastet."
+   ],
+   "Beispiel: Ein Testkonto mit alter E-Mail-Adresse und Ihr Alltagskonto sind verschieden. Schließen Sie nur das unerwünschte Konto.",
+   "Password & ID Wallet hilft beim Suchen und Bearbeiten lokaler Einträge. Das Löschen eines Eintrags schließt das externe Konto nicht."
+  ],
+  "ja": [
+   "使っていないオンラインアカウントを退会するチェックリスト",
+   "必要なアカウントを誤って削除せず、古いログインを整理しましょう。",
+   "保存済みログイン情報を削除しても、サービス側のアカウントは削除されません。退会前に必要な情報がないか確認します。",
+   [
+    "サービス名、ユーザー名を確認し、進行中の注文や契約、必要なデータを確認します。",
+    "退会する場合は公式の設定から手続きし、条件を確認して必要な記録は別に保管します。",
+    "退会が確認できたら、該当する私人用ログイン記録を更新または削除します。他のアカウントは残します。"
+   ],
+   "例：古いメールで作った試験用の買い物アカウントと日常利用のアカウントは別です。不要な方だけを退会します。",
+   "Password & ID Walletは保存したログイン情報を検索・編集できます。アプリ内の記録削除だけでは外部サービスの退会にはなりません。"
+  ],
+  "fr": [
+   "Liste de vérification pour fermer des comptes inutilisés",
+   "Faire le tri dans ses identifiants sans fermer le mauvais compte.",
+   "Supprimer une fiche de connexion ne ferme pas le compte auprès du fournisseur. Identifiez les informations dont vous avez encore besoin.",
+   [
+    "Vérifiez le service, l’identifiant, les commandes en cours, les abonnements et les données utiles.",
+    "Si vous souhaitez fermer le compte, utilisez les paramètres officiels et lisez les conditions. Conservez séparément les documents nécessaires.",
+    "Après confirmation de la fermeture, actualisez ou supprimez la fiche privée correspondante, sans toucher aux autres comptes."
+   ],
+   "Exemple : un compte d’essai créé avec une ancienne adresse et votre compte habituel. Seul le premier doit être fermé.",
+   "Password & ID Wallet permet de rechercher et modifier les fiches locales. Supprimer une fiche ne ferme pas le compte externe."
+  ],
+  "es": [
+   "Lista de comprobación para cerrar cuentas que ya no utilizas",
+   "Ordena accesos antiguos sin cerrar la cuenta equivocada.",
+   "Eliminar una ficha de acceso no cierra la cuenta del proveedor. Antes de hacerlo, comprueba qué necesitas conservar.",
+   [
+    "Identifica el servicio y nombre de usuario. Revisa pedidos pendientes, suscripciones y datos que necesitas.",
+    "Si decides cerrar la cuenta, usa los ajustes oficiales, revisa las condiciones y guarda aparte los documentos necesarios.",
+    "Tras confirmar el cierre, actualiza o elimina la ficha privada correspondiente. No borres las otras cuentas del mismo proveedor."
+   ],
+   "Ejemplo: una cuenta de prueba con un correo antiguo y otra de uso diario. Cierra únicamente la que no necesitas.",
+   "Password & ID Wallet permite buscar y editar fichas locales. Eliminar la ficha no cierra la cuenta de otro servicio."
+  ],
+  "zh-hans": [
+   "注销不再使用的网站账号前的检查清单",
+   "清理旧账号记录，不误删仍在使用的账号。",
+   "删除私人密码记录不等于在服务商处注销账号。先确认还有没有未完成的事情及需要保存的数据。",
+   [
+    "核对网站、用户名、待处理订单、有效订阅和需要保留的数据。",
+    "若决定注销，从服务商官方设置操作，了解注销条件，另外保留必要资料。",
+    "确认注销成功后再更新或删除对应的私人账号记录，不要误删同一网站的其他账号。"
+   ],
+   "示例：曾用旧邮箱注册的测试购物账号与日常使用的账号是分开的，注销不需要的那一个即可。",
+   "密码证件夹支持查找和编辑本地账号记录。在App中删除记录，不代表外部账号已注销。"
+  ],
+  "zh-hant": [
+   "註銷不再使用的網站帳號前的檢查清單",
+   "整理舊帳號資訊，不誤刪仍在使用的帳號。",
+   "刪除私人登入資料不代表向服務商註銷帳號。事前請確認有無未完成的事項及需保留的資料。",
+   [
+    "核對網站、使用者名稱、未完成訂單、有效訂閱及需保存資料。",
+    "若決定註銷，從服務商官方設定操作，了解條件，另外保留必要資料。",
+    "確認註銷後才更新或刪除對應私人帳號記錄，不要誤刪同網站其他帳號。"
+   ],
+   "範例：先前以舊信箱建立的測試購物帳號，與日常帳號是兩個不同帳號。只註銷不需要的那一個。",
+   "密碼證件夾支援搜尋及編輯本機帳號記錄；刪除 App 內的記錄並不會註銷外部帳號。"
+  ]
+ },
+ "replacement-card-record-checklist": {
+  "source": "https://apps.apple.com/app/id6793384013",
+  "related": "/document-vault-app/",
+  "en": [
+   "What to update when a card is replaced",
+   "Keep your own document and membership records aligned with the new card.",
+   "A replaced card may have a new number, expiry or access rules. The old photo might still be in your records. Do not assume it remains valid.",
+   [
+    "Verify the replacement with the issuing organization, using its official channel. If the card was lost, follow its lost-card instructions.",
+    "Check which fields changed and update the relevant record. Keep only information you really need; never upload card details to this website.",
+    "Replace outdated images as appropriate and note the new validity date. Confirm the issuer's rules before relying on any digital copy."
+   ],
+   "Example: a renewed library card keeps its member name but receives a new number and validity date. Update these two fields; leave other records alone.",
+   "Password & ID Wallet supports manual card and document records with photos, notes and dates. It cannot activate cards or confirm whether a copy will be accepted."
+  ],
+  "de": [
+   "Was nach einem Kartenersatz zu aktualisieren ist",
+   "Eigene Dokument- und Mitgliedskarten-Einträge an die neue Karte anpassen.",
+   "Eine Ersatzkarte kann eine neue Nummer, Gültigkeit oder neue Nutzungsbedingungen haben. Das alte Foto ist möglicherweise noch gespeichert.",
+   [
+    "Bestätigen Sie den Kartentausch beim Aussteller auf offiziellem Weg. Bei Verlust folgen Sie dessen Anweisungen.",
+    "Prüfen Sie geänderte Felder und aktualisieren Sie den entsprechenden Eintrag. Speichern Sie nur erforderliche Daten; laden Sie hier keine Kartendaten hoch.",
+    "Ersetzen Sie bei Bedarf veraltete Fotos, notieren Sie das neue Gültigkeitsdatum und prüfen Sie die Regeln für Kopien."
+   ],
+   "Beispiel: Eine neue Bibliothekskarte behält den Namen, erhält aber eine neue Nummer und ein neues Ablaufdatum.",
+   "Password & ID Wallet ermöglicht manuelle Karten- und Dokumenteinträge mit Fotos, Notizen und Daten. Die App aktiviert keine Karten und garantiert keine Anerkennung von Kopien."
+  ],
+  "ja": [
+   "カードの再発行時に更新すべき記録",
+   "会員証や書類の記録を新しいカードの情報に合わせる方法。",
+   "カードを再発行すると、番号や有効期限が変わることがあります。古い写真が残っていても有効とは限りません。",
+   [
+    "発行元の公式窓口で再発行の内容を確認します。紛失時は発行元の手順に従います。",
+    "変更された項目を確認して該当記録だけを更新します。不要な情報は保存せず、このウェブサイトにカード情報を入力しないでください。",
+    "必要に応じて古い写真を差し替え、新しい期限を記録します。コピーの使用可否は発行元に確認します。"
+   ],
+   "例：図書館カードは氏名が同じでも、新しいカード番号と期限に変わる場合があります。",
+   "Password & ID Walletではカードや書類の情報・写真・日付を手動管理できます。カードを有効化したり、コピーの使用可否を保証したりするものではありません。"
+  ],
+  "fr": [
+   "Quelles informations mettre à jour après un remplacement de carte",
+   "Gardez vos fiches de cartes et documents cohérentes avec la nouvelle carte.",
+   "Le remplacement peut modifier le numéro, la date de validité ou les conditions d’accès. L’ancienne photo peut encore se trouver dans vos fiches.",
+   [
+    "Vérifiez le remplacement auprès de l’organisme émetteur. En cas de perte, suivez ses consignes officielles.",
+    "Repérez les champs modifiés et mettez à jour la bonne fiche. Limitez les données utiles et n’envoyez aucune donnée de carte sur ce site.",
+    "Remplacez les photos obsolètes si nécessaire et consignez la nouvelle validité. Vérifiez les règles de l’émetteur concernant les copies."
+   ],
+   "Exemple : une nouvelle carte de bibliothèque conserve le nom mais reçoit un nouveau numéro et une nouvelle date de fin.",
+   "Password & ID Wallet conserve manuellement les fiches, photos, notes et dates. L’app n’active pas de cartes et ne garantit pas l’acceptation d’une copie."
+  ],
+  "es": [
+   "Qué actualizar cuando recibes una tarjeta de reemplazo",
+   "Mantén tus fichas y documentos al día con la nueva tarjeta.",
+   "Una tarjeta de reemplazo puede traer otro número, caducidad o normas de acceso. Es posible que la foto antigua siga guardada.",
+   [
+    "Confirma el reemplazo con la entidad emisora por su canal oficial. Si la pierdes, sigue sus instrucciones.",
+    "Comprueba qué campos han cambiado y actualiza la ficha adecuada. Guarda solo lo necesario y no envíes datos de tarjetas a esta web.",
+    "Sustituye las fotos obsoletas cuando corresponda, registra la nueva vigencia y consulta si la entidad acepta copias."
+   ],
+   "Ejemplo: una tarjeta nueva de biblioteca mantiene el nombre, pero cambia el número y la fecha de validez.",
+   "Password & ID Wallet permite guardar manualmente fichas, fotografías, notas y fechas. No activa tarjetas ni garantiza que se acepte una copia."
+  ],
+  "zh-hans": [
+   "卡片补办或换新后，需要同步哪些记录？",
+   "把私人卡片、证件记录更新成新卡信息。",
+   "补办之后可能改变卡号、有效期或使用规则。以前保存的照片仍在，但不代表旧卡仍然有效。",
+   [
+    "通过发卡机构官方渠道确认补办信息；如果遗失，按照发卡方的挂失流程处理。",
+    "核对发生变化的字段，只更新相应记录。只保留确有必要的信息，不要向本网站上传卡片资料。",
+    "按需要替换旧照片，填写新的有效期；有关照片能否当凭证，须向发卡方确认。"
+   ],
+   "示例：图书馆借书卡换新后，姓名不变，但卡号和到期日变化，重点更新这两个字段即可。",
+   "密码证件夹支持手动整理卡片和证件信息、照片、备注与日期，不激活卡片，也不保证电子照片可当作正式凭证。"
+  ],
+  "zh-hant": [
+   "卡片補發或換新後，需要更新哪些記錄？",
+   "把私人卡片、證件記錄更新成新卡資訊。",
+   "補發後可能改變卡號、有效日期或使用規則。原先儲存的照片仍在，但不代表舊卡仍有效。",
+   [
+    "透過發卡機構官方管道確認補發資訊；如遺失，遵循發卡方的掛失流程。",
+    "核對變更欄位，只更新對應記錄。只保留必要資料，不要向本網站上傳卡片資訊。",
+    "按需要取代舊照片，填寫新有效日期；照片可否作為憑證須向發卡方確認。"
+   ],
+   "範例：圖書館借書卡換新後，姓名不變，但卡號與到期日變更，只需更新對應欄位。",
+   "密碼證件夾支援手動整理卡片與證件資訊、照片、備註及日期，不啟用卡片，也不保證照片可作為正式憑證。"
+  ]
+ },
+ "review-account-recovery-email": {
+  "source": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf",
+  "related": "/features/passwords-and-ids/",
+  "en": [
+   "How to review account recovery contact details",
+   "Make sure important services still point to a recovery contact you control.",
+   "An old email address or phone number may no longer be available when you need to recover an account. Review the provider's actual settings, not just your own notes.",
+   [
+    "Make a list of important accounts you can still access. Check each provider’s security and recovery settings directly.",
+    "Confirm whether you control the listed recovery address or number. Use the provider’s official process to change any outdated contact.",
+    "Keep a note of which contact is current in your private record. Do not share recovery codes or verification messages with anyone requesting them unexpectedly."
+   ],
+   "Example: an old mobile number was replaced. Review accounts that still list it for recovery, even if your usual password continues to work.",
+   "Password & ID Wallet supports manually saved login information and notes. It cannot verify a recovery contact, change provider settings or recover an account."
+  ],
+  "de": [
+   "Wiederherstellungsdaten von Online-Konten überprüfen",
+   "Prüfen Sie, ob wichtige Dienste noch auf erreichbare Kontaktdaten verweisen.",
+   "Eine alte E-Mail-Adresse oder Telefonnummer kann beim Zurücksetzen nicht mehr verfügbar sein. Prüfen Sie die Einstellungen beim Anbieter und nicht nur eigene Notizen.",
+   [
+    "Listen Sie wichtige zugängliche Konten auf und prüfen Sie bei jedem Anbieter die Sicherheits- und Wiederherstellungseinstellungen.",
+    "Prüfen Sie, ob Sie Zugriff auf die hinterlegte Adresse oder Nummer haben, und ändern Sie veraltete Kontakte über offizielle Wege.",
+    "Notieren Sie in Ihrem privaten Eintrag den aktuellen Kontakt. Geben Sie keine Wiederherstellungs- oder Bestätigungscodes an unerwartete Anfragende weiter."
+   ],
+   "Beispiel: Ihre alte Handynummer wurde ersetzt. Prüfen Sie auch Konten, bei denen das normale Passwort weiterhin funktioniert.",
+   "Password & ID Wallet unterstützt manuell erfasste Zugangsdaten und Notizen. Die App prüft keine Wiederherstellungskontakte und kann keine externen Einstellungen ändern."
+  ],
+  "ja": [
+   "アカウント復旧用の連絡先を確認する方法",
+   "重要なサービスの登録先が現在も利用できるか確認しましょう。",
+   "古いメールアドレスや電話番号は、復旧が必要なときに使えないことがあります。サービス側の実際の設定を確認します。",
+   [
+    "現在ログインできる重要なアカウントを一覧にし、公式サービスのセキュリティ・復旧設定を確認します。",
+    "登録されているメールや電話番号を自分が利用できるか確認し、古い場合は公式手順で変更します。",
+    "自分用の記録に現在の復旧先をメモします。不審な相手に復旧コードや認証メッセージを渡さないでください。"
+   ],
+   "例：以前の携帯番号を変更した場合、通常のパスワードでログインできても旧番号が復旧先として残っていないか確認します。",
+   "Password & ID Walletはログイン情報やメモを手動管理できます。復旧先の検証、サービス設定の変更、アカウント復旧はできません。"
+  ],
+  "fr": [
+   "Vérifier les coordonnées de récupération de ses comptes",
+   "Assurez-vous de pouvoir accéder aux contacts de récupération de vos services importants.",
+   "Une ancienne adresse ou un ancien numéro peut devenir inaccessible quand vous devez récupérer un compte. Vérifiez les paramètres réels du fournisseur.",
+   [
+    "Dressez la liste des comptes importants auxquels vous accédez encore et consultez leurs paramètres de sécurité et de récupération officiels.",
+    "Assurez-vous de contrôler l’adresse ou le numéro enregistré. Remplacez les coordonnées obsolètes via la procédure officielle.",
+    "Notez le contact actuel dans votre fiche privée. Ne communiquez pas de codes de récupération ou de vérification à une personne qui les réclame de manière inattendue."
+   ],
+   "Exemple : vous avez changé de numéro de téléphone. Même si le mot de passe fonctionne, vérifiez que l’ancien numéro n’est plus utilisé pour la récupération.",
+   "Password & ID Wallet organise des identifiants et notes saisies manuellement. L’app ne vérifie pas les coordonnées de récupération et ne peut pas modifier les paramètres du fournisseur."
+  ],
+  "es": [
+   "Cómo revisar los datos de recuperación de tus cuentas",
+   "Comprueba que sigues teniendo acceso a los contactos de recuperación de tus servicios importantes.",
+   "Un correo o teléfono antiguo puede estar inaccesible cuando necesites recuperar la cuenta. Revisa los ajustes reales de cada proveedor.",
+   [
+    "Haz una lista de cuentas importantes a las que todavía tienes acceso y revisa sus ajustes oficiales de seguridad y recuperación.",
+    "Confirma si controlas el correo o número registrado y cambia los contactos obsoletos mediante el procedimiento oficial.",
+    "Anota el contacto actual en tu ficha privada. Nunca compartas códigos de recuperación o verificación con alguien que los solicite de forma inesperada."
+   ],
+   "Ejemplo: has cambiado de número. Aunque tu contraseña habitual funcione, comprueba si el número antiguo sigue configurado para recuperar el acceso.",
+   "Password & ID Wallet permite guardar credenciales y notas manuales. No verifica contactos de recuperación, no cambia ajustes externos ni recupera cuentas."
+  ],
+  "zh-hans": [
+   "怎样检查网站账号的找回邮箱和手机号？",
+   "确认重要账号的找回联系方式仍掌握在自己手中。",
+   "以前使用的邮箱或手机号，可能在找回账号时已经无法访问。需要检查网站真实设置，而不仅是私人备注。",
+   [
+    "列出仍能正常登录的重要账号，到各网站官方的安全与找回设置检查。",
+    "确认登记的邮箱或号码仍然可用；发现旧联系方式，按照网站官方流程更换。",
+    "在私人账号记录内备注当前找回联系方式。不要给不明来路的人员提供找回码或验证码。"
+   ],
+   "例如：换手机号码后，即使可以正常使用密码登录，也应确认旧号码是否仍作为找回联系方式。",
+   "密码证件夹支持手动填写账号及备注，不能验证找回联系方式、修改网站设置，也不能代办账号找回。"
+  ],
+  "zh-hant": [
+   "如何檢查網站帳號的復原信箱和手機號碼？",
+   "確認重要帳號的復原聯絡方式仍由自己掌握。",
+   "以前使用的信箱或手機號碼，可能在復原帳號時已經無法使用。應檢查網站實際設定，而不是只看私人備註。",
+   [
+    "列出仍可正常登入的重要帳號，直接查看各官方服務的安全及復原設定。",
+    "確認登記的信箱或號碼仍可使用；若是舊聯絡方式，請透過官方流程更換。",
+    "在私人帳號記錄備註目前的復原聯絡方式。不要將復原碼或驗證簡訊交給來路不明的人。"
+   ],
+   "例如更換手機號碼後，即使仍可正常登入，也應檢查舊號碼是否用於復原。",
+   "密碼證件夾可手動填寫帳號及備註，不驗證復原聯絡方式、不變更網站設定，也不代辦帳號復原。"
+  ]
+ },
+ "prepare-insurance-policy-reference": {
+  "source": "https://apps.apple.com/app/id6793384013",
+  "related": "/document-vault-app/",
+  "en": [
+   "Prepare an insurance policy reference before contacting your insurer",
+   "Keep your policy number, insurer and key dates easy to find without carrying all paperwork.",
+   "When you call an insurer, a short reference may help you locate the right policy. It is not a substitute for the actual policy or proof of insurance.",
+   [
+    "Check your current policy documents and note the insurer’s official contact channel, policy identifier and coverage period.",
+    "Identify the insured person or item with a label meaningful to you. Keep original documents separately and avoid unnecessary personal details.",
+    "Review the reference after renewal or changes. Contact the insurer directly for coverage, claims or eligibility questions."
+   ],
+   "Example: name one record “Home — current policy” and another “Travel — April trip” so you know which reference to look up.",
+   "Password & ID Wallet allows manual document records with numbers, photos, dates and notes. It does not validate insurance or advise on coverage."
+  ],
+  "de": [
+   "Versicherungsdaten für ein Gespräch vorbereiten",
+   "Versicherungsnummer, Anbieter und Zeitdaten griffbereit halten, ohne alle Unterlagen mitzunehmen.",
+   "Bei einem Anruf hilft eine kompakte Übersicht, den richtigen Vertrag zu finden. Sie ersetzt nicht das Original oder einen Versicherungsnachweis.",
+   [
+    "Prüfen Sie aktuelle Unterlagen und notieren Sie den offiziellen Kontakt, die Vertragskennung und den Versicherungszeitraum.",
+    "Kennzeichnen Sie die versicherte Person oder Sache sinnvoll. Bewahren Sie Originale separat auf und vermeiden Sie unnötige personenbezogene Daten.",
+    "Aktualisieren Sie die Übersicht nach Verlängerungen oder Änderungen. Fragen zu Deckung, Schäden oder Anspruch klären Sie beim Versicherer."
+   ],
+   "Beispiel: „Hausrat – aktuell“ und „Reise – April“ sind zwei klar unterscheidbare Vertragsverweise.",
+   "Password & ID Wallet unterstützt manuelle Dokumenteinträge mit Nummern, Fotos, Daten und Notizen. Die App prüft keinen Vertrag und berät nicht zum Versicherungsschutz."
+  ],
+  "ja": [
+   "保険会社に連絡する前に契約情報を整理する方法",
+   "契約番号・連絡先・契約期間をすぐ確認できるようにしましょう。",
+   "保険会社に問い合わせる際、契約情報の控えがあると契約を探しやすくなります。ただし契約書や保険証明書の代わりにはなりません。",
+   [
+    "現在の契約書を確認し、保険会社の公式連絡先、契約番号、保険期間を整理します。",
+    "契約の対象者や対象物が分かる名前を付けます。原本は別に保管し、不要な個人情報は入れません。",
+    "更新や契約変更後は記録を確認します。補償、請求、加入資格などは保険会社に直接確認してください。"
+   ],
+   "例：「自宅・現在の契約」と「旅行・4月」のように区別しておくと、必要な契約を探しやすくなります。",
+   "Password & ID Walletでは書類番号、写真、日付、メモを手動管理できます。保険契約や補償内容を検証・助言するサービスではありません。"
+  ],
+  "fr": [
+   "Préparer les références d’un contrat avant d’appeler son assureur",
+   "Retrouvez le numéro de contrat, le contact officiel et les dates sans transporter tous les papiers.",
+   "Une fiche concise peut vous aider à identifier le bon contrat lors d’un appel. Elle ne remplace pas le contrat lui-même ni une attestation d’assurance.",
+   [
+    "Consultez les documents actuels et relevez le contact officiel de l’assureur, la référence du contrat et sa période.",
+    "Donnez un nom parlant à la personne ou au bien assuré. Gardez les originaux séparément et évitez les données personnelles inutiles.",
+    "Vérifiez la fiche après chaque renouvellement ou modification. Adressez les questions de garanties, de sinistres et d’éligibilité directement à l’assureur."
+   ],
+   "Exemple : « Habitation – contrat actuel » et « Voyage – séjour d’avril » permettent de distinguer deux contrats.",
+   "Password & ID Wallet permet des fiches de documents manuelles avec numéros, photos, dates et notes. L’app ne valide pas les contrats et ne conseille pas sur les garanties."
+  ],
+  "es": [
+   "Prepara los datos de una póliza antes de llamar a tu aseguradora",
+   "Localiza número de póliza, contacto oficial y fechas sin llevar todos los papeles.",
+   "Una ficha breve ayuda a identificar la póliza correcta. No sustituye el contrato ni un certificado de seguro.",
+   [
+    "Consulta la documentación actual y anota el contacto oficial de la aseguradora, identificador de póliza y periodo.",
+    "Utiliza una etiqueta clara para la persona o el bien asegurado. Conserva los originales por separado y evita datos personales innecesarios.",
+    "Revisa los datos tras renovar o modificar el contrato. Consulta directamente con la aseguradora sobre cobertura, siniestros o requisitos."
+   ],
+   "Ejemplo: «Hogar – póliza actual» y «Viaje – abril» sirven para distinguir dos referencias.",
+   "Password & ID Wallet permite fichas manuales de documentos con números, fotos, fechas y notas. No verifica pólizas ni asesora sobre cobertura."
+  ],
+  "zh-hans": [
+   "联系保险公司前，怎么整理保单关键信息？",
+   "快速找到保单编号、官方联系方式和期限，不用翻找所有文件。",
+   "联系保险公司时，简短的保单信息记录可以帮助你找到对应保单，但不等于正式保单或投保凭证。",
+   [
+    "查看现有正式保单，记录保险公司官方联系方式、保单编号和保障期间。",
+    "给被保险人或物品加上方便自己识别的名称，原始文件另外保存，不必录入无关个人信息。",
+    "每次续保或变更后复核记录；保障范围、理赔条件等问题请直接咨询保险公司。"
+   ],
+   "示例：“住宅·当前保单”和“旅行·4月”是不同保障的记录，方便快速找对保单。",
+   "密码证件夹支持手动记录证件资料、编号、照片、日期和备注；不校验保险合同，也不提供保险保障建议。"
+  ],
+  "zh-hant": [
+   "聯絡保險公司前，如何整理保單重要資訊？",
+   "快速找到保單編號、官方聯絡方式和期限，不必翻遍文件。",
+   "聯絡保險公司時，簡短記錄有助於找到對應保單，但不能取代正式保單或投保證明。",
+   [
+    "查看現有正式保單，記錄保險公司官方聯絡方式、保單編號和保障期間。",
+    "替被保險人或物品加上方便自己辨識的名稱，另外保留原始文件，避免輸入無關個資。",
+    "每次續保或變更後檢查記錄。保障範圍、理賠條件等應直接詢問保險公司。"
+   ],
+   "範例：「住宅・目前保單」與「旅行・4月」是不同的保單資訊，有助於快速找對資料。",
+   "密碼證件夾支援手動記錄證件資料、編號、照片、日期及備註，不驗證保險契約，也不提供保險保障建議。"
+  ]
+ },
+ "home-wifi-router-logins": {
+  "source": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf",
+  "related": "/features/passwords-and-ids/",
+  "en": [
+   "How to organize home Wi‑Fi and router login records",
+   "Separate the network password from the router administrator account.",
+   "The password you enter to join a wireless network and the password that controls router settings serve different purposes. Mixing them up can make a future setup frustrating.",
+   [
+    "Identify the network name and the device that administers it using your own router documentation.",
+    "If you choose to keep a private record, label the network sign-in and the administrator sign-in separately. Do not save either in public notes.",
+    "For security changes, follow the router manufacturer's official instructions. When one password changes, update only its corresponding record."
+   ],
+   "Example: “Home Wi‑Fi — network” and “Home router — admin” are two different private entries. Guest access can be separate where the router supports it.",
+   "Password & ID Wallet supports manually storing and searching login records. It does not configure a router, connect devices or recover Wi‑Fi passwords."
+  ],
+  "de": [
+   "WLAN-Passwort und Router-Zugang getrennt organisieren",
+   "Unterscheiden Sie Netzwerkkennwort und Router-Administratorzugang.",
+   "Das Kennwort für den Zugang zum WLAN und der Zugang zur Router-Verwaltung haben verschiedene Aufgaben. Vermischte Angaben erschweren spätere Einstellungen.",
+   [
+    "Ermitteln Sie den Netzwerknamen und das verwaltende Gerät mithilfe der eigenen Router-Dokumentation.",
+    "Falls Sie private Einträge nutzen möchten, benennen Sie WLAN-Zugang und Administratorzugang separat. Nutzen Sie keine öffentlichen Notizen.",
+    "Folgen Sie bei Sicherheitsänderungen den offiziellen Herstelleranleitungen. Aktualisieren Sie nur das jeweilige geänderte Kennwort."
+   ],
+   "Beispiel: „WLAN Zuhause – Netzwerk“ und „Router Zuhause – Admin“ sind zwei unterschiedliche Einträge. Ein Gastzugang kann separat geführt werden.",
+   "Password & ID Wallet unterstützt manuell erfasste und durchsuchbare Zugangsdaten. Die App konfiguriert keinen Router, verbindet keine Geräte und stellt keine WLAN-Passwörter wieder her."
+  ],
+  "ja": [
+   "自宅Wi‑Fiとルーター管理用のログイン情報を分けて整理する",
+   "ネットワーク接続用と管理者用のパスワードを区別しましょう。",
+   "Wi‑Fiに接続するためのパスワードと、ルーター設定の管理用パスワードは目的が異なります。混同すると設定変更時に困ります。",
+   [
+    "自分のルーターの説明書でネットワーク名と管理する機器を確認します。",
+    "個人用の記録に残す場合は、ネットワーク接続と管理者ログインを別の名前にします。公開されるメモには記録しません。",
+    "セキュリティ設定を変更する場合はメーカー公式手順に従い、変更した方の記録だけを更新します。"
+   ],
+   "例：「自宅Wi‑Fi・接続用」と「自宅ルーター・管理用」は別の記録。ゲスト用ネットワークも対応機器なら別で管理できます。",
+   "Password & ID Walletは手動保存したログイン情報を検索・整理するアプリです。ルーター設定、機器接続、Wi‑Fiパスワードの復旧は行いません。"
+  ],
+  "fr": [
+   "Organiser séparément les accès Wi‑Fi et administrateur du routeur",
+   "Distinguez le mot de passe réseau du compte qui administre le routeur.",
+   "Se connecter au réseau sans fil et modifier les réglages du routeur nécessitent des accès différents. Les mélanger complique la configuration.",
+   [
+    "Relevez le nom du réseau et l’appareil qui l’administre à partir de votre documentation de routeur.",
+    "Si vous conservez des fiches privées, nommez séparément l’accès réseau et l’accès administrateur. Ne les placez pas dans des notes publiques.",
+    "Pour les changements de sécurité, suivez les instructions officielles du fabricant. Modifiez seulement la fiche du mot de passe changé."
+   ],
+   "Exemple : « Wi‑Fi maison – réseau » et « Routeur maison – admin » sont des fiches distinctes. Le réseau invité peut aussi être séparé.",
+   "Password & ID Wallet organise et recherche les accès saisis manuellement. L’app ne configure pas de routeur, ne connecte aucun appareil et ne récupère pas de mot de passe Wi‑Fi."
+  ],
+  "es": [
+   "Cómo organizar el acceso Wi‑Fi y el administrador del router",
+   "Distingue la contraseña de la red del acceso de administración.",
+   "La contraseña para conectarse a la red inalámbrica no cumple la misma función que la que controla el router. Confundirlas complica la configuración.",
+   [
+    "Identifica el nombre de la red y el dispositivo de administración en la documentación de tu propio router.",
+    "Si guardas fichas privadas, etiqueta por separado el acceso de red y el de administración. No los guardes en notas públicas.",
+    "Para cambios de seguridad, sigue las instrucciones oficiales del fabricante y actualiza solo la ficha correspondiente."
+   ],
+   "Ejemplo: «Wi‑Fi casa – red» y «Router casa – administración» son fichas distintas. También puedes separar el acceso de invitados si tu router lo admite.",
+   "Password & ID Wallet permite guardar y buscar accesos manuales. No configura routers, no conecta dispositivos ni recupera contraseñas Wi‑Fi."
+  ],
+  "zh-hans": [
+   "家里的Wi‑Fi密码和路由器管理员密码怎么区分记录？",
+   "把无线网络连接密码、路由器管理账号分开。",
+   "连接Wi‑Fi所输入的密码，与修改路由器设置的管理密码用途不同。混在一起，日后设置设备容易选错。",
+   [
+    "通过自己路由器的说明书核对网络名称及管理设备。",
+    "如果需要私人记录，分别命名网络连接和管理员登录信息，不记录到公开笔记中。",
+    "涉及安全设置时按照路由器厂商官方说明操作；修改其中一个密码时，只更新相应的那条记录。"
+   ],
+   "示例：“家中Wi‑Fi·网络连接”与“家中路由器·管理”是两条不同记录；如果支持访客网络，也可另行整理。",
+   "密码证件夹支持手动保存和搜索账号信息，不配置路由器、不连接设备，也不找回Wi‑Fi密码。"
+  ],
+  "zh-hant": [
+   "家中 Wi‑Fi 密碼及路由器管理員密碼如何分開記錄？",
+   "分開無線網路連線密碼與路由器管理帳號。",
+   "連線 Wi‑Fi 的密碼，與更改路由器設定的管理密碼用途不同。混在一起可能導致日後設定錯誤。",
+   [
+    "依自己的路由器說明書確認網路名稱和管理設備。",
+    "需要私人記錄時，分別命名網路連線與管理員登入資訊，不放入公開筆記。",
+    "涉及安全設定時遵循製造商官方說明，更改其中一組密碼時只更新對應記錄。"
+   ],
+   "範例：「家中 Wi‑Fi・網路連線」和「家中路由器・管理」是兩筆不同記錄。支援訪客網路時亦可另行整理。",
+   "密碼證件夾支援手動儲存及搜尋登入資訊，不設定路由器、不連接裝置，也不找回 Wi‑Fi 密碼。"
+  ]
+ },
+ "monthly-yearly-subscription-calculator": {
+  "source": "https://apps.apple.com/app/id6793384013",
+  "related": "/subscription-tracker/",
+  "en": [
+   "Monthly vs yearly subscription cost calculator",
+   "Compare a monthly plan with an annual plan using your own quoted prices.",
+   "Enter both prices in the same currency. The calculator uses 12 months of the monthly offer and compares it with the annual payment; it does not predict changes, taxes or promotional renewals.",
+   [
+    "Find the normal monthly and yearly prices from the billing provider.",
+    "Enter both amounts below, in the same currency and without any account details.",
+    "Compare the full-year totals and consider whether you expect to use the service all year."
+   ],
+   "Example: 5 per month is 60 over a year. A yearly price of 45 is 15 less, provided both prices stay unchanged.",
+   "Password & ID Wallet lets you manually save recurring plan information and renewal dates. This calculator is separate; it does not read account balances or billing history."
+  ],
+  "de": [
+   "Abo-Kostenrechner: Monatlich oder jährlich",
+   "Vergleichen Sie Monats- und Jahresabo anhand der angegebenen Preise.",
+   "Geben Sie beide Beträge in derselben Währung ein. Der Rechner vergleicht zwölf Monatszahlungen mit einer Jahreszahlung, ohne künftige Preisänderungen, Steuern oder Aktionen vorherzusagen.",
+   [
+    "Ermitteln Sie reguläre Monats- und Jahrespreise beim Anbieter.",
+    "Geben Sie die beiden Beträge in derselben Währung ein, ohne Kontodaten.",
+    "Vergleichen Sie die Jahresbeträge und überlegen Sie, ob Sie den Dienst zwölf Monate nutzen werden."
+   ],
+   "Beispiel: 5 pro Monat ergeben 60 im Jahr. Der Jahrespreis von 45 ist bei unveränderten Preisen um 15 günstiger.",
+   "Password & ID Wallet speichert manuell erfasste Abos und Verlängerungstermine. Der Rechner hier ist getrennt und liest keine Konten oder Abrechnungen aus."
+  ],
+  "ja": [
+   "月額・年額サブスク料金比較計算機",
+   "表示されている月額と年額を入力して年間料金を比較できます。",
+   "同じ通貨の料金を入力してください。月額料金の12か月分と年額一括料金を比較します。税金、今後の変更、期間限定割引などは考慮しません。",
+   [
+    "提供元の通常の月額料金と年額料金を確認します。",
+    "同じ通貨で料金のみ入力します。アカウント情報は不要です。",
+    "1年間の料金を比較し、12か月継続して利用する予定か検討します。"
+   ],
+   "例：月額500なら年間6000。年額4500なら料金が変わらない限り1500安くなります。",
+   "Password & ID Walletではサブスクの料金や更新日を手動管理できます。この計算機とは別であり、口座や請求履歴は読み取りません。"
+  ],
+  "fr": [
+   "Calculateur abonnement mensuel ou annuel",
+   "Comparez les tarifs mensuels et annuels affichés par votre fournisseur.",
+   "Saisissez les deux montants dans la même devise. Le calcul compare douze mensualités au prix annuel, sans prévoir les changements de tarif, taxes ou promotions.",
+   [
+    "Trouvez les tarifs normaux mensuel et annuel auprès du fournisseur.",
+    "Saisissez les deux prix dans la même devise, sans données de compte.",
+    "Comparez les totaux sur douze mois et évaluez si vous utiliserez le service toute l’année."
+   ],
+   "Exemple : 5 par mois représentent 60 par an. Un tarif annuel de 45 revient à 15 de moins si les prix restent inchangés.",
+   "Password & ID Wallet permet de saisir manuellement les abonnements et échéances. Ce calculateur est indépendant et ne lit pas vos comptes ni factures."
+  ],
+  "es": [
+   "Calculadora de suscripción mensual frente a anual",
+   "Compara tus tarifas mensuales y anuales con los precios que ofrece el proveedor.",
+   "Introduce ambos importes en la misma moneda. Comparamos doce mensualidades con el pago anual, sin calcular impuestos, cambios futuros ni promociones.",
+   [
+    "Consulta los precios normales mensual y anual en el proveedor.",
+    "Introduce los dos importes en la misma moneda, sin datos de cuenta.",
+    "Compara los totales anuales y piensa si utilizarás el servicio los doce meses."
+   ],
+   "Ejemplo: 5 al mes son 60 al año. Un plan anual de 45 supone 15 menos si no cambian los precios.",
+   "Password & ID Wallet permite registrar manualmente planes y renovaciones. Esta calculadora es independiente y no consulta cuentas ni facturas."
+  ],
+  "zh-hans": [
+   "月卡和年卡哪个更划算？订阅费用计算器",
+   "输入两种订阅真实报价，直接比较一年的总费用。",
+   "请使用相同币种。计算器将12期月费与一笔年费比较，不预测未来涨价、税费和促销活动。",
+   [
+    "核对服务商的正常月费和年费。",
+    "在下方录入相同币种金额，不需要填写账号信息。",
+    "比较全年总额，再考虑自己是否真的会连续使用12个月。"
+   ],
+   "例如月费5，一年60；年费45，在价格不变的前提下少花15。",
+   "密码证件夹可手动记录订阅价格和续费日期；本网页计算器独立运行，不读取银行账号或账单历史。"
+  ],
+  "zh-hant": [
+   "月費與年費哪個划算？訂閱費用計算器",
+   "輸入兩種訂閱真實報價，直接比較一年總費用。",
+   "請使用相同幣別。計算器比較12期月費及一筆年費，不預測未來價格變動、稅費或促銷。",
+   [
+    "核對服務商的正常月費及年費。",
+    "在下方輸入相同幣別金額，不必輸入帳號資料。",
+    "比較全年總額，考慮自己是否真的會連續使用12個月。"
+   ],
+   "例如月費5、一年60；年費45，在價格不變的情況下少花15。",
+   "密碼證件夾可手動記錄訂閱價格及續約日期；此網頁計算器獨立運作，不讀取銀行帳號或帳單歷史。"
+  ]
+ },
+ "document-expiry-date-calculator": {
+  "source": "https://apps.apple.com/app/id6793384013",
+  "related": "/features/expiry-reminders/",
+  "en": [
+   "Document expiry countdown and review date calculator",
+   "Check days remaining and choose when to start reviewing a document renewal.",
+   "Enter only the printed expiry date and your chosen number of days' notice. This calculates calendar dates, not legal validity, travel eligibility or official renewal deadlines.",
+   [
+    "Check the expiry date on your own current document.",
+    "Choose a notice period as a personal buffer, not as an official requirement.",
+    "Calculate the number of days remaining and a date to review the renewal. Check the issuing authority for actual rules."
+   ],
+   "Example: a document expires on 30 June and you choose 30 days' notice. The review date is 31 May. It may be necessary to act earlier according to official rules.",
+   "Password & ID Wallet supports storing document expiry dates locally. This web calculator does not store your date or set notifications; enter no document number or personal details."
+  ],
+  "de": [
+   "Ablaufdatum-Rechner für Dokumente",
+   "Berechnen Sie Resttage und einen selbst gewählten Prüftermin.",
+   "Geben Sie nur das aufgedruckte Ablaufdatum und Ihren gewünschten Vorlauf in Tagen ein. Der Rechner ermittelt Kalendertage, keine rechtliche Gültigkeit, Reiseberechtigung oder behördliche Frist.",
+   [
+    "Prüfen Sie das Datum auf Ihrem aktuellen Dokument.",
+    "Wählen Sie einen persönlichen Zeitpuffer, keine amtliche Vorgabe.",
+    "Berechnen Sie Resttage und Prüftermin. Verbindliche Regeln erfahren Sie beim Aussteller."
+   ],
+   "Beispiel: 30. Juni minus 30 Tage ergibt 31. Mai. Amtliche Vorgaben können ein früheres Handeln erfordern.",
+   "Password & ID Wallet speichert Dokument-Ablaufdaten lokal. Dieser Rechner speichert Ihr Datum nicht, sendet keine Erinnerungen und benötigt weder Dokumentnummer noch persönliche Daten."
+  ],
+  "ja": [
+   "書類の有効期限までの日数・確認日計算機",
+   "有効期限までの残り日数と自分で決めた確認日を計算します。",
+   "印字された有効期限と何日前に確認したいかだけを入力してください。計算するのは暦上の日付であり、法的有効性、渡航条件、公式手続き期限ではありません。",
+   [
+    "現在の書類に記載されている有効期限を確認します。",
+    "自分の確認用として何日前に見直すかを決めます。",
+    "残り日数と確認日を計算し、正式な条件は発行元で確認してください。"
+   ],
+   "例：有効期限が6月30日、30日前に確認する場合は5月31日です。正式な手続きはさらに早く必要な場合があります。",
+   "Password & ID Walletは書類の有効期限を端末に保存できます。この計算機は日付を保存せず、通知も設定しません。書類番号や個人情報の入力は不要です。"
+  ],
+  "fr": [
+   "Calculateur de jours avant l’expiration d’un document",
+   "Calculez le nombre de jours restants et votre propre date de vérification.",
+   "Saisissez uniquement la date imprimée sur le document et le nombre de jours d’avance choisi. Le calcul donne des dates calendaires, pas la validité juridique ou les conditions officielles de voyage et de renouvellement.",
+   [
+    "Vérifiez la date affichée sur votre document actuel.",
+    "Choisissez un délai personnel de vérification, pas une règle administrative.",
+    "Calculez la durée restante et la date de vérification. Consultez l’autorité émettrice pour les règles applicables."
+   ],
+   "Exemple : échéance le 30 juin, avec trente jours de marge : vérification le 31 mai. Les conditions officielles peuvent exiger d’agir avant.",
+   "Password & ID Wallet permet de conserver les dates d’expiration sur l’appareil. Ce calculateur ne stocke pas la date ni ne programme de notifications ; aucun numéro de document n’est nécessaire."
+  ],
+  "es": [
+   "Calculadora de días hasta la caducidad de un documento",
+   "Calcula los días que quedan y elige una fecha de revisión.",
+   "Introduce solo la fecha impresa de caducidad y los días de margen deseados. El cálculo es de fechas del calendario, no de validez legal, requisitos de viaje ni plazos oficiales.",
+   [
+    "Comprueba la fecha de tu documento actual.",
+    "Elige un margen personal para revisar, no una exigencia oficial.",
+    "Calcula los días restantes y la fecha de revisión; consulta las reglas de la autoridad emisora."
+   ],
+   "Ejemplo: si vence el 30 de junio y eliges 30 días de margen, revisa el 31 de mayo. Los requisitos oficiales pueden obligarte a actuar antes.",
+   "Password & ID Wallet permite guardar fechas de caducidad en el dispositivo. Esta calculadora no almacena la fecha ni configura avisos; no introduzcas números de documentos ni datos personales."
+  ],
+  "zh-hans": [
+   "证件有效期倒计时与提前检查日期计算器",
+   "计算距离证件到期还有多少天，并选择自己的提前检查日期。",
+   "只输入证件上印刷的日期和想提前多少天检查。计算的是日历日期，不判断法律效力、出入境资格和官方换证期限。",
+   [
+    "核对当前证件印刷的有效期。",
+    "选择适合自己的提前检查天数，不把这个数字当官方规定。",
+    "计算剩余天数和检查日期；实际换证条件以发证机构为准。"
+   ],
+   "例如证件6月30日到期，希望提前30天检查，则检查日期为5月31日；实际要求可能更早。",
+   "密码证件夹支持在本机保存证件有效期。本计算器不保存所输日期，也不设置通知；无需输入证件号或任何个人信息。"
+  ],
+  "zh-hant": [
+   "證件有效期限倒數與提前檢查日期計算器",
+   "計算距離證件到期還有多少天，並選擇自己的提前檢查日期。",
+   "只輸入證件印刷的日期及希望提前多少天檢查。計算的是日曆日期，不判斷法律效力、出入境資格或官方換證期限。",
+   [
+    "核對現有證件上印刷的有效日期。",
+    "選擇適合自己的提前檢查天數，不將這個數字視為官方規定。",
+    "計算剩餘天數及檢查日期；實際換證規定以發證機構為準。"
+   ],
+   "例如6月30日到期，希望提前30天檢查，日期為5月31日；實際要求可能需要更早處理。",
+   "密碼證件夾支援在裝置上保存證件有效日期。本計算器不保存輸入日期，也不設定通知；無需輸入證號或其他個資。"
+  ]
+ }
 }
