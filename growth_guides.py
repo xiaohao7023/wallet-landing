@@ -12,11 +12,14 @@ LOCALES={
 "zh-hant":("繁體中文","首頁","實用指南","操作步驟","範例","密碼證件夾能做什麼","參考來源","相關功能","在 App Store 下載"),
 "pt-br":("Português (Brasil)","Início (em inglês)","Guias práticos","Passos","Exemplo","Como o aplicativo ajuda","Fonte","Recurso relacionado (em inglês)","Baixar na App Store"),
 "it":("Italiano","Home (in inglese)","Guide pratiche","Passaggi","Esempio","Come aiuta l’app","Fonte","Funzione correlata (in inglese)","Scarica dall’App Store"),
-"ko":("한국어","홈(영어)","사용 안내","단계","예시","앱의 기능","출처","관련 기능(영어)","App Store에서 다운로드")
+"ko":("한국어","홈(영어)","사용 안내","단계","예시","앱의 기능","출처","관련 기능(영어)","App Store에서 다운로드"),
+"nl":("Nederlands","Home (Engels)","Praktische handleidingen","Stappen","Voorbeeld","Wat de app doet","Bron","Gerelateerde functie (Engels)","Download in de App Store"),
+"cs":("Čeština","Domů (anglicky)","Praktické návody","Postup","Příklad","Jak aplikace pomáhá","Zdroj","Související funkce (anglicky)","Stáhnout v App Storu"),
+"tr":("Türkçe","Ana sayfa (İngilizce)","Pratik rehberler","Adımlar","Örnek","Uygulama nasıl yardımcı olur","Kaynak","İlgili özellik (İngilizce)","App Store’dan indirin")
 }
 def indexpath(loc): return ("/" if loc=="en" else "/"+loc+"/")+"guides/"
 def locpath(slug, loc): return indexpath(loc)+slug+"/"
-def homepage(loc): return "/" if loc in ("en","it","pt-br","ko") else "/"+loc+"/"
+def homepage(loc): return "/" if loc in ("en","it","pt-br","ko","nl","cs","tr") else "/"+loc+"/"
 def esc(t): return html.escape(t,quote=True)
 def generate(root):
     root=pathlib.Path(root)
@@ -30,7 +33,7 @@ def generate(root):
             path=locpath(slug,lang)
             reference=item["source"]
             if reference=="https://support.apple.com/en-us/118428":
-                reference="https://support.apple.com/"+{"pt-br":"pt-br","it":"it-it","ko":"ko-kr"}.get(lang,"en-us")+"/118428"
+                reference="https://support.apple.com/"+{"pt-br":"pt-br","it":"it-it","ko":"ko-kr","nl":"nl-nl"}.get(lang,"en-us")+"/118428"
             alternates="\n".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{locpath(slug,l)}">' for l in LOCALES)
             alternates+=f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{locpath(slug,"en")}">'
             langlinks=" · ".join(f'<a href="{locpath(slug,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())

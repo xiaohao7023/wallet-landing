@@ -131,6 +131,45 @@
    ],
    "예를 들어 개인 이메일 주소와 청구서용 이메일 주소는 다릅니다. 서비스를 검색하면 용도가 분명한 두 기록을 찾을 수 있어야 합니다.",
    "Password & ID Wallet은 수동으로 입력한 로그인 정보, 사용자 이름과 사이트를 저장하고 검색할 수 있습니다. 사이트의 비밀번호를 변경하지는 않습니다. 업무 계정은 소속 조직의 규칙을 따르세요."
+  ],
+  "nl": [
+   "Meerdere accounts op dezelfde website organiseren",
+   "Houd persoonlijke en zakelijke logins uit elkaar zonder wachtwoorden te verwisselen.",
+   "Heb je meerdere accounts bij dezelfde dienst? Geef elke gebruikersnaam een eigen vermelding met een herkenbaar doel.",
+   [
+    "Maak een vermelding per gebruikersnaam, bijvoorbeeld E-mail – privé en E-mail – werk (fictieve namen).",
+    "Noteer het officiële inlogadres en de bijbehorende gebruikersnaam. Zet geen wachtwoorden in gedeelde notities.",
+    "Gebruik voor elk account een uniek wachtwoord en schakel waar mogelijk multifactorauthenticatie in bij de dienst.",
+    "Controleer na een wachtwoordwijziging de nieuwe login en pas alleen die vermelding aan."
+   ],
+   "Een persoonlijk e-mailadres en een adres voor facturen zijn twee aparte accounts. Een zoekopdracht naar de dienst moet twee duidelijke vermeldingen opleveren.",
+   "Password & ID Wallet kan handmatig ingevoerde logins, websites en gebruikersnamen opslaan en doorzoeken. De app wijzigt geen wachtwoorden bij de dienst."
+  ],
+  "cs": [
+   "Jak uspořádat více účtů na stejném webu",
+   "Oddělte osobní a pracovní přístupy, abyste nezaměnili hesla.",
+   "Používáte-li dvě přihlášení ke stejné službě, samotný název webu nestačí. Každému účtu přiřaďte vlastní záznam a jednoznačný účel.",
+   [
+    "Vytvořte jeden záznam pro každé uživatelské jméno, například E-mail – osobní a E-mail – pracovní (fiktivní příklady).",
+    "Zapište oficiální adresu přihlášení a správné uživatelské jméno. Neukládejte hesla do sdílených poznámek.",
+    "Pro každý účet používejte jedinečné heslo a pokud to služba umožňuje, zapněte vícefaktorové ověření.",
+    "Po změně hesla ověřte nové přihlášení a aktualizujte pouze odpovídající záznam."
+   ],
+   "Příklad: osobní schránka a schránka pro faktury mají jiné adresy. Vyhledání služby má ukázat dva jasně odlišené záznamy.",
+   "Password & ID Wallet umožňuje ručně ukládat a vyhledávat přihlašovací údaje, uživatelská jména a weby. Hesla na webu nemění. U pracovních účtů respektujte pravidla organizace."
+  ],
+  "tr": [
+   "Aynı web sitesindeki birden fazla hesabı düzenleme",
+   "Kişisel ve iş hesaplarını birbirinden ayırın, parolaları karıştırmayın.",
+   "Aynı hizmette iki hesabınız varsa sitenin adı tek başına yeterli değildir. Her hesap için amacına uygun ayrı bir kayıt oluşturun.",
+   [
+    "Her kullanıcı adı için ayrı kayıt açın; örneğin E-posta – kişisel ve E-posta – iş (örnek adlar).",
+    "Resmî oturum açma adresini ve ilgili kullanıcı adını kaydedin. Parolaları paylaşılan notlara yazmayın.",
+    "Her hesap için farklı parola kullanın ve hizmet destekliyorsa çok faktörlü doğrulamayı etkinleştirin.",
+    "Parola değişince yeni girişin çalıştığını doğrulayın ve yalnızca ilgili kaydı güncelleyin."
+   ],
+   "Örnek: kişisel posta kutusu ve fatura için kullanılan posta kutusunun adresleri farklıdır. Hizmeti arayınca iki ayrı kayıt görünmelidir.",
+   "Password & ID Wallet elle girilen oturum bilgilerini, kullanıcı adlarını ve web sitelerini düzenler ve arar. Hizmetlerdeki parolaları değiştirmez. İş hesaplarında kurum kurallarına uyun."
   ]
  },
  "subscription-renewal-audit": {
@@ -265,6 +304,45 @@
    ],
    "예를 들어 월 6,000원과 연 48,000원은 요금이 유지되면 연간 합계 120,000원입니다. 실제 결제 날짜는 별도로 기록해야 합니다.",
    "Password & ID Wallet은 구독과 날짜를 수동으로 기록할 수 있습니다. 은행 계좌나 Apple 결제 내역을 조회하거나 구독을 자동으로 발견·취소하지 않습니다."
+  ],
+  "nl": [
+   "Abonnementen controleren vóór de volgende afschrijving",
+   "Controleer kosten, betaalperioden en werkelijke verlengingsdata.",
+   "Je overzicht hoort ook abonnementen te bevatten die niet via Apple worden gefactureerd. Kijk wie de kosten werkelijk in rekening brengt.",
+   [
+    "Open Instellingen op iPhone, tik op je naam en vervolgens op Abonnementen; bekijk de vermelde data.",
+    "Controleer facturen en afschriften voor rechtstreeks gefactureerde diensten. Bevestig bedrag, valuta en betaalperiode.",
+    "Maak per abonnement een privévermelding met naam, kosten, periode en volgende verlenging. Kies vooraf een controledatum.",
+    "Zeg op bij de facturerende partij, controleer de bevestiging en werk daarna je vermelding bij."
+   ],
+   "Voorbeeld: € 6 per maand en € 48 per jaar kosten samen € 120 per jaar als de prijzen gelijk blijven. De afschrijfdata verschillen.",
+   "Password & ID Wallet bewaart handmatig ingevoerde abonnementen en data. De app leest geen bankrekening of Apple-facturen en ontdekt of annuleert geen abonnementen."
+  ],
+  "cs": [
+   "Jak zkontrolovat předplatná před další platbou",
+   "Zjistěte skutečné ceny, platební období a data obnovení.",
+   "V přehledu mají být i služby placené přímo poskytovateli, nejen přes Apple. Zkontrolujte, kdo platbu opravdu účtuje.",
+   [
+    "Na iPhonu otevřete Nastavení, klepněte na své jméno a Předplatná. Zkontrolujte datum obnovení nebo vypršení.",
+    "Projděte účtenky a výpisy kvůli přímo účtovaným službám a ověřte cenu, měnu a interval.",
+    "Každé předplatné si zapište zvlášť: název, cena, interval a další obnovení. Vyberte datum kontroly před obnovením.",
+    "Chcete-li skončit, zrušte předplatné u účtujícího poskytovatele, ověřte potvrzení a upravte svůj záznam."
+   ],
+   "Příklad: 150 Kč měsíčně a 1 200 Kč ročně dávají za nezměněných cen celkem 3 000 Kč za rok. Termíny plateb jsou rozdílné.",
+   "Password & ID Wallet ukládá ručně zadané plány a data. Nečte bankovní účet ani historii plateb Apple a automaticky nic nevyhledává ani neruší."
+  ],
+  "tr": [
+   "Yeni ödeme öncesinde abonelikleri kontrol etme",
+   "Gerçek abonelik fiyatlarını, ödeme dönemlerini ve yenileme tarihlerini kontrol edin.",
+   "Apple üzerinden ödenenlerin yanında doğrudan sağlayıcıya ödenen abonelikler de listelenmelidir. Ücreti gerçekte kimin aldığını kontrol edin.",
+   [
+    "iPhone Ayarlar'da adınıza ve Abonelikler'e dokunun. Yenileme veya bitiş tarihlerini inceleyin.",
+    "Doğrudan ödenen hizmetleri bulmak için dekont ve makbuzları kontrol edin. Tutar, para birimi ve ödeme dönemini sağlayıcıdan teyit edin.",
+    "Her plan için isim, ücret, ödeme dönemi ve sonraki yenileme tarihini kaydedin. Devam edip etmeyeceğinize daha önce karar verin.",
+    "İptal için ücret alan sağlayıcının işlemlerini kullanın; onayı kontrol edip kaydı güncelleyin."
+   ],
+   "Örnek: ayda 100 TL ve yılda 600 TL olan iki plan, fiyat değişmezse yılda toplam 1.800 TL tutar. Ödeme tarihleri birbirinden farklıdır.",
+   "Password & ID Wallet abonelik ve tarihleri elle kaydetmenizi sağlar. Banka veya Apple ödeme geçmişini okumaz; abonelikleri otomatik bulmaz ya da iptal etmez."
   ]
  },
  "update-saved-password-after-reset": {
@@ -399,6 +477,45 @@
    ],
    "가상 사례: 이메일 – 개인용의 비밀번호를 바꿨지만 이메일 – 청구서용 기록은 수정할 필요가 없습니다.",
    "Password & ID Wallet은 수동 저장된 로그인 정보를 검색하고 편집할 수 있습니다. 다른 서비스의 비밀번호를 재설정하거나 변경 사항을 자동 감지하지 않습니다."
+  ],
+  "nl": [
+   "Opgeslagen wachtwoord bijwerken na een reset",
+   "Controleer eerst de nieuwe login en wijzig alleen de juiste vermelding.",
+   "Een reset op de website verandert niet automatisch het wachtwoord dat je eerder handmatig hebt opgeslagen.",
+   [
+    "Open de officiële website of app, niet een onverwachte resetlink.",
+    "Stel bij de dienst een uniek nieuw wachtwoord in en controleer de login.",
+    "Zoek dienst en gebruikersnaam in je privévermeldingen; bewerk alleen het juiste account.",
+    "Verwijder overbodige oude kopieën uit onbeveiligde notities nadat je toegang hebt bevestigd."
+   ],
+   "Fictief: bij E-mail – privé is het wachtwoord gewijzigd; E-mail – facturen blijft hetzelfde.",
+   "Password & ID Wallet kan handmatig opgeslagen logins zoeken en bewerken. De app reset geen externe wachtwoorden en ontdekt wijzigingen niet automatisch."
+  ],
+  "cs": [
+   "Jak aktualizovat uložené heslo po jeho obnovení",
+   "Po ověření nového přístupu upravte jen správný záznam.",
+   "Obnovení hesla u služby automaticky nezmění přihlašovací údaj, který jste si dříve zapsali ručně.",
+   [
+    "Otevřete přímo oficiální web či aplikaci, nikoli neočekávaný odkaz k obnově hesla.",
+    "Nastavte nové jedinečné heslo přímo u služby a ověřte přihlášení.",
+    "Vyhledejte službu a uživatelské jméno ve svých záznamech. Upravte jen příslušný účet.",
+    "Po ověření přístupu odstraňte nepotřebné staré kopie z nechráněných poznámek."
+   ],
+   "Fiktivní příklad: heslo pro E-mail – osobní se změnilo, záznam E-mail – faktury zůstává stejný.",
+   "Password & ID Wallet umožňuje vyhledat a upravovat ručně uložená přihlášení. Neobnovuje hesla u služeb a nerozpoznává jejich změny automaticky."
+  ],
+  "tr": [
+   "Parola sıfırlandıktan sonra kayıtlı parola nasıl güncellenir?",
+   "Yeni girişin çalıştığını doğruladıktan sonra doğru kaydı güncelleyin.",
+   "Bir hizmette parolanızı sıfırlamanız, daha önce elle oluşturduğunuz kaydı kendiliğinden değiştirmez.",
+   [
+    "Beklenmedik sıfırlama bağlantısına tıklamak yerine resmî siteyi veya uygulamayı doğrudan açın.",
+    "Hizmet üzerinden yeni ve benzersiz bir parola belirleyin, girişin çalıştığını doğrulayın.",
+    "Hizmet adı ve kullanıcı adıyla kişisel kayıtlarınızı arayın; yalnızca ilgili hesabı düzenleyin.",
+    "Erişim doğrulandıktan sonra korumasız notlardaki gereksiz eski kopyaları kaldırın."
+   ],
+   "Örnek: E-posta – kişisel hesabının parolası değişti; E-posta – faturalar kaydı aynı kalır.",
+   "Password & ID Wallet elle kaydedilmiş giriş bilgilerini arar ve düzenler. Diğer hizmetlerin parolalarını sıfırlamaz veya değişiklikleri otomatik algılamaz."
   ]
  },
  "membership-card-renewal-checklist": {
@@ -533,6 +650,45 @@
    ],
    "예를 들어 헬스장 카드가 3월 31일까지 유효해도 계약 요금은 매달 청구될 수 있습니다. 두 날짜를 구분해 기록합니다.",
    "Password & ID Wallet은 회원 카드 정보, 문서 사진과 유효 기간을 수동으로 관리합니다. 회원 자격을 검증하거나 갱신하지 않으며 공식 출입 증명을 대체하지 않습니다."
+  ],
+  "nl": [
+   "Lidmaatschapskaarten en verlengingsdata organiseren",
+   "Controleer de geldigheid van kaarten voor sportschool, club en vereniging.",
+   "De geldigheid op een kaart kan verschillen van de contractperiode. Automatische verlenging kan aparte voorwaarden hebben.",
+   [
+    "Controleer de lidmaatschapsstatus en op de kaart vermelde datum bij de uitgever.",
+    "Noteer uitgever, naam of alias, lidnummer indien nodig en vervaldatum. Vermijd onnodige persoonsgegevens.",
+    "Plan een controledatum voor het verlopen en bekijk de herinneringsinstellingen op je apparaat.",
+    "Bevestig na verlenging de nieuwe datum en werk je vermelding bij. Een foto geeft niet gegarandeerd toegang."
+   ],
+   "Voorbeeld: een sportschoolkaart is tot 31 maart geldig maar het contract wordt maandelijks gefactureerd. Houd de twee data apart.",
+   "Password & ID Wallet ondersteunt handmatige kaartgegevens, foto's en geldigheidsdata. De app controleert of verlengt geen lidmaatschap en vervangt geen officiële toegangskaart."
+  ],
+  "cs": [
+   "Jak uspořádat členské karty a termíny obnovení",
+   "Pohlídejte platnost karty do posilovny, klubu či spolku.",
+   "Platnost vytištěná na kartě se může lišit od délky smlouvy. Automatické obnovení může mít vlastní podmínky.",
+   [
+    "U vydavatele ověřte stav členství a datum platnosti na kartě.",
+    "Zapište vydavatele, jméno či přezdívku člena, potřebné členské číslo a platnost. Vyhněte se nepotřebným údajům.",
+    "Před vypršením naplánujte datum kontroly a ověřte nastavení připomínek na zařízení.",
+    "Po obnovení ověřte nové datum u vydavatele a aktualizujte záznam. Fotografie karty nezaručuje vstup."
+   ],
+   "Příklad: karta do posilovny platí do 31. března, ale poplatek je účtován měsíčně. Jde o různé údaje.",
+   "Password & ID Wallet ručně ukládá členské karty, fotografie a platnost. Neověřuje ani neobnovuje členství a nenahrazuje oficiální průkaz."
+  ],
+  "tr": [
+   "Üyelik kartları ve yenileme tarihleri nasıl düzenlenir?",
+   "Spor salonu, kulüp ve dernek kartlarının geçerlilik süresini önceden kontrol edin.",
+   "Kartın üzerinde yazan tarih sözleşme döneminden farklı olabilir. Otomatik yenileme koşulları da farklı olabilir.",
+   [
+    "Kartı veren kuruluşta üyelik durumunu ve kart üzerindeki geçerlilik tarihini kontrol edin.",
+    "Kuruluşu, üye adını veya takma adını, gerekli üye numarasını ve son tarihi kaydedin; gereksiz kişisel veri kaydetmeyin.",
+    "Yenileme öncesi bir kontrol tarihi seçin ve cihazınızdaki hatırlatma ayarlarını inceleyin.",
+    "Yenileme sonrası yeni tarihi kuruluşla teyit edin ve kaydı güncelleyin. Bir kart fotoğrafının girişte kabul edileceği garanti değildir."
+   ],
+   "Örnek: spor salonu kartı 31 Mart'a kadar geçerlidir, ancak üyelik ücreti aylık alınır. İki bilgi farklıdır.",
+   "Password & ID Wallet üyelik kartı bilgilerini, fotoğrafları ve tarihleri elle saklamanızı sağlar. Üyeliği doğrulamaz, yenilemez ve resmî giriş belgesinin yerine geçmez."
   ]
  },
  "subscription-cancellation-record": {
@@ -657,6 +813,42 @@
    ],
    "예: 5월 3일에 취소했지만 5월 20일까지 이용 가능하다는 확인을 받았다면 두 날짜는 다릅니다.",
    "Password & ID Wallet은 구독과 메모를 수동으로 기록합니다. 결제 상태를 검증하거나 환불을 보장하지 않으며 서비스를 취소하지 않습니다."
+  ],
+  "nl": [
+   "Bevestiging van een opgezegd abonnement bewaren",
+   "Onderscheid de opzegdatum van de bevestigde einddatum.",
+   "Na opzegging kan een dienst beschikbaar blijven tot het einde van de betaalde periode. Bewaar de bevestiging van de facturerende partij.",
+   [
+    "Zeg op bij de partij die factureert; een app verwijderen is geen opzegging.",
+    "Controleer de bevestiging en einddatum. Staat het abonnement niet bij Apple? Bekijk het betalingsbewijs.",
+    "Noteer de opzegdatum, bevestigde einddatum en eventuele bevestigingsreferentie. Controleer zo nodig je volgende afschrift."
+   ],
+   "Voorbeeld: opzegging op 3 mei, toegang bevestigd tot 20 mei. Het zijn twee verschillende data.",
+   "Password & ID Wallet bewaart handmatige vermeldingen en notities. De app controleert geen facturen, garandeert geen terugbetaling en zegt geen diensten op."
+  ],
+  "cs": [
+   "Jak si uchovat potvrzení o zrušení předplatného",
+   "Rozlišujte datum zrušení a potvrzené ukončení přístupu.",
+   "Po zrušení může služba fungovat až do konce zaplaceného období. Uschovejte potvrzení skutečně účtujícího poskytovatele.",
+   [
+    "Předplatné zrušte u poskytovatele, který účtuje platby; smazání aplikace nestačí.",
+    "Zkontrolujte potvrzení i datum ukončení. Pokud plán není v seznamu Apple, najděte poskytovatele na účtence.",
+    "Zapište datum zrušení, potvrzené ukončení a případně potvrzovací číslo. Podle potřeby zkontrolujte další výpis."
+   ],
+   "Příklad: zrušeno 3. května, přístup potvrzen do 20. května. Jde o dvě různá data.",
+   "Password & ID Wallet ukládá ruční záznamy a poznámky. Neověřuje fakturaci, nezaručuje vrácení peněz a neruší služby."
+  ],
+  "tr": [
+   "İptal edilen aboneliğin onayı nasıl saklanır?",
+   "İptal tarihini onaylanmış erişim bitiş tarihinden ayırın.",
+   "Abonelik iptal edildikten sonra ödenmiş dönem sonuna kadar erişim sürebilir. Ücret alan sağlayıcının onayladığı bilgileri saklayın.",
+   [
+    "Uygulamayı silmek yerine ücret alan sağlayıcıdan aboneliği iptal edin.",
+    "Onayı ve bitiş tarihini kontrol edin. Plan Apple aboneliklerinde görünmüyorsa makbuzdaki sağlayıcıyı inceleyin.",
+    "İptal tarihi, onaylı bitiş tarihi ve gerekirse onay numarasını kişisel kaydınıza yazın. Gerektiğinde sonraki ödeme dökümünü kontrol edin."
+   ],
+   "Örnek: 3 Mayıs'ta iptal edildi, erişim 20 Mayıs'a kadar onaylandı. Bu iki tarih birbirinden farklıdır.",
+   "Password & ID Wallet elle girilen kayıt ve notları saklar. Ödeme durumunu doğrulamaz, iadeyi garanti etmez, hizmetleri iptal etmez."
   ]
  },
  "close-unused-online-accounts": {
@@ -781,6 +973,42 @@
    ],
    "예를 들어 예전 이메일로 만든 테스트용 쇼핑 계정과 일상적으로 쓰는 계정은 별개입니다. 필요 없는 계정만 탈퇴합니다.",
    "Password & ID Wallet은 기기에 저장된 로그인 기록을 찾고 수정할 수 있습니다. 기록을 삭제해도 외부 서비스의 계정이 종료되지는 않습니다."
+  ],
+  "nl": [
+   "Checklist voor ongebruikte online accounts sluiten",
+   "Ruim oude logins op zonder het verkeerde account te sluiten.",
+   "Een opgeslagen login verwijderen sluit het account bij de aanbieder niet. Controleer vooraf wat je nog nodig hebt.",
+   [
+    "Identificeer de dienst en gebruikersnaam. Controleer openstaande bestellingen, abonnementen en noodzakelijke gegevens.",
+    "Wil je het account sluiten? Gebruik officiële instellingen, lees de voorwaarden en bewaar nodige documenten apart.",
+    "Werk de bijbehorende privévermelding bij of verwijder die na bevestigde sluiting. Laat andere accounts bij dezelfde dienst ongemoeid."
+   ],
+   "Voorbeeld: een testaccount met een oud e-mailadres en je dagelijkse account zijn verschillend. Sluit alleen het ongewenste account.",
+   "Password & ID Wallet helpt lokale vermeldingen te zoeken en te bewerken. De vermelding verwijderen sluit geen extern account."
+  ],
+  "cs": [
+   "Kontrolní seznam pro zrušení nepoužívaného online účtu",
+   "Uspořádejte stará přihlášení bez zrušení nesprávného účtu.",
+   "Odstranění uloženého přihlášení neznamená zrušení účtu u poskytovatele. Nejprve ověřte, co ještě potřebujete.",
+   [
+    "Určete službu a uživatelské jméno. Prověřte objednávky, předplatná a potřebné údaje.",
+    "Pokud chcete účet zrušit, použijte oficiální nastavení, prostudujte podmínky a potřebné doklady uchovejte odděleně.",
+    "Po potvrzení zrušení upravte nebo odstraňte odpovídající soukromý záznam. Jiné účty stejné služby ponechte."
+   ],
+   "Příklad: testovací nákupní účet se starým e-mailem a účet pro každý den jsou odlišné. Rušte jen nepotřebný.",
+   "Password & ID Wallet pomáhá hledat a upravovat místní záznamy. Smazání záznamu nezruší externí účet."
+  ],
+  "tr": [
+   "Kullanılmayan çevrimiçi hesapları kapatma kontrol listesi",
+   "Yanlış hesabı kapatmadan eski girişleri düzenleyin.",
+   "Kaydedilen giriş bilgisini silmek, sağlayıcıdaki hesabı kapatmak anlamına gelmez. Önce hangi bilgilerin gerekli olduğunu kontrol edin.",
+   [
+    "Hizmet ve kullanıcı adını belirleyin. Açık siparişleri, abonelikleri ve ihtiyaç duyduğunuz verileri kontrol edin.",
+    "Hesabı kapatmak istiyorsanız resmî ayarları kullanın, koşulları inceleyin ve gerekli belgeleri ayrı saklayın.",
+    "Kapatma onaylandıktan sonra ilgili özel kaydı güncelleyin veya silin. Aynı sağlayıcıdaki diğer hesapları koruyun."
+   ],
+   "Örnek: eski e-postayla açılmış test alışveriş hesabı, günlük kullandığınız hesaptan farklıdır. Yalnızca istemediğiniz hesabı kapatın.",
+   "Password & ID Wallet yerel kayıtların bulunmasını ve düzenlenmesini sağlar. Uygulamadaki kaydı silmek dış hizmetteki hesabı kapatmaz."
   ]
  },
  "replacement-card-record-checklist": {
@@ -905,6 +1133,42 @@
    ],
    "예: 도서관 카드를 새로 발급받았을 때 회원 이름은 그대로이고 카드 번호와 만료일이 바뀔 수 있습니다.",
    "Password & ID Wallet은 카드와 문서 정보, 사진, 메모 및 날짜를 수동으로 관리합니다. 카드 활성화나 사본 인정 여부를 보장하지 않습니다."
+  ],
+  "nl": [
+   "Wat bijwerken na vervanging van een kaart?",
+   "Houd je eigen document- en kaartgegevens in overeenstemming met de nieuwe kaart.",
+   "Een vervangende kaart kan een nieuw nummer, andere geldigheidsdatum of andere gebruiksvoorwaarden hebben. De oude foto kan nog opgeslagen zijn.",
+   [
+    "Bevestig de vervanging via het officiële kanaal van de uitgever; volg bij verlies diens instructies.",
+    "Controleer gewijzigde velden en werk alleen de juiste vermelding bij. Bewaar alleen noodzakelijke gegevens en stuur geen kaartgegevens naar deze website.",
+    "Vervang verouderde foto's indien nodig en noteer de nieuwe datum. Vraag de uitgever of een kopie geldig is."
+   ],
+   "Voorbeeld: een nieuwe bibliotheekkaart heeft dezelfde naam maar een ander nummer en een andere einddatum.",
+   "Password & ID Wallet ondersteunt handmatige kaart- en documentgegevens, foto's, notities en data. De app activeert geen kaarten en garandeert geen acceptatie van kopieën."
+  ],
+  "cs": [
+   "Co aktualizovat po výměně karty",
+   "Přizpůsobte svůj záznam novému dokladu nebo kartě.",
+   "Náhradní karta může mít jiné číslo, datum platnosti nebo pravidla používání. Stará fotografie zůstává uložená, ale nemusí být platná.",
+   [
+    "Potvrďte výměnu oficiální cestou u vydavatele. Při ztrátě postupujte podle jeho pokynů.",
+    "Ověřte změněné údaje a upravte správný záznam. Ukládejte jen to potřebné a neposílejte údaje karty na tento web.",
+    "Podle potřeby vyměňte zastaralou fotografii a zapište novou platnost. Zeptejte se vydavatele, zda je kopie akceptována."
+   ],
+   "Příklad: nová karta do knihovny zachová jméno, ale má nové číslo a datum platnosti.",
+   "Password & ID Wallet umožňuje ručně zaznamenat údaje, fotografie, poznámky a data. Karty neaktivuje a nezaručuje uznání kopie."
+  ],
+  "tr": [
+   "Kart yenilendiğinde hangi bilgiler güncellenmeli?",
+   "Kişisel kart ve belge kayıtlarınızı yeni kartla uyumlu hâle getirin.",
+   "Yenilenen kartın numarası, geçerlilik süresi veya kullanım şartları farklı olabilir. Eski fotoğrafın saklanması kartın hâlâ geçerli olduğu anlamına gelmez.",
+   [
+    "Yenilemeyi kartı veren kurumun resmî kanalından teyit edin. Kayıp durumunda kurumun talimatlarına uyun.",
+    "Değişen alanları belirleyip ilgili kaydı güncelleyin. Sadece gerekli bilgileri tutun ve bu siteye kart bilgisi göndermeyin.",
+    "Gerekirse eski fotoğrafı değiştirip yeni geçerlilik tarihini yazın. Kopyaların kabul edilip edilmediğini kurumdan öğrenin."
+   ],
+   "Örnek: yenilenen kütüphane kartında isim aynı kalabilir, ancak kart numarası ve geçerlilik süresi değişebilir.",
+   "Password & ID Wallet kart ve belge bilgileri, fotoğraflar, notlar ve tarihlerin elle kaydını destekler. Kartları etkinleştirmez ve kopyaların kabulünü garanti etmez."
   ]
  },
  "review-account-recovery-email": {
@@ -1029,6 +1293,42 @@
    ],
    "예: 휴대전화 번호를 변경한 뒤 평소 비밀번호로 로그인이 되더라도 복구 설정에 이전 번호가 남아 있는지 확인합니다.",
    "Password & ID Wallet은 로그인 정보와 메모를 수동으로 관리합니다. 복구 연락처 검증, 외부 설정 변경 및 계정 복구는 하지 않습니다."
+  ],
+  "nl": [
+   "Herstel-e-mailadres en telefoonnummer van accounts controleren",
+   "Zorg dat je belangrijke herstelcontacten nog kunt bereiken.",
+   "Een oud e-mailadres of telefoonnummer kan onbereikbaar zijn wanneer accountherstel nodig is. Controleer de werkelijke instellingen bij de aanbieder.",
+   [
+    "Maak een lijst van belangrijke accounts waartoe je nog toegang hebt. Controleer de officiële beveiligings- en herstelinstellingen.",
+    "Bevestig dat je het vermelde contact beheert; wijzig verouderde gegevens via de officiële procedure.",
+    "Noteer het actuele herstelcontact in een privévermelding. Deel geen herstel- of verificatiecodes met mensen die er onverwacht om vragen."
+   ],
+   "Voorbeeld: na wijziging van je mobiele nummer kan een oud nummer nog in de herstelinstellingen staan, ook wanneer je wachtwoord werkt.",
+   "Password & ID Wallet ondersteunt handmatig ingevoerde logininformatie en notities. De app verifieert geen herstelcontacten, wijzigt geen providerinstellingen en herstelt geen accounts."
+  ],
+  "cs": [
+   "Jak zkontrolovat kontakty pro obnovení účtu",
+   "Ujistěte se, že důležité služby stále odkazují na dostupný e-mail nebo telefon.",
+   "Starý e-mail či telefon může být nedostupný ve chvíli, kdy potřebujete obnovit přístup. Ověřte skutečná nastavení u poskytovatele.",
+   [
+    "Sepište důležité účty, ke kterým ještě máte přístup, a otevřete jejich oficiální nastavení zabezpečení a obnovy.",
+    "Ověřte, že ovládáte uvedený kontakt; zastaralé údaje změňte oficiálním postupem.",
+    "Do svého soukromého záznamu uveďte aktuální kontakt. Nesdělujte obnovovací ani ověřovací kódy lidem, kteří o ně nečekaně požádají."
+   ],
+   "Příklad: po výměně telefonního čísla může staré číslo zůstat pro obnovu stále registrované, i když heslo funguje.",
+   "Password & ID Wallet umožňuje ručně uložit přihlášení a poznámky. Neověřuje kontakty, nemění nastavení služeb ani neobnovuje účty."
+  ],
+  "tr": [
+   "Hesap kurtarma e-postası ve telefonu nasıl kontrol edilir?",
+   "Önemli hesapların kurtarma iletişim bilgilerinin hâlâ sizin denetiminizde olduğunu doğrulayın.",
+   "Eski e-posta adresi ya da telefon numarası hesap kurtarma gerektiğinde erişilemez olabilir. Kendi notlarınızla yetinmeyip sağlayıcının ayarlarını kontrol edin.",
+   [
+    "Erişebildiğiniz önemli hesapları listeleyin ve bunların resmî güvenlik ve kurtarma ayarlarını açın.",
+    "Kayıtlı iletişim bilgisine erişiminiz olduğunu doğrulayın, eskimiş bilgileri resmî işlemle değiştirin.",
+    "Güncel kurtarma iletişim bilgisini kişisel kaydınıza not edin. Kurtarma veya doğrulama kodlarını beklenmedik şekilde isteyen kişilerle paylaşmayın."
+   ],
+   "Örnek: telefon numaranızı değiştirdiniz; parolanız çalışsa bile eski numaranın kurtarma ayarında kalıp kalmadığını kontrol edin.",
+   "Password & ID Wallet elle girilen oturum bilgileri ve notları saklar. Kurtarma iletişim bilgilerini doğrulamaz, sağlayıcı ayarlarını değiştirmez ve hesapları kurtarmaz."
   ]
  },
  "prepare-insurance-policy-reference": {
@@ -1153,6 +1453,42 @@
    ],
    "예: 주택 – 현재 계약, 여행 – 4월 여행처럼 구분해 두면 원하는 계약을 찾기 쉽습니다.",
    "Password & ID Wallet은 문서 번호, 사진, 날짜와 메모를 수동으로 기록합니다. 보험 계약 검증이나 보장에 대한 조언을 제공하지 않습니다."
+  ],
+  "nl": [
+   "Polisgegevens voorbereiden voordat je de verzekeraar belt",
+   "Vind polisnummer, officiële contactgegevens en looptijd terug zonder alle documenten mee te nemen.",
+   "Een korte vermelding kan helpen om de juiste polis te vinden, maar vervangt geen officiële polis of verzekeringsbewijs.",
+   [
+    "Bekijk de actuele documenten; noteer het officiële contact, de polisreferentie en de looptijd.",
+    "Geef de verzekerde persoon of zaak een herkenbare naam. Bewaar originelen apart en vermijd onnodige persoonsgegevens.",
+    "Controleer de vermelding na verlenging of wijziging. Vraag de verzekeraar naar dekking, claims en voorwaarden."
+   ],
+   "Voorbeeld: Woning – huidige polis en Reis – april zijn twee onderscheidbare vermeldingen.",
+   "Password & ID Wallet bewaart handmatig documentnummers, foto's, data en notities. De app valideert geen polissen en adviseert niet over dekking."
+  ],
+  "cs": [
+   "Připravte si údaje pojistky před hovorem s pojišťovnou",
+   "Mějte po ruce číslo pojistky, oficiální kontakt a dobu platnosti.",
+   "Stručný záznam pomůže nalézt příslušnou smlouvu. Nenahrazuje skutečnou pojistku ani potvrzení o pojištění.",
+   [
+    "Projděte aktuální doklady a zapište oficiální kontakt pojišťovny, číslo pojistky a dobu platnosti.",
+    "Pojmenujte srozumitelně pojištěnou osobu či věc. Originály uložte odděleně a vyhněte se nepotřebným osobním údajům.",
+    "Po obnovení či změně smlouvy ověřte záznam. Na krytí, pojistné události a podmínky se ptejte přímo pojišťovny."
+   ],
+   "Příklad: Domácnost – aktuální smlouva a Cesta – duben označují dvě různé pojistky.",
+   "Password & ID Wallet ručně ukládá čísla dokladů, fotografie, data a poznámky. Neověřuje pojištění a neradí ohledně krytí."
+  ],
+  "tr": [
+   "Sigorta şirketiyle görüşmeden önce poliçe bilgilerini hazırlama",
+   "Poliçe numarasını, resmî iletişim kanalını ve dönemi kolayca bulun.",
+   "Kısa bir poliçe kaydı, görüşmede doğru sözleşmeyi bulmaya yardımcı olabilir. Resmî poliçenin veya sigorta belgesinin yerine geçmez.",
+   [
+    "Güncel poliçe belgelerini inceleyin; sigortacının resmî iletişim kanalı, poliçe numarası ve geçerlilik dönemini not edin.",
+    "Sigortalı kişi veya eşya için anlamlı bir ad kullanın. Orijinalleri ayrı saklayın, gereksiz kişisel veri tutmayın.",
+    "Yenileme veya değişiklik sonrası kaydı güncelleyin. Kapsam, hasar ve uygunluk sorularınızı doğrudan sigortacıya sorun."
+   ],
+   "Örnek: Ev – güncel poliçe ve Seyahat – nisan adları iki farklı sözleşmeyi bulmaya yardımcı olur.",
+   "Password & ID Wallet belge numaraları, fotoğraflar, tarihler ve notları elle saklar. Poliçeleri doğrulamaz ve sigorta kapsamı konusunda tavsiye vermez."
   ]
  },
  "home-wifi-router-logins": {
@@ -1277,6 +1613,42 @@
    ],
    "예: 집 Wi-Fi – 네트워크, 집 공유기 – 관리자라는 두 개의 기록을 사용할 수 있습니다. 지원되는 경우 게스트 네트워크는 별도로 구분합니다.",
    "Password & ID Wallet은 수동 저장된 로그인 기록을 검색하고 정리합니다. 공유기 설정이나 기기 연결, Wi-Fi 비밀번호 복구는 하지 않습니다."
+  ],
+  "nl": [
+   "Wifiwachtwoord en routerbeheer apart organiseren",
+   "Onderscheid het netwerkwachtwoord van de beheerderslogin.",
+   "Het wachtwoord om met wifi te verbinden heeft een ander doel dan het wachtwoord om routerinstellingen te wijzigen.",
+   [
+    "Zoek netwerknaam en beheerapparaat op in je eigen routerdocumentatie.",
+    "Geef privévermeldingen voor netwerktoegang en beheer afzonderlijke namen. Bewaar wachtwoorden niet in openbare notities.",
+    "Volg bij beveiligingswijzigingen de officiële instructies van de fabrikant en wijzig alleen de betreffende vermelding."
+   ],
+   "Voorbeeld: Wifi thuis – netwerk en Router thuis – beheer zijn verschillende vermeldingen. Ook gasttoegang kan apart als de router dat ondersteunt.",
+   "Password & ID Wallet bewaart en doorzoekt handmatige logins. De app configureert geen router, koppelt geen apparaten en herstelt geen wifiwachtwoorden."
+  ],
+  "cs": [
+   "Jak oddělit přístup k domácí Wi-Fi a správě routeru",
+   "Rozlišujte heslo k síti a přihlašovací údaje správce routeru.",
+   "Heslo pro připojení k bezdrátové síti slouží jinému účelu než heslo pro správu nastavení routeru.",
+   [
+    "Z dokumentace vlastního routeru ověřte název sítě a spravující zařízení.",
+    "Pokud si vedete soukromé záznamy, označte síťový přístup a správu routeru odděleně. Neukládejte je do veřejných poznámek.",
+    "Při změnách zabezpečení postupujte podle oficiálního návodu výrobce a aktualizujte jen odpovídající záznam."
+   ],
+   "Příklad: Domácí Wi-Fi – síť a Domácí router – správce jsou dva záznamy. Síť pro hosty může být oddělena, pokud ji router podporuje.",
+   "Password & ID Wallet ručně ukládá a vyhledává přihlášení. Nekonfiguruje router, nepřipojuje zařízení ani neobnovuje hesla Wi-Fi."
+  ],
+  "tr": [
+   "Ev Wi-Fi parolası ve modem yönetici girişi nasıl ayrılır?",
+   "Ağ parolası ile yönetici giriş bilgilerini ayrı düzenleyin.",
+   "Kablosuz ağa bağlanmak için kullanılan parola ile modem veya yönlendirici ayarlarını yönetmek için kullanılan bilgi farklı amaçlara hizmet eder.",
+   [
+    "Kendi cihazınızın kılavuzundan ağ adını ve yönetilen cihazı belirleyin.",
+    "Özel kayıt tutuyorsanız ağ girişi ve yönetici girişini ayrı adlandırın. Parolaları herkese açık notlara yazmayın.",
+    "Güvenlik değişikliklerinde üreticinin resmî talimatlarını izleyin ve sadece ilgili kaydı güncelleyin."
+   ],
+   "Örnek: Ev Wi-Fi – ağ ve Ev yönlendirici – yönetici farklı kayıtlardır. Cihaz destekliyorsa misafir ağı da ayrı olabilir.",
+   "Password & ID Wallet elle girilen erişim bilgilerini düzenler ve arar. Modemi yapılandırmaz, cihazları bağlamaz veya Wi-Fi parolası kurtarmaz."
   ]
  },
  "monthly-yearly-subscription-calculator": {
@@ -1401,6 +1773,42 @@
    ],
    "예: 월 5,000원은 연 60,000원, 연간 요금 45,000원은 요금이 변하지 않는다면 15,000원 저렴합니다.",
    "Password & ID Wallet은 구독료와 갱신일을 수동으로 기록합니다. 이 계산기는 독립적으로 작동하며 계좌나 청구 내역을 읽지 않습니다."
+  ],
+  "nl": [
+   "Rekenmachine maandabonnement of jaarabonnement",
+   "Vergelijk een maand- en jaarplan met de prijzen van de aanbieder.",
+   "Voer beide bedragen in dezelfde valuta in. De rekenmachine vergelijkt twaalf maandbetalingen met een jaarbetaling en voorspelt geen belastingen, prijswijzigingen of acties.",
+   [
+    "Bekijk de normale maand- en jaarprijs bij de aanbieder.",
+    "Voer de twee bedragen in dezelfde valuta in, zonder accountgegevens.",
+    "Vergelijk de jaartotalen en bedenk of je de dienst twaalf maanden gebruikt."
+   ],
+   "Voorbeeld: € 5 per maand is € 60 per jaar. Een jaarplan van € 45 kost € 15 minder bij gelijke prijzen.",
+   "Password & ID Wallet registreert handmatig abonnementen en verlengingsdata. Deze rekenmachine is onafhankelijk en leest geen rekeningen of facturen."
+  ],
+  "cs": [
+   "Kalkulačka měsíčního a ročního předplatného",
+   "Porovnejte měsíční a roční plán podle cen poskytovatele.",
+   "Zadejte obě ceny ve stejné měně. Kalkulačka porovnává dvanáct měsíčních plateb s roční cenou a nepředpovídá daně, budoucí změny ani akce.",
+   [
+    "Zjistěte běžnou měsíční a roční cenu poskytovatele.",
+    "Zadejte dvě částky ve stejné měně bez údajů o účtu.",
+    "Porovnejte roční součty a zvažte, zda službu využijete celých dvanáct měsíců."
+   ],
+   "Příklad: 100 Kč měsíčně je 1 200 Kč ročně. Roční plán za 900 Kč je při nezměněných cenách o 300 Kč levnější.",
+   "Password & ID Wallet umožňuje ručně zapisovat předplatná a údaje o obnovení. Tato nezávislá kalkulačka nečte účty ani faktury."
+  ],
+  "tr": [
+   "Aylık mı yıllık mı? Abonelik ücret hesaplayıcı",
+   "Sağlayıcıdaki aylık ve yıllık fiyatları karşılaştırın.",
+   "Her iki tutarı aynı para biriminde girin. Hesaplama on iki aylık ödeme ile yıllık tek ödemeyi karşılaştırır; vergi, fiyat değişikliği veya kampanyaları tahmin etmez.",
+   [
+    "Sağlayıcıdan normal aylık ve yıllık fiyatları öğrenin.",
+    "Hesap bilgisi vermeden, iki tutarı aynı para biriminde girin.",
+    "Yıllık toplamları karşılaştırıp hizmeti on iki ay kullanıp kullanmayacağınızı değerlendirin."
+   ],
+   "Örnek: ayda 100 TL yılda 1.200 TL eder. Yıllık fiyat 900 TL ise fiyatlar değişmediğinde 300 TL daha ucuzdur.",
+   "Password & ID Wallet abonelikleri ve tarihleri elle kaydetmenizi sağlar. Bu hesaplayıcı ayrıdır, banka veya fatura bilgilerini okumaz."
   ]
  },
  "document-expiry-date-calculator": {
@@ -1525,6 +1933,42 @@
    ],
    "예: 6월 30일 만료이며 30일 전 확인하려면 5월 31일입니다. 공식 규정에 따라 더 일찍 처리해야 할 수 있습니다.",
    "Password & ID Wallet은 문서 만료일을 기기에 저장할 수 있습니다. 이 웹 계산기는 날짜를 저장하거나 알림을 설정하지 않으며 문서 번호나 개인정보를 요구하지 않습니다."
+  ],
+  "nl": [
+   "Rekenmachine vervaldatum en controledatum van documenten",
+   "Bereken resterende dagen en kies je eigen controledatum.",
+   "Voer alleen de op het document gedrukte vervaldatum en gewenste voorbereidingstijd in. Het is een kalenderberekening, geen oordeel over wettelijke geldigheid, reisvoorwaarden of officiële termijnen.",
+   [
+    "Controleer de datum op het huidige document.",
+    "Kies zelf hoeveel dagen vooraf je wilt controleren, niet als officiële eis.",
+    "Bereken de resterende dagen en de controledatum. Vraag de uitgever naar de werkelijke regels."
+   ],
+   "Voorbeeld: 30 juni min 30 dagen geeft 31 mei. Officiële regels kunnen vereisen dat je eerder handelt.",
+   "Password & ID Wallet kan vervaldata lokaal bewaren. Deze rekenmachine slaat je datum niet op, plant geen meldingen en heeft geen documentnummer of persoonlijke gegevens nodig."
+  ],
+  "cs": [
+   "Kalkulačka zbývajících dnů do platnosti dokladu",
+   "Zjistěte zbývající dny a zvolte vlastní kontrolní datum.",
+   "Zadejte pouze vytištěné datum vypršení a požadovaný počet dní předem. Jde o výpočet kalendářních dat, nikoli o zákonnou platnost, podmínky cestování nebo úřední lhůty.",
+   [
+    "Ověřte datum na aktuálním dokladu.",
+    "Zvolte vlastní časovou rezervu, nikoli úřední požadavek.",
+    "Vypočítejte zbývající dny a datum kontroly. Skutečná pravidla zjistěte u vydavatele."
+   ],
+   "Příklad: datum 30. června minus 30 dní je 31. května. Oficiální podmínky mohou vyžadovat dřívější postup.",
+   "Password & ID Wallet ukládá data platnosti na zařízení. Tato kalkulačka datum neuchovává, nenastavuje upozornění a nepotřebuje číslo dokladu ani osobní údaje."
+  ],
+  "tr": [
+   "Belge geçerlilik süresi ve kontrol tarihi hesaplayıcı",
+   "Son tarihe kaç gün kaldığını ve kendiniz için kontrol tarihini hesaplayın.",
+   "Yalnızca belgede yazılı son tarihi ve seçtiğiniz önceden kontrol süresini girin. Hesaplayıcı takvim tarihlerini hesaplar; hukuki geçerlilik, seyahat uygunluğu veya resmî yenileme sürelerini belirlemez.",
+   [
+    "Mevcut belgedeki tarihi kontrol edin.",
+    "Kişisel kontrol sürenizi seçin; bunu resmî koşul olarak yorumlamayın.",
+    "Kalan gün sayısını ve kontrol tarihini hesaplayın, gerçek kuralları belgeyi veren kurumdan öğrenin."
+   ],
+   "Örnek: belge 30 Haziran'da sona eriyorsa 30 gün öncesi 31 Mayıs'tır. Resmî koşullar daha erken işlem gerektirebilir.",
+   "Password & ID Wallet belge geçerlilik tarihlerini cihazda saklamanızı sağlar. Bu hesaplayıcı girilen tarihi kaydetmez, bildirim ayarlamaz ve belge numarası veya kişisel veri istemez."
   ]
  }
 }

@@ -10,6 +10,9 @@ LABELS={
 'pt-br':['Preço mensal','Preço anual','Total anual pagando por mês','Preço do plano anual','Total mensalizado menos preço anual','Data de validade','Dias de antecedência','Dias restantes (negativo = vencido)','Data pessoal de revisão','Calcular','Informe valores não negativos ou datas válidas.'],
 'it':['Prezzo mensile','Prezzo annuale','Totale annuo pagando ogni mese','Costo del piano annuale','Totale delle mensilità meno prezzo annuale','Data di scadenza','Giorni di anticipo','Giorni rimanenti (negativo = scaduto)','Data personale di controllo','Calcola','Inserisci date valide o importi non negativi.'],
 'ko':['월간 요금','연간 요금','매월 결제 시 연간 합계','연간 요금제 가격','월간 요금 연간 합계 − 연간 가격','만료 날짜','사전 확인 일수','남은 일수 (음수 = 만료)','개인 확인일','계산','유효한 날짜 또는 0 이상 금액을 입력하세요.'],
+'nl':['Maandprijs','Jaarprijs','Jaartotaal bij maandbetaling','Jaarplanprijs','Maandtotaal minus jaarplan','Vervaldatum','Dagen vooraf controleren','Resterende dagen (negatief = verlopen)','Persoonlijke controledatum','Berekenen','Voer geldige niet-negatieve bedragen of data in.'],
+'cs':['Měsíční cena','Roční cena','Roční součet při měsíčních platbách','Cena ročního plánu','Roční součet měsíčních plateb minus roční plán','Datum vypršení','Počet dní předem','Zbývající dny (záporné = vypršelo)','Osobní datum kontroly','Vypočítat','Zadejte platná data nebo nezáporné částky.'],
+ 'tr':['Aylık fiyat','Yıllık fiyat','Aylık ödemelerin yıllık toplamı','Yıllık plan ücreti','Aylık ödemelerin yıllık toplamı eksi yıllık plan','Son geçerlilik tarihi','Önceden kontrol günü sayısı','Kalan gün (negatif = süresi dolmuş)','Kişisel kontrol tarihi','Hesapla','Geçerli tarihler veya negatif olmayan tutarlar girin.'],
 'zh-hant':['月費','年費','按月付費的全年總額','年費方案總額','月費全年總額減去年費','到期日期','提前檢查天數','剩餘天數（負數表示已過期）','個人檢查日期','計算','請輸入有效日期或非負金額。']
 }
 def tool(slug,lang):
