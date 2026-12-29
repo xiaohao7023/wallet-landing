@@ -15,11 +15,21 @@ LOCALES={
 "ko":("한국어","홈(영어)","사용 안내","단계","예시","앱의 기능","출처","관련 기능(영어)","App Store에서 다운로드"),
 "nl":("Nederlands","Home (Engels)","Praktische handleidingen","Stappen","Voorbeeld","Wat de app doet","Bron","Gerelateerde functie (Engels)","Download in de App Store"),
 "cs":("Čeština","Domů (anglicky)","Praktické návody","Postup","Příklad","Jak aplikace pomáhá","Zdroj","Související funkce (anglicky)","Stáhnout v App Storu"),
-"tr":("Türkçe","Ana sayfa (İngilizce)","Pratik rehberler","Adımlar","Örnek","Uygulama nasıl yardımcı olur","Kaynak","İlgili özellik (İngilizce)","App Store’dan indirin")
+"tr":("Türkçe","Ana sayfa (İngilizce)","Pratik rehberler","Adımlar","Örnek","Uygulama nasıl yardımcı olur","Kaynak","İlgili özellik (İngilizce)","App Store’dan indirin"),
+"sv":("Svenska","Startsida (engelska)","Praktiska guider","Steg","Exempel","Så hjälper appen","Källa","Relaterad funktion (engelska)","Hämta i App Store"),
+"da":("Dansk","Forside (engelsk)","Praktiske vejledninger","Trin","Eksempel","Sådan hjælper appen","Kilde","Relateret funktion (engelsk)","Hent i App Store"),
+"nb":("Norsk bokmål","Forside (engelsk)","Praktiske veiledninger","Trinn","Eksempel","Slik hjelper appen","Kilde","Relatert funksjon (engelsk)","Last ned i App Store"),
+"fi":("Suomi","Etusivu (englanniksi)","Käytännön oppaat","Vaiheet","Esimerkki","Näin sovellus auttaa","Lähde","Liittyvä toiminto (englanniksi)","Lataa App Storesta"),
+"pl":("Polski","Strona główna (po angielsku)","Praktyczne poradniki","Kroki","Przykład","Jak aplikacja pomaga","Źródło","Powiązana funkcja (po angielsku)","Pobierz z App Store"),
+"hu":("Magyar","Kezdőlap (angolul)","Gyakorlati útmutatók","Lépések","Példa","Hogyan segít az alkalmazás","Forrás","Kapcsolódó funkció (angolul)","Letöltés az App Store-ból"),
+"hr":("Hrvatski","Početna (engleski)","Praktični vodiči","Koraci","Primjer","Kako aplikacija pomaže","Izvor","Povezana funkcija (engleski)","Preuzmite u App Storeu"),
+"id":("Bahasa Indonesia","Beranda (bahasa Inggris)","Panduan praktis","Langkah","Contoh","Cara aplikasi membantu","Sumber","Fitur terkait (bahasa Inggris)","Unduh di App Store"),
+"ar":("العربية","الصفحة الرئيسية (بالإنجليزية)","أدلة عملية","الخطوات","مثال","كيف يساعد التطبيق","المصدر","ميزة ذات صلة (بالإنجليزية)","تنزيل من App Store"),
+"he":("עברית","בית (באנגלית)","מדריכים מעשיים","שלבים","דוגמה","איך האפליקציה עוזרת","מקור","תכונה קשורה (באנגלית)","הורדה מ-App Store")
 }
 def indexpath(loc): return ("/" if loc=="en" else "/"+loc+"/")+"guides/"
 def locpath(slug, loc): return indexpath(loc)+slug+"/"
-def homepage(loc): return "/" if loc in ("en","it","pt-br","ko","nl","cs","tr") else "/"+loc+"/"
+def homepage(loc): return "/"+loc+"/" if loc in ("de","ja","fr","es","zh-hans","zh-hant") else "/"
 def esc(t): return html.escape(t,quote=True)
 def generate(root):
     root=pathlib.Path(root)
@@ -38,7 +48,7 @@ def generate(root):
             alternates+=f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{locpath(slug,"en")}">'
             langlinks=" · ".join(f'<a href="{locpath(slug,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())
             siblings="".join(f'<li><a href="{locpath(k,lang)}">{esc(v[lang][0])}</a></li>' for k,v in list((k,v) for k,v in data.items() if k!=slug)[:3])
-            body=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+            body=f'''<!doctype html><html lang="{lang}" dir="{"rtl" if lang in ("ar","he") else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | Password &amp; ID Wallet</title>
 <meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE}{path}">{alternates}
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}">
@@ -59,7 +69,7 @@ def generate(root):
         langlinks=" · ".join(f'<a href="{indexpath(l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())
         entries="".join(f'<li><h2><a href="{locpath(k,lang)}">{esc(v[lang][0])}</a></h2><p>{esc(v[lang][1])}</p></li>' for k,v in data.items())
         desc=guides+" · Password & ID Wallet"
-        htmltext=f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(desc)} | {esc(native)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE}{path}">{alternates}<link rel="stylesheet" href="/assets/style.css?v=5"><link rel="icon" href="/assets/app-icon.png"><style>main{{max-width:760px;margin:auto;padding:24px 20px;overflow-wrap:anywhere}}li{{margin-bottom:22px}}h2{{font-size:1.2rem}}.langlinks{{line-height:2}}</style></head><body><main><p><a href="{homepage(lang)}">{home}</a></p><h1>{esc(guides)}</h1><p class="langlinks">{langlinks}</p><ul>{entries}</ul><p><a href="https://apps.apple.com/app/id6793384013">{download}</a></p></main></body></html>'
+        htmltext=f'<!doctype html><html lang="{lang}" dir="{"rtl" if lang in ("ar","he") else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(desc)} | {esc(native)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE}{path}">{alternates}<link rel="stylesheet" href="/assets/style.css?v=5"><link rel="icon" href="/assets/app-icon.png"><style>main{{max-width:760px;margin:auto;padding:24px 20px;overflow-wrap:anywhere}}li{{margin-bottom:22px}}h2{{font-size:1.2rem}}.langlinks{{line-height:2}}</style></head><body><main><p><a href="{homepage(lang)}">{home}</a></p><h1>{esc(guides)}</h1><p class="langlinks">{langlinks}</p><ul>{entries}</ul><p><a href="https://apps.apple.com/app/id6793384013">{download}</a></p></main></body></html>'
         dest=root/path.strip("/")/"index.html";dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(htmltext,encoding="utf-8");paths.append(path)
     blog=root/"blog/index.html"
     text=blog.read_text()

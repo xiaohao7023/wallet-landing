@@ -170,6 +170,136 @@
    ],
    "Örnek: kişisel posta kutusu ve fatura için kullanılan posta kutusunun adresleri farklıdır. Hizmeti arayınca iki ayrı kayıt görünmelidir.",
    "Password & ID Wallet elle girilen oturum bilgilerini, kullanıcı adlarını ve web sitelerini düzenler ve arar. Hizmetlerdeki parolaları değiştirmez. İş hesaplarında kurum kurallarına uyun."
+  ],
+  "sv": [
+   "Så organiserar du flera konton på samma webbplats",
+   "Håll privata och arbetsrelaterade inloggningar åtskilda.",
+   "Om du har två konton hos samma tjänst räcker inte webbplatsens namn för att veta vilket konto du ska använda. Skapa en separat post för varje konto med ett tydligt syfte.",
+   [
+    "Skapa en post per användarnamn, exempelvis E-post – privat och E-post – arbete (påhittade namn).",
+    "Anteckna den officiella inloggningsadressen och rätt användarnamn. Lägg inte lösenord i delade anteckningar.",
+    "Använd unika lösenord och aktivera flerfaktorsautentisering hos tjänsten när det går.",
+    "Kontrollera att den nya inloggningen fungerar efter ett lösenordsbyte och uppdatera bara rätt post."
+   ],
+   "Exempel: en privat e-postadress och en fakturaadress är två olika konton. När du söker efter tjänsten ska båda posterna vara lätta att skilja åt.",
+   "Password & ID Wallet organiserar och söker bland manuellt sparade inloggningar, användarnamn och webbplatser. Appen ändrar inte externa lösenord. Följ arbetsgivarens regler för arbetskonton."
+  ],
+  "da": [
+   "Sådan organiserer du flere konti på samme websted",
+   "Hold private og arbejdsrelaterede logins adskilt.",
+   "Hvis du har to konti hos samme tjeneste, fortæller webstedets navn ikke, hvilken konto du skal bruge. Opret en særskilt post for hver konto med et klart formål.",
+   [
+    "Opret én post pr. brugernavn, eksempelvis E-mail – privat og E-mail – arbejde (fiktive navne).",
+    "Notér den officielle loginadresse og det tilhørende brugernavn. Undgå adgangskoder i delte noter.",
+    "Brug en unik adgangskode for hver konto, og slå multifaktorgodkendelse til hos tjenesten, hvis muligt.",
+    "Når en adgangskode ændres, skal du bekræfte den nye login og kun opdatere den relevante post."
+   ],
+   "Et privat e-mail og en e-mail til fakturaer har forskellige adresser. En søgning på tjenesten skal vise to tydelige poster.",
+   "Password & ID Wallet organiserer og søger manuelt registrerede logins, brugernavne og websteder. Appen ændrer ikke adgangskoder hos eksterne tjenester. Følg arbejdsgiverens regler for arbejdskonti."
+  ],
+  "nb": [
+   "Slik organiserer du flere kontoer på samme nettsted",
+   "Hold private og arbeidsrelaterte innlogginger fra hverandre.",
+   "Når du har to kontoer hos samme tjeneste, er ikke navnet på nettstedet nok. Lag en oppføring for hver konto med et tydelig formål.",
+   [
+    "Opprett én oppføring per brukernavn, for eksempel E-post – privat og E-post – jobb (fiktive navn).",
+    "Noter den offisielle innloggingsadressen og riktig brukernavn. Ikke legg passord i delte notater.",
+    "Bruk unike passord, og aktiver flerfaktorautentisering hos tjenesten når det er mulig.",
+    "Bekreft den nye innloggingen etter et passordbytte, og oppdater bare den aktuelle oppføringen."
+   ],
+   "Et privat e-post og en fakturapostkasse har ulike adresser. Når du søker etter tjenesten, bør begge kontoene vises med tydelige navn.",
+   "Password & ID Wallet organiserer og søker i manuelt registrerte innlogginger, brukernavn og nettsteder. Appen endrer ikke passord hos tjenesten. Følg arbeidsgivers regler for jobbkontoer."
+  ],
+  "fi": [
+   "Näin järjestät saman verkkopalvelun useat käyttäjätilit",
+   "Pidä yksityis- ja työtilien tunnukset erillään.",
+   "Jos samassa palvelussa on kaksi tiliä, pelkkä palvelun nimi ei kerro, mikä tunnus on oikea. Luo jokaiselle tilille oma tarkoituksen mukaan nimetty merkintä.",
+   [
+    "Luo merkintä jokaiselle käyttäjätunnukselle, esimerkiksi Sähköposti – yksityinen ja Sähköposti – työ (kuvitteelliset nimet).",
+    "Kirjaa virallinen kirjautumisosoite ja oikea käyttäjätunnus. Älä tallenna salasanoja jaettuihin muistiinpanoihin.",
+    "Käytä joka tilillä yksilöllistä salasanaa ja ota palvelun monivaiheinen tunnistautuminen käyttöön, jos mahdollista.",
+    "Salasanan vaihdon jälkeen varmista kirjautuminen ja päivitä vain oikea merkintä."
+   ],
+   "Esimerkiksi yksityinen sähköpostiosoite ja laskutukseen käytettävä osoite ovat eri tilejä. Palvelua haettaessa molempien merkintöjen pitäisi erottua selvästi.",
+   "Password & ID Wallet järjestää käsin tallennetut kirjautumistiedot, käyttäjätunnukset ja verkkosivut sekä mahdollistaa niiden haun. Se ei muuta palvelun salasanaa. Noudata työtilien osalta organisaatiosi sääntöjä."
+  ],
+  "pl": [
+   "Jak uporządkować wiele kont na tej samej stronie",
+   "Oddziel loginy prywatne i służbowe, aby nie pomylić haseł.",
+   "Gdy korzystasz z dwóch kont w tym samym serwisie, sama nazwa strony nie wystarczy. Zapisz każde konto oddzielnie i nazwij zgodnie z przeznaczeniem.",
+   [
+    "Utwórz wpis dla każdej nazwy użytkownika, na przykład E-mail – prywatny i E-mail – służbowy (fikcyjne nazwy).",
+    "Zapisz oficjalny adres logowania i właściwą nazwę użytkownika. Nie przechowuj haseł w udostępnionych notatkach.",
+    "Używaj osobnego hasła dla każdego konta i włącz uwierzytelnianie wieloskładnikowe w serwisie, jeśli jest dostępne.",
+    "Po zmianie hasła sprawdź logowanie i zaktualizuj tylko odpowiedni wpis."
+   ],
+   "Przykład: prywatna skrzynka i skrzynka do faktur mają różne adresy. Wyszukanie nazwy usługi powinno wyświetlić dwa jednoznaczne wpisy.",
+   "Password & ID Wallet umożliwia ręczne przechowywanie i wyszukiwanie loginów, nazw użytkowników i stron. Nie zmienia haseł w serwisach. Dla kont służbowych stosuj się do zasad organizacji."
+  ],
+  "hu": [
+   "Több fiók rendszerezése ugyanazon a webhelyen",
+   "Különítsd el a magán- és munkahelyi bejelentkezéseket.",
+   "Ha ugyanazon szolgáltatáshoz két fiókod van, a webhely neve nem elegendő az azonosításhoz. Készíts külön bejegyzést mindegyikhez, egyértelmű céllal.",
+   [
+    "Hozz létre bejegyzést minden felhasználónévhez, például E-mail – magán és E-mail – munka (kitalált nevek).",
+    "Jegyezd fel a hivatalos bejelentkezési címet és a megfelelő felhasználónevet. Ne tárolj jelszavakat megosztott jegyzetben.",
+    "Használj egyedi jelszót minden fiókhoz, és ha elérhető, kapcsold be a szolgáltatás többtényezős hitelesítését.",
+    "Jelszóváltás után ellenőrizd az új belépést, majd csak az érintett bejegyzést módosítsd."
+   ],
+   "Példa: a személyes és a számlázásra használt postafiók címe eltérő. A szolgáltatás keresésekor két egyértelmű bejegyzés jelenjen meg.",
+   "A Password & ID Wallet kézzel rögzített felhasználóneveket, bejelentkezéseket és webhelyeket rendszerez és keres. Nem változtatja meg a webhely jelszavát. Munkahelyi fiókoknál kövesd a szervezet előírásait."
+  ],
+  "hr": [
+   "Kako organizirati više računa na istoj web-stranici",
+   "Odvojite privatne i poslovne prijave kako ne biste pomiješali lozinke.",
+   "Ako imate dva računa na istoj usluzi, naziv stranice nije dovoljan. Napravite zaseban zapis za svaki račun s jasnom namjenom.",
+   [
+    "Otvorite zapis za svako korisničko ime, primjerice E-pošta – privatno i E-pošta – posao (izmišljeni nazivi).",
+    "Zapišite službenu adresu za prijavu i odgovarajuće korisničko ime. Ne čuvajte lozinke u dijeljenim bilješkama.",
+    "Za svaki račun koristite jedinstvenu lozinku i uključite višefaktorsku autentifikaciju ako je dostupna.",
+    "Nakon promjene lozinke provjerite novu prijavu i ažurirajte samo pripadajući zapis."
+   ],
+   "Primjer: privatna adresa i adresa za račune razlikuju se. Pretraga naziva usluge trebala bi prikazati dva jasna zapisa.",
+   "Password & ID Wallet omogućuje ručno spremanje i pretraživanje korisničkih imena, prijava i web-stranica. Ne mijenja lozinke na usluzi. Za poslovne račune slijedite pravila organizacije."
+  ],
+  "id": [
+   "Cara mengatur beberapa akun pada situs yang sama",
+   "Pisahkan akun pribadi dan pekerjaan agar kata sandi tidak tertukar.",
+   "Jika Anda memiliki dua akun di layanan yang sama, nama situs saja tidak cukup untuk menentukan akun yang dipakai. Buat catatan terpisah untuk setiap akun dan beri nama sesuai kegunaannya.",
+   [
+    "Buat satu catatan per nama pengguna, misalnya Email – pribadi dan Email – pekerjaan (nama contoh).",
+    "Simpan alamat login resmi dan nama pengguna yang sesuai. Jangan menyimpan kata sandi di catatan bersama.",
+    "Gunakan kata sandi unik untuk setiap akun dan aktifkan autentikasi multifaktor di layanan tersebut jika tersedia.",
+    "Setelah mengganti kata sandi, pastikan login baru berfungsi lalu perbarui hanya catatan yang sesuai."
+   ],
+   "Contoh: email pribadi dan email untuk tagihan memiliki alamat berbeda. Pencarian nama layanan harus menampilkan dua catatan yang jelas.",
+   "Password & ID Wallet mengatur serta mencari login, nama pengguna, dan situs yang dicatat secara manual. Aplikasi tidak mengubah kata sandi pada layanan. Untuk akun pekerjaan, ikuti aturan organisasi."
+  ],
+  "ar": [
+   "كيفية تنظيم عدة حسابات على الموقع نفسه",
+   "افصل بيانات الدخول الشخصية والمهنية لتجنب الخلط بين كلمات المرور.",
+   "إذا كان لديك حسابان في الخدمة نفسها، فلن يكفي اسم الموقع لتحديد الحساب المطلوب. أنشئ سجلاً مستقلاً لكل حساب وسمّه حسب الغرض منه.",
+   [
+    "أنشئ سجلاً لكل اسم مستخدم، مثل البريد الإلكتروني – شخصي والبريد الإلكتروني – عمل (أسماء افتراضية).",
+    "سجّل عنوان تسجيل الدخول الرسمي واسم المستخدم المقابل، ولا تحفظ كلمات المرور في ملاحظات مشتركة.",
+    "استخدم كلمة مرور مختلفة لكل حساب وفعّل المصادقة متعددة العوامل في الخدمة إن كانت متاحة.",
+    "بعد تغيير كلمة المرور، تأكد من نجاح تسجيل الدخول ثم عدّل السجل المطابق فقط."
+   ],
+   "مثال: البريد الشخصي والبريد المخصص للفواتير لهما عنوانان مختلفان. عند البحث عن اسم الخدمة يجب أن تجد سجلين واضحين.",
+   "يتيح Password & ID Wallet تسجيل بيانات الدخول وأسماء المستخدمين والمواقع يدوياً والبحث فيها. لا يغير كلمات المرور لدى الخدمات. اتبع قواعد مؤسستك لحسابات العمل."
+  ],
+  "he": [
+   "איך לארגן כמה חשבונות באותו אתר",
+   "הפרידו פרטי כניסה אישיים ועסקיים כדי לא לערבב סיסמאות.",
+   "אם יש לכם שני חשבונות באותו שירות, שם האתר לבדו אינו מספיק. צרו רשומה נפרדת לכל חשבון ותנו לה שם שמבהיר את מטרתה.",
+   [
+    "צרו רשומה לכל שם משתמש, למשל דוא״ל – אישי ודוא״ל – עבודה (שמות לדוגמה).",
+    "שמרו את כתובת הכניסה הרשמית ושם המשתמש המתאים. הימנעו מסיסמאות בהערות או גיליונות משותפים.",
+    "השתמשו בסיסמה ייחודית לכל חשבון והפעילו אימות רב-שלבי בשירות אם הוא זמין.",
+    "לאחר שינוי סיסמה, ודאו שהכניסה החדשה פועלת ועדכנו את הרשומה המתאימה בלבד."
+   ],
+   "לדוגמה: כתובת דוא״ל אישית וכתובת המשמשת לחשבוניות הן שונות. חיפוש השירות צריך להציג שתי רשומות ברורות.",
+   "Password & ID Wallet מאפשר לשמור ידנית פרטי כניסה, שמות משתמש ואתרים ולחפש אותם. אינו משנה סיסמאות בשירותים. בחשבונות עבודה יש לפעול לפי כללי הארגון."
   ]
  },
  "subscription-renewal-audit": {
@@ -343,6 +473,136 @@
    ],
    "Örnek: ayda 100 TL ve yılda 600 TL olan iki plan, fiyat değişmezse yılda toplam 1.800 TL tutar. Ödeme tarihleri birbirinden farklıdır.",
    "Password & ID Wallet abonelik ve tarihleri elle kaydetmenizi sağlar. Banka veya Apple ödeme geçmişini okumaz; abonelikleri otomatik bulmaz ya da iptal etmez."
+  ],
+  "sv": [
+   "Så granskar du abonnemang före nästa betalning",
+   "Kontrollera verkliga priser, betalningsperioder och förnyelsedatum.",
+   "Listan bör även täcka abonnemang som betalas direkt till leverantören, inte bara via Apple. Ta reda på vem som faktiskt debiterar dig.",
+   [
+    "Öppna Inställningar på iPhone, tryck på ditt namn och sedan Abonnemang. Kontrollera förnyelse- eller slutdatum.",
+    "Granska kontoutdrag och kvitton för direktfakturerade tjänster. Bekräfta belopp, valuta och betalningsperiod.",
+    "Skapa en privat post per abonnemang med namn, pris, period och nästa förnyelse. Bestäm ett datum för granskning före förnyelsen.",
+    "Om du vill avsluta, säg upp hos den betalningsansvariga leverantören, kontrollera bekräftelsen och uppdatera posten."
+   ],
+   "Exempel: 60 kr per månad och 480 kr per år kostar tillsammans 1 200 kr per år om priserna är oförändrade. Betalningsdatumen skiljer sig.",
+   "Password & ID Wallet lagrar abonnemang och datum som du själv matar in. Appen läser inte bankkonton eller Apples betalningshistorik och upptäcker eller avslutar inte abonnemang automatiskt."
+  ],
+  "da": [
+   "Gennemgå abonnementer før næste betaling",
+   "Kontrollér priser, betalingsperioder og faktiske fornyelsesdatoer.",
+   "Listen bør omfatte direkte fakturerede abonnementer og dem, du betaler via Apple. Tjek, hvem der faktisk opkræver beløbet.",
+   [
+    "Åbn Indstillinger på iPhone, tryk på dit navn og Abonnementer. Kontrollér fornyelses- eller udløbsdato.",
+    "Se på kvitteringer og kontoudtog for tjenester, der fakturerer direkte. Bekræft beløb, valuta og betalingsperiode.",
+    "Opret en privat post pr. abonnement med navn, pris, periode og næste fornyelse. Fastlæg en beslutningsdato før fornyelsen.",
+    "Hvis du vil afslutte, opsig hos den opkrævende udbyder, kontrollér bekræftelsen og opdatér din post."
+   ],
+   "Eksempel: 60 kr. om måneden og 480 kr. om året koster samlet 1.200 kr. årligt ved uændrede priser. Betalingerne har forskellige datoer.",
+   "Password & ID Wallet registrerer abonnementer og datoer manuelt. Appen læser ikke bankkonti eller Apples betalingshistorik, finder ikke planer automatisk og opsiger dem ikke."
+  ],
+  "nb": [
+   "Slik gjennomgår du abonnementer før neste betaling",
+   "Kontroller priser, betalingsperioder og faktiske fornyelsesdatoer.",
+   "Oversikten må omfatte både direktefakturerte abonnementer og abonnementer som betales via Apple. Sjekk hvem som faktisk belaster deg.",
+   [
+    "Åpne Innstillinger på iPhone, trykk på navnet ditt og Abonnementer. Se etter fornyelses- eller utløpsdatoer.",
+    "Se over kvitteringer og kontoutskrifter for tjenester som fakturerer direkte. Bekreft beløp, valuta og betalingsperiode.",
+    "Lag en privat oppføring per abonnement med navn, pris, periode og neste fornyelse. Velg et tidspunkt for å ta stilling før fornyelsen.",
+    "Si opp hos leverandøren som fakturerer, kontroller bekreftelsen og oppdater oppføringen."
+   ],
+   "Eksempel: 60 kr per måned og 480 kr per år koster til sammen 1 200 kr årlig hvis prisene er uendret. Betalingsdatoene kan være ulike.",
+   "Password & ID Wallet lagrer abonnementer og datoer du oppgir manuelt. Appen leser ikke bankkontoer eller Apples fakturahistorikk, oppdager ikke abonnementer automatisk og sier dem ikke opp."
+  ],
+  "fi": [
+   "Tarkista tilaukset ennen seuraavaa veloitusta",
+   "Varmista todelliset hinnat, maksuvälit ja uusimispäivät.",
+   "Luetteloon kuuluvat sekä Applen kautta maksettavat että suoraan palveluntarjoajalta laskutettavat tilaukset. Tarkista, kuka veloittaa maksun.",
+   [
+    "Avaa iPhonessa Asetukset, napauta nimeäsi ja Tilaukset-kohtaa. Tarkista uusimis- ja päättymispäivät.",
+    "Etsi kuiteista ja tiliotteista suoraan laskutettavat palvelut. Varmista summa, valuutta ja maksujakso tarjoajalta.",
+    "Luo yksityinen merkintä jokaiselle tilaukselle: nimi, hinta, jakso ja seuraava uusimispäivä. Valitse tarkistuspäivä ennen uusimista.",
+    "Jos haluat lopettaa palvelun, peruuta tilaus maksua veloittavan tarjoajan kautta, tarkista vahvistus ja päivitä merkintä."
+   ],
+   "Esimerkki: 6 euron kuukausitilaus ja 48 euron vuositilaus maksavat vuodessa yhteensä 120 euroa hintojen pysyessä ennallaan. Maksupäivät eroavat.",
+   "Password & ID Wallet tallentaa tilaukset ja päivämäärät käsin. Sovellus ei lue pankkitiliä tai Applen maksuhistoriaa eikä tunnista tai peruuta tilauksia automaattisesti."
+  ],
+  "pl": [
+   "Jak sprawdzić subskrypcje przed kolejną opłatą",
+   "Przejrzyj rzeczywiste ceny, cykle rozliczeniowe i daty odnowienia.",
+   "Lista powinna uwzględniać subskrypcje płacone bezpośrednio dostawcom, a nie tylko przez Apple. Sprawdź, kto pobiera opłatę.",
+   [
+    "Na iPhonie otwórz Ustawienia, wybierz swoje imię i Subskrypcje. Sprawdź daty odnowienia lub wygaśnięcia.",
+    "Przejrzyj paragony i wyciągi dla usług płatnych bezpośrednio. Potwierdź kwotę, walutę oraz okres rozliczeniowy.",
+    "Utwórz osobny prywatny wpis dla każdego planu z nazwą, ceną, cyklem i datą odnowienia. Ustal dzień decyzji z wyprzedzeniem.",
+    "Jeśli chcesz zrezygnować, anuluj u dostawcy pobierającego opłatę, sprawdź potwierdzenie i uaktualnij wpis."
+   ],
+   "Przykład: 25 zł miesięcznie i 200 zł rocznie to łącznie 500 zł rocznie przy niezmienionych cenach. Terminy opłat są różne.",
+   "Password & ID Wallet przechowuje ręcznie wprowadzane subskrypcje i daty. Nie odczytuje konta bankowego lub historii płatności Apple i nie wykrywa ani nie anuluje subskrypcji automatycznie."
+  ],
+  "hu": [
+   "Előfizetések átnézése a következő terhelés előtt",
+   "Ellenőrizd a valós díjakat, számlázási periódusokat és megújítási dátumokat.",
+   "A lista tartalmazza a közvetlenül szolgáltatónál fizetett és az Apple-en keresztül számlázott előfizetéseket is. Ellenőrizd, melyik szolgáltató terhel.",
+   [
+    "Az iPhone Beállításokban koppints a nevedre, majd az Előfizetésekre. Ellenőrizd a megújítási vagy lejárati dátumot.",
+    "Nézd át a bizonylatokat és számlakivonatokat a közvetlenül számlázott szolgáltatásokhoz. Ellenőrizd az összeget, pénznemet és számlázási időszakot.",
+    "Előfizetésenként rögzíts nevet, díjat, időszakot és következő megújítást. Válassz korábbi napot a döntésre.",
+    "A megszüntetéshez az előfizetést a számlázó szolgáltatónál mondd le, ellenőrizd a visszaigazolást, majd módosítsd a bejegyzést."
+   ],
+   "Példa: egy 2 000 Ft-os havi és 16 000 Ft-os éves előfizetés összesen 40 000 Ft évente változatlan árakkal. A terhelési dátumokat külön kell vezetni.",
+   "A Password & ID Wallet kézzel rögzített terveket és dátumokat tárol. Nem olvassa a bankszámlát vagy az Apple fizetési előzményeit, és nem észleli vagy mondja le automatikusan az előfizetéseket."
+  ],
+  "hr": [
+   "Kako provjeriti pretplate prije sljedeće naplate",
+   "Provjerite stvarne cijene, cikluse i datume obnove.",
+   "Popis treba uključivati i pretplate koje izravno naplaćuju pružatelji usluga, ne samo one preko Applea. Provjerite tko vas stvarno tereti.",
+   [
+    "Na iPhoneu otvorite Postavke, dodirnite svoje ime i Pretplate. Provjerite datume obnove ili isteka.",
+    "Pregledajte račune i izvode za izravno naplaćene usluge. Potvrdite iznos, valutu i ciklus s pružateljem.",
+    "U privatni zapis unesite naziv, cijenu, ciklus i sljedeću obnovu. Odaberite raniji datum za odluku o nastavku.",
+    "Za otkazivanje koristite pružatelja koji naplaćuje, provjerite potvrdu i ažurirajte zapis."
+   ],
+   "Primjer: 6 € mjesečno i 48 € godišnje zajedno stoje 120 € godišnje ako se cijene ne promijene. Datumi naplate različiti su.",
+   "Password & ID Wallet omogućuje ručno spremanje pretplata i datuma. Ne čita bankovne račune ili Appleovu povijest plaćanja, ne otkriva niti otkazuje pretplate automatski."
+  ],
+  "id": [
+   "Cara memeriksa langganan sebelum tagihan berikutnya",
+   "Periksa harga, periode pembayaran, dan tanggal perpanjangan sebenarnya.",
+   "Daftar perlu mencakup langganan yang ditagihkan langsung oleh penyedia, selain langganan melalui Apple. Pastikan siapa yang benar-benar menagih.",
+   [
+    "Di iPhone buka Pengaturan, ketuk nama Anda lalu Langganan. Periksa tanggal perpanjangan atau berakhirnya akses.",
+    "Periksa kuitansi dan laporan transaksi untuk layanan yang ditagihkan langsung; konfirmasikan nominal, mata uang, dan periode penagihan.",
+    "Buat catatan pribadi untuk setiap paket dengan nama, harga, periode, dan perpanjangan berikutnya. Tentukan tanggal untuk memutuskan lebih awal.",
+    "Jika ingin berhenti, batalkan melalui penyedia yang menagih, periksa konfirmasi, dan perbarui catatan."
+   ],
+   "Contoh: Rp50.000 per bulan dan Rp400.000 per tahun berjumlah Rp1.000.000 per tahun jika harga tidak berubah. Waktu penagihan keduanya berbeda.",
+   "Password & ID Wallet menyimpan langganan dan tanggal yang Anda catat manual. Aplikasi tidak membaca rekening bank atau riwayat penagihan Apple, menemukan paket secara otomatis, atau membatalkannya."
+  ],
+  "ar": [
+   "كيفية مراجعة الاشتراكات قبل الخصم التالي",
+   "راجع الأسعار الفعلية ودورات الدفع ومواعيد التجديد.",
+   "يجب أن تشمل القائمة الخدمات التي يفوترها المزود مباشرةً، بالإضافة إلى الاشتراكات المدفوعة عبر Apple. تحقق ممن يحصل على الرسوم بالفعل.",
+   [
+    "على iPhone افتح الإعدادات، واضغط اسمك ثم الاشتراكات، وراجع تاريخ التجديد أو الانتهاء.",
+    "راجع الإيصالات وكشوف الحساب للخدمات المفوترة مباشرةً. تحقق من المبلغ والعملة ودورة الفوترة لدى المزود.",
+    "أنشئ سجلاً خاصاً لكل اشتراك يتضمن اسمه وتكلفته ودورته وموعد التجديد القادم. اختر موعداً مبكراً لاتخاذ القرار.",
+    "لإيقاف اشتراك، ألغِه لدى الجهة التي تفوتره، وتحقق من التأكيد ثم حدّث السجل."
+   ],
+   "مثال افتراضي: خطة بتكلفة 6 شهرياً وأخرى بتكلفة 48 سنوياً تكلفان 120 سنوياً إذا لم تتغير الأسعار، ولكل منهما تاريخ خصم مختلف.",
+   "يتيح Password & ID Wallet تسجيل الاشتراكات والتواريخ يدوياً. لا يقرأ الحسابات المصرفية أو سجل فواتير Apple ولا يكتشف الاشتراكات أو يلغيها تلقائياً."
+  ],
+  "he": [
+   "איך לבדוק מנויים לפני החיוב הבא",
+   "בדקו מחירים, מחזורי חיוב ותאריכי חידוש בפועל.",
+   "רשימה טובה כוללת גם מנויים המשולמים לספק ישירות וגם מנויים דרך Apple. בדקו מי מחייב אתכם בפועל.",
+   [
+    "פתחו הגדרות ב-iPhone, הקישו על שמכם ואז על מינויים. בדקו את תאריך החידוש או הסיום.",
+    "בדקו קבלות ודפי חשבון עבור שירותים בחיוב ישיר. אמתו סכום, מטבע ומחזור עם הספק.",
+    "צרו רשומה פרטית לכל מנוי ובה שם, מחיר, מחזור חיוב ותאריך החידוש. קבעו תאריך החלטה מראש.",
+    "כדי להפסיק מנוי, בטלו אצל הספק המחייב, בדקו את האישור ועדכנו את הרשומה."
+   ],
+   "לדוגמה: מנוי חודשי של 6 ומנוי שנתי של 48 עולים יחד 120 לשנה אם המחירים נשארים ללא שינוי. תאריכי החיוב שונים.",
+   "Password & ID Wallet מאפשר לרשום ידנית מנויים ותאריכים. אינו קורא חשבון בנק או היסטוריית חיובים של Apple ואינו מגלה או מבטל מנויים באופן אוטומטי."
   ]
  },
  "update-saved-password-after-reset": {
@@ -516,6 +776,136 @@
    ],
    "Örnek: E-posta – kişisel hesabının parolası değişti; E-posta – faturalar kaydı aynı kalır.",
    "Password & ID Wallet elle kaydedilmiş giriş bilgilerini arar ve düzenler. Diğer hizmetlerin parolalarını sıfırlamaz veya değişiklikleri otomatik algılamaz."
+  ],
+  "sv": [
+   "Så uppdaterar du ett sparat lösenord efter återställning",
+   "Kontrollera den nya inloggningen och ändra rätt post.",
+   "När du återställer ett lösenord hos en tjänst ändras inte automatiskt den uppgift du tidigare sparade manuellt.",
+   [
+    "Öppna den officiella webbplatsen eller appen direkt, inte en oväntad återställningslänk.",
+    "Välj ett nytt unikt lösenord hos tjänsten och kontrollera att inloggningen fungerar.",
+    "Sök efter tjänst och användarnamn i dina privata poster och redigera endast det berörda kontot.",
+    "Ta bort onödiga gamla kopior från oskyddade anteckningar när den nya inloggningen är bekräftad."
+   ],
+   "Exempel: lösenordet för E-post – privat ändrades, men E-post – fakturor ska lämnas oförändrat.",
+   "Password & ID Wallet låter dig söka och redigera manuellt sparade inloggningar. Appen återställer inte lösenord på externa tjänster eller upptäcker ändringar där."
+  ],
+  "da": [
+   "Opdatér en gemt adgangskode efter nulstilling",
+   "Bekræft den nye login og opdatér kun den rigtige post.",
+   "Når en tjeneste nulstiller adgangskoden, ændres den tidligere manuelt gemte oplysning ikke automatisk.",
+   [
+    "Åbn det officielle websted eller appen direkte, ikke en uventet nulstillingsadresse.",
+    "Vælg en ny unik adgangskode hos tjenesten, og kontrollér at den virker.",
+    "Søg efter tjeneste og brugernavn i private poster. Redigér kun den relevante konto.",
+    "Når adgang er bekræftet, fjern unødvendige gamle kopier fra ubeskyttede noter."
+   ],
+   "Eksempel: adgangskoden til E-mail – privat er ændret, mens E-mail – fakturaer bevares uændret.",
+   "Password & ID Wallet søger og redigerer manuelt gemt login. Appen nulstiller ikke eksterne adgangskoder eller opdager ændringer automatisk."
+  ],
+  "nb": [
+   "Oppdater et lagret passord etter tilbakestilling",
+   "Bekreft den nye innloggingen og oppdater riktig oppføring.",
+   "Når passordet endres hos tjenesten, oppdateres ikke den oppføringen du lagde manuelt automatisk.",
+   [
+    "Åpne den offisielle nettsiden eller appen direkte i stedet for en uventet tilbakestillingslenke.",
+    "Velg et nytt unikt passord hos tjenesten og kontroller innloggingen.",
+    "Søk etter tjeneste og brukernavn i private oppføringer. Endre bare riktig konto.",
+    "Fjern unødvendige gamle kopier i usikrede notater når det nye passordet er bekreftet."
+   ],
+   "Eksempel: passordet til E-post – privat endres, mens E-post – fakturaer forblir uendret.",
+   "Password & ID Wallet kan søke og redigere manuelt lagrede innlogginger. Appen tilbakestiller ikke eksterne passord eller oppdager endringer automatisk."
+  ],
+  "fi": [
+   "Päivitä tallennettu salasana sen nollaamisen jälkeen",
+   "Varmista uusi kirjautuminen ja muuta vain oikeaa merkintää.",
+   "Salasanan nollaus palvelussa ei automaattisesti muuta aiemmin käsin tallennettua kirjautumistietoa.",
+   [
+    "Avaa palvelun virallinen sivu tai sovellus suoraan, älä odottamatonta nollauslinkkiä.",
+    "Valitse uusi yksilöllinen salasana palvelussa ja varmista, että kirjautuminen toimii.",
+    "Hae yksityisistä merkinnöistä palvelua ja käyttäjätunnusta. Muokkaa vain kyseistä tiliä.",
+    "Kun pääsy on varmistettu, poista tarpeettomat vanhat kopiot suojaamattomista muistiinpanoista."
+   ],
+   "Kuvitteellinen esimerkki: Sähköposti – yksityinen vaihtuu, mutta Sähköposti – laskut säilyy muuttumattomana.",
+   "Password & ID Wallet mahdollistaa käsin tallennettujen kirjautumistietojen haun ja muokkauksen. Se ei nollaa ulkoisten palvelujen salasanoja eikä havaitse muutoksia automaattisesti."
+  ],
+  "pl": [
+   "Jak zaktualizować zapisane hasło po jego zresetowaniu",
+   "Sprawdź nowe logowanie i zmień tylko właściwy wpis.",
+   "Reset hasła w serwisie nie zmienia automatycznie wcześniej utworzonego ręcznie wpisu.",
+   [
+    "Otwórz oficjalną stronę lub aplikację bezpośrednio, nie korzystając z nieoczekiwanego odnośnika resetowania.",
+    "Ustaw nowe unikalne hasło w serwisie i sprawdź, czy logowanie działa.",
+    "Wyszukaj usługę i nazwę użytkownika w prywatnych wpisach. Edytuj wyłącznie odpowiednie konto.",
+    "Po potwierdzeniu dostępu usuń zbędne stare kopie z niezabezpieczonych notatek."
+   ],
+   "Przykład: zmieniło się hasło do E-mail – prywatny, ale wpis E-mail – faktury pozostaje bez zmian.",
+   "Password & ID Wallet pozwala wyszukiwać i edytować ręcznie zapisane dane logowania. Nie resetuje haseł w innych usługach ani nie wykrywa zmian automatycznie."
+  ],
+  "hu": [
+   "Mentett jelszó frissítése visszaállítás után",
+   "Az új bejelentkezés ellenőrzése után csak a megfelelő bejegyzést módosítsd.",
+   "A szolgáltatónál végzett jelszó-visszaállítás nem módosítja automatikusan a korábban kézzel rögzített adatot.",
+   [
+    "Nyisd meg közvetlenül a hivatalos webhelyet vagy alkalmazást, ne egy váratlan visszaállítási hivatkozást.",
+    "Állíts be új, egyedi jelszót a szolgáltatásban, és ellenőrizd a bejelentkezést.",
+    "Keresd meg a szolgáltatást és a felhasználónevet a privát bejegyzéseidben. Csak az érintett fiókot módosítsd.",
+    "Az új hozzáférés ellenőrzése után töröld a szükségtelen régi másolatokat a nem védett jegyzetekből."
+   ],
+   "Kitalált példa: az E-mail – magán jelszava megváltozott, az E-mail – számlák bejegyzés változatlan.",
+   "A Password & ID Wallet kézi belépési adatok keresését és szerkesztését támogatja. Nem állít vissza külső jelszavakat, és nem észleli automatikusan a szolgáltatónál végzett módosításokat."
+  ],
+  "hr": [
+   "Kako ažurirati spremljenu lozinku nakon ponovnog postavljanja",
+   "Potvrdite novu prijavu pa ažurirajte odgovarajući zapis.",
+   "Promjena lozinke na usluzi ne mijenja automatski prethodno ručno spremljeni zapis.",
+   [
+    "Otvorite službenu stranicu ili aplikaciju izravno, umjesto neočekivane poveznice za ponovno postavljanje.",
+    "Odaberite novu jedinstvenu lozinku na usluzi i provjerite prijavu.",
+    "Pretražite uslugu i korisničko ime u privatnim zapisima. Uredite samo odgovarajući račun.",
+    "Nakon potvrde pristupa uklonite nepotrebne stare kopije iz nezaštićenih bilješki."
+   ],
+   "Primjer: lozinka za E-pošta – privatno promijenjena je, dok zapis E-pošta – računi ostaje isti.",
+   "Password & ID Wallet omogućuje pretraživanje i uređivanje ručno spremljenih prijava. Ne postavlja lozinke drugih usluga ponovno i ne otkriva promjene automatski."
+  ],
+  "id": [
+   "Cara memperbarui kata sandi tersimpan setelah direset",
+   "Konfirmasi login baru dan ubah hanya catatan yang benar.",
+   "Mereset kata sandi pada layanan tidak otomatis mengubah catatan yang sebelumnya Anda buat secara manual.",
+   [
+    "Buka situs atau aplikasi resmi secara langsung, bukan tautan reset yang tidak Anda harapkan.",
+    "Atur kata sandi baru yang unik di layanan dan pastikan Anda dapat masuk.",
+    "Cari nama layanan dan nama pengguna di catatan pribadi. Edit hanya akun yang bersangkutan.",
+    "Setelah akses dipastikan, singkirkan salinan lama yang tidak diperlukan dari catatan tanpa perlindungan."
+   ],
+   "Contoh: kata sandi Email – pribadi berubah, tetapi catatan Email – tagihan tetap sama.",
+   "Password & ID Wallet memungkinkan pencarian dan pengeditan login yang disimpan manual. Aplikasi tidak mereset kata sandi di layanan lain atau mendeteksi perubahan secara otomatis."
+  ],
+  "ar": [
+   "كيفية تحديث كلمة مرور محفوظة بعد إعادة تعيينها",
+   "تحقق من تسجيل الدخول الجديد ثم عدّل السجل الصحيح فقط.",
+   "إعادة تعيين كلمة المرور لدى الخدمة لا تعدّل تلقائياً المعلومات التي حفظتها يدوياً من قبل.",
+   [
+    "افتح الموقع أو التطبيق الرسمي مباشرةً بدلاً من اتباع رابط إعادة تعيين غير متوقع.",
+    "عيّن كلمة مرور جديدة وفريدة لدى الخدمة وتأكد من نجاح الدخول.",
+    "ابحث باسم الخدمة واسم المستخدم في سجلاتك الخاصة، ثم عدّل الحساب المطابق فقط.",
+    "بعد التأكد من الوصول الجديد، احذف النسخ القديمة غير اللازمة من الملاحظات غير المحمية."
+   ],
+   "مثال افتراضي: تغيرت كلمة مرور البريد الإلكتروني – شخصي، بينما يبقى سجل البريد الإلكتروني – فواتير كما هو.",
+   "يتيح Password & ID Wallet البحث في بيانات الدخول المسجلة يدوياً وتعديلها. لا يعيد تعيين كلمات المرور لدى الخدمات ولا يكتشف تغييرها تلقائياً."
+  ],
+  "he": [
+   "איך לעדכן סיסמה שמורה אחרי איפוס",
+   "בדקו שהכניסה החדשה מצליחה ועדכנו רק את הרשומה הנכונה.",
+   "איפוס סיסמה בשירות אינו משנה אוטומטית רשומה שיצרתם ידנית קודם לכן.",
+   [
+    "פתחו את האתר או האפליקציה הרשמיים ישירות במקום ללחוץ על קישור איפוס בלתי צפוי.",
+    "הגדירו סיסמה ייחודית חדשה בשירות ואמתו שהכניסה מצליחה.",
+    "חפשו לפי השירות ושם המשתמש ברשומות הפרטיות. ערכו רק את החשבון המתאים.",
+    "לאחר אימות הכניסה הסירו עותקים ישנים מיותרים מהערות לא מוגנות."
+   ],
+   "דוגמה: הסיסמה של דוא״ל – אישי השתנתה, אבל הרשומה דוא״ל – חשבוניות נשארת ללא שינוי.",
+   "Password & ID Wallet מאפשר לחפש ולערוך פרטי כניסה שנשמרו ידנית. אינו מאפס סיסמאות בשירותים אחרים ואינו מזהה שינוי בהן אוטומטית."
   ]
  },
  "membership-card-renewal-checklist": {
@@ -689,6 +1079,136 @@
    ],
    "Örnek: spor salonu kartı 31 Mart'a kadar geçerlidir, ancak üyelik ücreti aylık alınır. İki bilgi farklıdır.",
    "Password & ID Wallet üyelik kartı bilgilerini, fotoğrafları ve tarihleri elle saklamanızı sağlar. Üyeliği doğrulamaz, yenilemez ve resmî giriş belgesinin yerine geçmez."
+  ],
+  "sv": [
+   "Organisera medlemskort och förnyelsedatum",
+   "Håll reda på gymkort, klubbkort och föreningsmedlemskap när giltigheten går ut.",
+   "Kortets tryckta giltighet kan skilja sig från avtalstiden. Automatisk förnyelse kan ha egna villkor.",
+   [
+    "Kontrollera aktuellt medlemskap hos utfärdaren samt datumet på kortet.",
+    "Spara utfärdare, medlemsnamn eller alias, nödvändigt medlemsnummer och giltighet. Undvik onödiga personuppgifter.",
+    "Välj ett granskningsdatum före förnyelsen och kontrollera enhetens påminnelseinställningar.",
+    "Bekräfta det nya datumet med utfärdaren efter förnyelse och uppdatera posten. Ett foto garanterar inte inträde."
+   ],
+   "Exempel: gymkortet gäller till 31 mars men avtalet debiteras månadsvis. Anteckna dem separat.",
+   "Password & ID Wallet sparar manuella medlemskortsposter, foton och giltighetsdatum. Appen verifierar eller förnyar inte medlemskap och ersätter inte officiella passerkort."
+  ],
+  "da": [
+   "Organisér medlemskort og fornyelsesdatoer",
+   "Hold styr på gyldigheden af kort til fitnesscentre, klubber og foreninger.",
+   "Datoen på kortet kan være forskellig fra medlemsaftalens periode. Automatisk fornyelse kan have egne vilkår.",
+   [
+    "Kontrollér medlemsstatus hos udstederen og datoen trykt på kortet.",
+    "Notér udsteder, medlemsnavn eller alias, nødvendigt medlemsnummer og udløbsdato. Undgå overflødige personoplysninger.",
+    "Vælg en kontroldato før fornyelse, og gennemgå påmindelsesindstillingerne på enheden.",
+    "Bekræft den nye dato hos udstederen efter fornyelse, og ændr posten. Et fotografi garanterer ikke adgang."
+   ],
+   "Eksempel: fitnesskortet er gyldigt til 31. marts, mens aftalen faktureres hver måned. Registrér de to oplysninger særskilt.",
+   "Password & ID Wallet gemmer manuelt medlemskort, billeder og gyldighedsdatoer. Appen bekræfter eller fornyer ikke medlemskab og erstatter ikke officiel adgangslegitimation."
+  ],
+  "nb": [
+   "Organiser medlemskort og fornyelsesdatoer",
+   "Hold kontroll på gyldigheten til treningssenterkort, klubbkort og medlemskap.",
+   "Datoen som står på medlemskortet, kan avvike fra avtaleperioden. Automatisk fornyelse kan ha egne vilkår.",
+   [
+    "Kontroller medlemsstatus og kortets gyldighetsdato hos utstederen.",
+    "Registrer utsteder, navn eller alias, nødvendig medlemsnummer og utløpsdato. Unngå unødvendige personopplysninger.",
+    "Velg en kontrolldato før fornyelse og sjekk påminnelsesinnstillingene på enheten.",
+    "Bekreft den nye datoen hos utstederen etter fornyelse og oppdater oppføringen. Et bilde garanterer ikke adgang."
+   ],
+   "Eksempel: treningskortet gjelder til 31. mars, men avtalen faktureres månedlig. Opplysningene bør stå hver for seg.",
+   "Password & ID Wallet lagrer medlemskort, bilder og gyldighetsdatoer manuelt. Appen verifiserer eller fornyer ikke medlemskap og erstatter ikke offisielt adgangskort."
+  ],
+  "fi": [
+   "Jäsenkorttien ja uusimispäivien järjestäminen",
+   "Seuraa kuntosali-, kerho- ja yhdistyskorttien voimassaoloa.",
+   "Korttiin merkitty päivä voi erota jäsensopimuksen voimassaoloajasta. Automaattisella uusimisella voi olla omat ehtonsa.",
+   [
+    "Tarkista jäsenyyden tila ja kortin voimassaolo myöntäjältä.",
+    "Merkitse myöntäjä, jäsenen nimi tai tunnistenimi, tarvittava jäsennumero ja viimeinen voimassaolopäivä. Vältä tarpeettomia henkilötietoja.",
+    "Valitse tarkistuspäivä ennen uusimista ja tarkista laitteen muistutusasetukset.",
+    "Uusimisen jälkeen varmista uusi päivä myöntäjältä ja päivitä merkintä. Valokuva ei takaa pääsyä tiloihin."
+   ],
+   "Esimerkki: kuntosalikortti on voimassa 31. maaliskuuta asti, mutta sopimus laskutetaan kuukausittain. Kirjaa ne erillisinä tietoina.",
+   "Password & ID Wallet tallentaa jäsenkortit, kuvat ja voimassaolopäivät käsin. Sovellus ei varmista tai uusi jäsenyyttä eikä korvaa virallista kulkukorttia."
+  ],
+  "pl": [
+   "Jak uporządkować karty członkowskie i daty odnowienia",
+   "Kontroluj ważność kart siłowni, klubów i stowarzyszeń.",
+   "Termin na karcie może się różnić od okresu umowy. Automatyczne odnowienie może mieć własne warunki.",
+   [
+    "Sprawdź u wystawcy status członkostwa oraz datę ważności na karcie.",
+    "Zapisz wystawcę, imię lub alias członka, numer członkowski, jeśli jest potrzebny, i datę ważności. Unikaj zbędnych danych.",
+    "Wybierz dzień kontroli przed odnowieniem oraz sprawdź ustawienia przypomnień w urządzeniu.",
+    "Po odnowieniu potwierdź nową datę u wystawcy i zmień wpis. Zdjęcie nie gwarantuje wstępu."
+   ],
+   "Przykład: karta siłowni jest ważna do 31 marca, a umowa rozliczana co miesiąc. Zapisz te dane oddzielnie.",
+   "Password & ID Wallet umożliwia ręczne zapisanie kart członkowskich, zdjęć i dat ważności. Nie weryfikuje ani nie odnawia członkostwa i nie zastępuje oficjalnego dokumentu dostępu."
+  ],
+  "hu": [
+   "Tagsági kártyák és megújítási dátumok rendszerezése",
+   "Kövesd a konditerem-, klub- és egyesületi kártyák érvényességét.",
+   "A kártyára írt dátum eltérhet a szerződés időtartamától. Az automatikus megújításnak külön feltételei lehetnek.",
+   [
+    "Ellenőrizd a kibocsátónál a tagság állapotát és a kártyára nyomtatott dátumot.",
+    "Rögzítsd a kibocsátót, a tag nevét vagy becenevét, a szükséges tagsági számot és a lejárati dátumot. Kerüld a felesleges személyes adatokat.",
+    "Válassz ellenőrzési napot megújítás előtt, és nézd át az eszköz emlékeztető-beállításait.",
+    "Megújítás után erősítsd meg a dátumot a kibocsátóval, majd frissítsd a bejegyzést. Egy fotó nem garantálja a belépést."
+   ],
+   "Példa: a konditerem kártyája március 31-ig érvényes, miközben a díjat havonta számlázzák. Külön adatok.",
+   "A Password & ID Wallet kézi tagságikártya-adatokat, fényképeket és dátumokat tárol. Nem ellenőrzi vagy újítja meg a tagságot, és nem helyettesít hivatalos belépési igazolványt."
+  ],
+  "hr": [
+   "Kako organizirati članske iskaznice i datume obnove",
+   "Pratite valjanost kartica teretane, kluba ili udruge.",
+   "Datum na kartici može se razlikovati od trajanja ugovora. Automatska obnova može imati zasebne uvjete.",
+   [
+    "Provjerite kod izdavatelja status članstva i datum otisnut na kartici.",
+    "Zapišite izdavatelja, ime ili nadimak člana, potreban članski broj i datum isteka. Izbjegavajte nepotrebne osobne podatke.",
+    "Odaberite datum provjere prije obnove i provjerite postavke podsjetnika na uređaju.",
+    "Nakon obnove potvrdite novi datum kod izdavatelja i ažurirajte zapis. Fotografija kartice ne jamči pristup."
+   ],
+   "Primjer: kartica teretane vrijedi do 31. ožujka, ali ugovor se naplaćuje mjesečno. To su različiti podaci.",
+   "Password & ID Wallet podržava ručni unos članskih kartica, fotografija i datuma valjanosti. Ne provjerava ni obnavlja članstvo i ne zamjenjuje službenu pristupnu iskaznicu."
+  ],
+  "id": [
+   "Cara mengatur kartu anggota dan tanggal perpanjangan",
+   "Periksa masa berlaku kartu pusat kebugaran, klub, atau asosiasi sebelum berakhir.",
+   "Tanggal yang tercetak di kartu dapat berbeda dari masa kontrak. Perpanjangan otomatis mungkin memiliki ketentuan tersendiri.",
+   [
+    "Periksa status keanggotaan dan tanggal di kartu dengan penerbit.",
+    "Catat penerbit, nama atau alias anggota, nomor anggota bila perlu, serta masa berlaku. Hindari data pribadi yang tidak diperlukan.",
+    "Tentukan tanggal pemeriksaan sebelum perpanjangan dan cek pengaturan pengingat perangkat.",
+    "Setelah diperpanjang, pastikan tanggal baru dengan penerbit dan perbarui catatan. Foto belum tentu diterima sebagai bukti akses."
+   ],
+   "Contoh: kartu pusat kebugaran berlaku sampai 31 Maret, tetapi iuran ditagihkan setiap bulan. Catat keduanya secara terpisah.",
+   "Password & ID Wallet dapat menyimpan secara manual kartu anggota, foto dan tanggal berlaku. Aplikasi tidak memverifikasi atau memperpanjang keanggotaan serta tidak menggantikan kartu akses resmi."
+  ],
+  "ar": [
+   "كيفية تنظيم بطاقات العضوية ومواعيد تجديدها",
+   "تابع صلاحية بطاقات النادي أو الصالة الرياضية أو الجمعية.",
+   "قد يختلف التاريخ المطبوع على البطاقة عن مدة العقد، وقد يكون للتجديد التلقائي شروط خاصة.",
+   [
+    "تحقق لدى الجهة المصدرة من حالة العضوية وتاريخ الصلاحية على البطاقة.",
+    "سجّل اسم الجهة واسم العضو أو اسماً مختصراً ورقم العضوية عند الحاجة وتاريخ انتهاء الصلاحية. تجنب المعلومات الشخصية غير الضرورية.",
+    "اختر موعداً للمراجعة قبل التجديد وتحقق من إعدادات التذكير على الجهاز.",
+    "بعد التجديد تأكد من التاريخ الجديد لدى الجهة المصدرة وحدّث السجل. لا تضمن صورة البطاقة قبولها للدخول."
+   ],
+   "مثال: بطاقة الصالة صالحة حتى 31 مارس، لكن العقد يُحاسب شهرياً. سجّل التاريخين بشكل منفصل.",
+   "يتيح Password & ID Wallet حفظ بيانات بطاقات العضوية والصور وتواريخ الصلاحية يدوياً. لا يتحقق من العضوية أو يجددها ولا يستبدل وثيقة الدخول الرسمية."
+  ],
+  "he": [
+   "איך לארגן כרטיסי חבר ותאריכי חידוש",
+   "בדקו את תוקף הכרטיסים למכון כושר, מועדון או אגודה לפני סיומו.",
+   "התאריך המודפס על הכרטיס עשוי להיות שונה מתקופת ההסכם. לחידוש אוטומטי עשויים להיות תנאים משלו.",
+   [
+    "בדקו אצל הגוף המנפיק את מצב החברות ואת התאריך המודפס על הכרטיס.",
+    "רשמו את הגוף המנפיק, שם או כינוי החבר, מספר חבר במידת הצורך ותאריך התוקף. הימנעו ממידע אישי מיותר.",
+    "בחרו מועד בדיקה לפני החידוש ובדקו את הגדרות התזכורות במכשיר.",
+    "לאחר חידוש ודאו את התאריך החדש אצל המנפיק ועדכנו את הרשומה. תמונת כרטיס אינה מבטיחה כניסה."
+   ],
+   "לדוגמה: כרטיס הכושר תקף עד 31 במרץ, אך החוזה מחויב מדי חודש. אלה שני פרטים שונים.",
+   "Password & ID Wallet מאפשר לשמור ידנית פרטי כרטיסי חבר, תמונות ותאריכי תוקף. אינו מאמת או מחדש חברות ואינו מחליף תעודת כניסה רשמית."
   ]
  },
  "subscription-cancellation-record": {
@@ -849,6 +1369,126 @@
    ],
    "Örnek: 3 Mayıs'ta iptal edildi, erişim 20 Mayıs'a kadar onaylandı. Bu iki tarih birbirinden farklıdır.",
    "Password & ID Wallet elle girilen kayıt ve notları saklar. Ödeme durumunu doğrulamaz, iadeyi garanti etmez, hizmetleri iptal etmez."
+  ],
+  "sv": [
+   "Spara en bekräftelse när du sagt upp ett abonnemang",
+   "Skilj uppsägningsdatum från det bekräftade slutdatumet.",
+   "Efter uppsägning kan tillgången fortsätta under den redan betalda perioden. Spara vad den fakturerande leverantören bekräftar.",
+   [
+    "Säg upp hos den som debiterar dig; att radera appen räcker inte.",
+    "Kontrollera bekräftelse och slutdatum. Om planen inte finns i Apples lista, leta efter leverantören på kvittot.",
+    "Anteckna uppsägningsdatum, bekräftat slutdatum och eventuellt referensnummer. Granska nästa kontoutdrag vid behov."
+   ],
+   "Exempel: uppsägning den 3 maj, tillgång bekräftad till 20 maj. Det är två olika datum.",
+   "Password & ID Wallet lagrar manuella poster och anteckningar. Appen kontrollerar inte fakturastatus, garanterar inte återbetalningar och säger inte upp tjänster."
+  ],
+  "da": [
+   "Gem bekræftelsen på et opsagt abonnement",
+   "Skeln mellem opsigelsesdato og bekræftet slutdato.",
+   "Efter opsigelse kan adgangen fortsætte til slutningen af den betalte periode. Gem bekræftelsen fra udbyderen, der opkræver betalingen.",
+   [
+    "Opsig hos udbyderen, der fakturerer; sletning af appen er ikke det samme.",
+    "Kontrollér bekræftelse og slutdato. Hvis abonnementet ikke findes på Apples liste, find udbyderen på kvitteringen.",
+    "Notér opsigelsesdato, bekræftet slutdato og eventuelt referencenummer. Kontrollér næste kontoudtog efter behov."
+   ],
+   "Eksempel: opsagt 3. maj, adgang bekræftet til 20. maj. Det er to forskellige datoer.",
+   "Password & ID Wallet gemmer manuelle poster og noter. Appen kontrollerer ikke faktureringsstatus, garanterer ikke tilbagebetaling og opsiger ikke tjenester."
+  ],
+  "nb": [
+   "Slik beholder du bekreftelsen på et oppsagt abonnement",
+   "Skill oppsigelsesdato og bekreftet sluttdato.",
+   "Tilgangen kan fortsette ut den betalte perioden etter oppsigelse. Behold bekreftelsen fra leverandøren som fakturerer.",
+   [
+    "Si opp hos leverandøren som fakturerer; sletting av appen er ikke en oppsigelse.",
+    "Kontroller bekreftelse og sluttdato. Hvis planen ikke finnes i Apples abonnementsliste, sjekk leverandøren på kvitteringen.",
+    "Noter oppsigelsesdato, bekreftet sluttdato og eventuelt referansenummer. Sjekk neste kontoutskrift ved behov."
+   ],
+   "Eksempel: oppsigelse 3. mai, tilgang bekreftet til 20. mai. Det er to forskjellige datoer.",
+   "Password & ID Wallet lagrer manuelle oppføringer og notater. Appen sjekker ikke fakturastatus, garanterer ikke refusjon og sier ikke opp tjenester."
+  ],
+  "fi": [
+   "Säilytä peruutetun tilauksen vahvistustiedot",
+   "Erota peruutuspäivä vahvistetusta päättymispäivästä.",
+   "Peruutuksen jälkeen käyttö voi jatkua jo maksetun jakson loppuun. Säilytä laskuttajan antama vahvistus.",
+   [
+    "Peruuta tilaus laskuttajan kautta; sovelluksen poistaminen ei peruuta tilausta.",
+    "Tarkista vahvistus ja päättymispäivä. Jos tilausta ei näy Applen tilausluettelossa, tarkista kuitista palveluntarjoaja.",
+    "Kirjaa peruutuspäivä, vahvistettu päättymispäivä ja tarvittaessa vahvistusnumero. Tarkista seuraava lasku tarvittaessa."
+   ],
+   "Esimerkki: peruutus 3. toukokuuta, käyttö vahvistettu 20. toukokuuta asti. Päivämäärät ovat eri asioita.",
+   "Password & ID Wallet säilyttää käsin syötettyjä merkintöjä ja muistiinpanoja. Se ei varmista laskutustilaa, takaa hyvityksiä eikä peruuta tilauksia."
+  ],
+  "pl": [
+   "Jak zachować potwierdzenie anulowania subskrypcji",
+   "Rozróżnij dzień anulowania i potwierdzoną datę zakończenia dostępu.",
+   "Po anulowaniu dostęp może nadal działać do końca opłaconego okresu. Zachowaj potwierdzenie od dostawcy, który pobiera opłatę.",
+   [
+    "Anuluj subskrypcję u dostawcy; usunięcie aplikacji nie jest anulowaniem.",
+    "Sprawdź potwierdzenie i końcową datę. Jeśli nie ma planu na liście Apple, odszukaj dostawcę na dowodzie zakupu.",
+    "Zapisz datę anulowania, potwierdzone zakończenie i ewentualny numer potwierdzenia. W razie potrzeby sprawdź następne rozliczenie."
+   ],
+   "Przykład: anulowanie 3 maja, dostęp potwierdzony do 20 maja. Daty są różne.",
+   "Password & ID Wallet przechowuje ręczne wpisy i notatki. Nie weryfikuje rozliczeń, nie gwarantuje zwrotów i nie anuluje usług."
+  ],
+  "hu": [
+   "Lemondott előfizetés visszaigazolásának megőrzése",
+   "Különítsd el a lemondás dátumát az igazolt hozzáférési végdátumtól.",
+   "Lemondás után a szolgáltatás a kifizetett időszak végéig még elérhető lehet. Őrizd meg a számlázó fél által visszaigazolt adatokat.",
+   [
+    "A számlázó szolgáltatónál mondd le a csomagot; az alkalmazás törlése nem lemondás.",
+    "Ellenőrizd a visszaigazolást és a lejárati napot. Ha nincs az Apple előfizetései között, keresd meg a számlázót a bizonylaton.",
+    "Jegyezd fel a lemondás és a megerősített befejezés dátumát, valamint szükség esetén a visszaigazolási számot. Nézd meg a következő kivonatot, ha szükséges."
+   ],
+   "Példa: május 3-án lemondva, május 20-ig igazolt hozzáféréssel. Ez két külön dátum.",
+   "A Password & ID Wallet kézi bejegyzéseket és jegyzeteket tárol. Nem ellenőrzi a számlázást, nem garantál visszatérítést, és nem mond le előfizetéseket."
+  ],
+  "hr": [
+   "Kako sačuvati potvrdu otkazane pretplate",
+   "Razlikujte dan otkaza od potvrđenog završetka pristupa.",
+   "Nakon otkaza pristup može trajati do kraja plaćenog razdoblja. Sačuvajte potvrdu pružatelja koji naplaćuje.",
+   [
+    "Otkažite pretplatu kod pružatelja naplate; brisanje aplikacije nije otkaz.",
+    "Provjerite potvrdu i datum završetka. Ako plana nema na Appleovu popisu, pronađite pružatelja na računu.",
+    "Zapišite datum otkaza, potvrđeni datum završetka i po potrebi referentni broj. Provjerite sljedeći izvod ako je potrebno."
+   ],
+   "Primjer: otkaz 3. svibnja, pristup potvrđen do 20. svibnja. To su različiti datumi.",
+   "Password & ID Wallet sprema ručne zapise i bilješke. Ne provjerava naplatu, ne jamči povrat novca i ne otkazuje usluge."
+  ],
+  "id": [
+   "Cara mencatat langganan yang dibatalkan",
+   "Bedakan tanggal pembatalan dan tanggal berakhirnya akses yang dikonfirmasi.",
+   "Setelah pembatalan, layanan mungkin masih dapat digunakan sampai akhir periode yang sudah dibayar. Simpan konfirmasi dari penyedia yang menagih.",
+   [
+    "Batalkan melalui penyedia yang menagih; menghapus aplikasi tidak sama dengan membatalkan langganan.",
+    "Periksa konfirmasi dan tanggal berakhir. Jika tidak muncul pada daftar Apple, cari penyedia dari bukti pembayaran.",
+    "Catat tanggal pembatalan, tanggal berakhir yang dikonfirmasi, serta nomor konfirmasi jika diperlukan. Periksa transaksi berikutnya bila perlu."
+   ],
+   "Contoh: dibatalkan 3 Mei, akses dikonfirmasi sampai 20 Mei. Ini dua tanggal yang berbeda.",
+   "Password & ID Wallet menyimpan catatan dan keterangan manual. Aplikasi tidak memeriksa status tagihan, menjamin pengembalian dana, atau membatalkan layanan."
+  ],
+  "ar": [
+   "كيفية الاحتفاظ بتأكيد إلغاء اشتراك",
+   "فرّق بين تاريخ الإلغاء وتاريخ نهاية الوصول المؤكد.",
+   "بعد الإلغاء قد يستمر الوصول حتى نهاية الفترة المدفوعة. احتفظ بما أكده المزود الذي يفرض الرسوم.",
+   [
+    "ألغِ الاشتراك لدى الجهة التي تفوتره؛ حذف التطبيق لا يعني إلغاء الاشتراك.",
+    "راجع التأكيد وتاريخ الانتهاء. إذا لم يظهر الاشتراك في قائمة Apple، حدد الجهة من الإيصال.",
+    "سجّل تاريخ الإلغاء ونهاية الوصول المؤكدة ورقم التأكيد إذا لزم. راجع كشف الحساب القادم عند الحاجة."
+   ],
+   "مثال: الإلغاء في 3 مايو، والوصول مؤكد حتى 20 مايو. هذان تاريخان مختلفان.",
+   "يحفظ Password & ID Wallet السجلات والملاحظات اليدوية. لا يتحقق من حالة الفوترة ولا يضمن الاسترداد ولا يلغي الخدمات."
+  ],
+  "he": [
+   "איך לשמור אישור של מנוי שבוטל",
+   "הפרידו בין יום הביטול לבין מועד סיום הגישה שאושר.",
+   "לאחר ביטול, הגישה עשויה להימשך עד תום התקופה ששולמה. שמרו את פרטי האישור של הספק המחייב.",
+   [
+    "בטלו אצל הספק המחייב; מחיקת האפליקציה אינה ביטול המנוי.",
+    "בדקו את האישור ואת תאריך הסיום. אם המנוי אינו מופיע ברשימת Apple, בדקו את הספק בקבלה.",
+    "רשמו את יום הביטול, תאריך הסיום המאושר ומספר האישור במידת הצורך. בדקו את החיוב הבא אם נדרש."
+   ],
+   "דוגמה: ביטול ב-3 במאי וגישה שאושרה עד 20 במאי. אלו תאריכים שונים.",
+   "Password & ID Wallet שומר רשומות והערות ידניות. אינו בודק את מצב החיוב, אינו מבטיח החזרים ואינו מבטל שירותים."
   ]
  },
  "close-unused-online-accounts": {
@@ -1009,6 +1649,126 @@
    ],
    "Örnek: eski e-postayla açılmış test alışveriş hesabı, günlük kullandığınız hesaptan farklıdır. Yalnızca istemediğiniz hesabı kapatın.",
    "Password & ID Wallet yerel kayıtların bulunmasını ve düzenlenmesini sağlar. Uygulamadaki kaydı silmek dış hizmetteki hesabı kapatmaz."
+  ],
+  "sv": [
+   "Checklista för att avsluta oanvända nätkonton",
+   "Rensa gamla inloggningar utan att avsluta fel konto.",
+   "Om du raderar en sparad inloggning avslutas inte kontot hos leverantören. Kontrollera först vad du behöver behålla.",
+   [
+    "Identifiera tjänst och användarnamn. Kontrollera öppna beställningar, abonnemang och nödvändiga uppgifter.",
+    "Om du väljer att avsluta kontot, använd de officiella kontoinställningarna, läs villkoren och spara nödvändiga dokument separat.",
+    "Uppdatera eller radera rätt privat post när avslutet bekräftats. Låt andra konton hos samma tjänst vara kvar."
+   ],
+   "Exempel: ett testkonto med en gammal e-postadress och ditt vardagskonto är olika konton. Avsluta bara det onödiga.",
+   "Password & ID Wallet hjälper dig att hitta och redigera lokala poster. Att radera posten avslutar inte ett externt konto."
+  ],
+  "da": [
+   "Tjekliste til at lukke ubrugte onlinekonti",
+   "Ryd op i gamle logins uden at lukke den forkerte konto.",
+   "At fjerne en gemt login lukker ikke kontoen hos udbyderen. Undersøg først, hvad du endnu har brug for.",
+   [
+    "Identificér tjenesten og brugernavnet. Kontrollér åbne bestillinger, abonnementer og nødvendige data.",
+    "Hvis du ønsker at lukke kontoen, brug de officielle kontoindstillinger, gennemgå vilkårene og gem nødvendige dokumenter separat.",
+    "Når lukningen er bekræftet, opdatér eller slet den tilsvarende private post. Lad andre konti hos udbyderen være uændrede."
+   ],
+   "Eksempel: en testkonto med en tidligere e-mail og din normale konto er forskellige. Luk kun den uønskede.",
+   "Password & ID Wallet finder og redigerer lokale poster. At slette posten lukker ikke den eksterne konto."
+  ],
+  "nb": [
+   "Sjekkliste for å avslutte ubrukte nettkontoer",
+   "Rydd opp i gamle innlogginger uten å avslutte feil konto.",
+   "Sletting av en lagret innlogging stenger ikke kontoen hos leverandøren. Sjekk hva du fortsatt trenger først.",
+   [
+    "Identifiser tjenesten og brukernavnet. Se etter åpne ordre, abonnementer og opplysninger du trenger.",
+    "Hvis du vil avslutte kontoen, bruk offisielle kontoinnstillinger, gjennomgå vilkårene og oppbevar nødvendige dokumenter separat.",
+    "Etter at stenging er bekreftet, oppdater eller slett den private oppføringen. La andre kontoer hos samme tjeneste stå."
+   ],
+   "Eksempel: en testkonto med gammel e-postadresse og din vanlige konto er to forskjellige kontoer. Avslutt kun den uønskede.",
+   "Password & ID Wallet hjelper deg med å finne og redigere lokale oppføringer. Sletting av oppføringen avslutter ikke en ekstern konto."
+  ],
+  "fi": [
+   "Tarkistuslista käyttämättömien verkkotilien sulkemiseen",
+   "Siivoa vanhat tunnukset sulkematta väärää tiliä.",
+   "Tallennetun kirjautumistiedon poistaminen ei sulje tiliä palvelussa. Varmista ensin, mitä tietoja vielä tarvitset.",
+   [
+    "Tunnista palvelu ja käyttäjätunnus. Tarkista avoimet tilaukset, tilauspalvelut ja tarvitsemasi tiedot.",
+    "Jos haluat sulkea tilin, käytä virallisia tiliasetuksia, lue ehdot ja säilytä tarvittavat asiakirjat erikseen.",
+    "Kun sulkeminen on vahvistettu, päivitä tai poista vastaava yksityinen merkintä. Jätä muut saman palvelun tilit rauhaan."
+   ],
+   "Esimerkki: vanhalla sähköpostiosoitteella tehty testitili ja päivittäinen ostostili ovat eri tilejä. Sulje vain tarpeeton tili.",
+   "Password & ID Wallet auttaa hakemaan ja muokkaamaan paikallisia merkintöjä. Merkinnän poisto ei sulje ulkoista tiliä."
+  ],
+  "pl": [
+   "Lista kontrolna zamykania nieużywanych kont online",
+   "Uporządkuj stare loginy bez zamknięcia niewłaściwego konta.",
+   "Usunięcie zapisanego loginu nie zamyka konta u usługodawcy. Najpierw sprawdź, co jeszcze jest potrzebne.",
+   [
+    "Ustal serwis i użytkownika. Sprawdź otwarte zamówienia, abonamenty i niezbędne dane.",
+    "Jeśli zamierzasz zamknąć konto, skorzystaj z oficjalnych ustawień, przeczytaj warunki i zachowaj potrzebne dokumenty osobno.",
+    "Po potwierdzeniu zamknięcia zaktualizuj lub usuń prywatny wpis. Nie usuwaj innych kont tego usługodawcy."
+   ],
+   "Przykład: konto testowe z dawnym adresem i konto codzienne to dwa różne konta. Zamknij tylko niepotrzebne.",
+   "Password & ID Wallet pomaga wyszukiwać i edytować lokalne wpisy. Usunięcie wpisu nie zamyka konta w zewnętrznej usłudze."
+  ],
+  "hu": [
+   "Ellenőrzőlista nem használt online fiókok megszüntetéséhez",
+   "Rendezd a régi belépési adatokat anélkül, hogy a rossz fiókot szüntetnéd meg.",
+   "A mentett belépési információ törlése nem szünteti meg a fiókot a szolgáltatónál. Előbb ellenőrizd, mire lehet még szükség.",
+   [
+    "Azonosítsd a szolgáltatást és felhasználónevet. Ellenőrizd a függő rendeléseket, előfizetéseket és szükséges adatokat.",
+    "Ha meg akarod szüntetni a fiókot, használd a hivatalos beállításokat, nézd át a feltételeket, és őrizd meg külön a szükséges dokumentumokat.",
+    "A megszüntetés igazolása után módosítsd vagy töröld a megfelelő privát bejegyzést. Ne bántsd a szolgáltatás többi fiókját."
+   ],
+   "Példa: a régi e-maillel létrehozott próba vásárlási fiók és a rendszeresen használt fiók különböző. Csak a feleslegeset zárd le.",
+   "A Password & ID Wallet helyi bejegyzések keresését és szerkesztését támogatja. Egy bejegyzés törlése nem szünteti meg a külső fiókot."
+  ],
+  "hr": [
+   "Kontrolni popis za zatvaranje nekorištenih online računa",
+   "Uredite stare prijave bez zatvaranja pogrešnog računa.",
+   "Brisanje spremljene prijave ne zatvara račun kod pružatelja. Najprije provjerite što još trebate.",
+   [
+    "Utvrdite uslugu i korisničko ime. Provjerite otvorene narudžbe, pretplate i važne podatke.",
+    "Odlučite li zatvoriti račun, koristite službene postavke, pregledajte uvjete i potrebne dokumente čuvajte odvojeno.",
+    "Nakon potvrđenog zatvaranja ažurirajte ili izbrišite odgovarajući privatni zapis. Ostavite ostale račune iste usluge."
+   ],
+   "Primjer: testni račun sa starom e-poštom i uobičajeni račun razlikuju se. Zatvorite samo onaj nepotreban.",
+   "Password & ID Wallet pomaže pronaći i urediti lokalne zapise. Brisanje zapisa ne zatvara vanjski račun."
+  ],
+  "id": [
+   "Daftar periksa untuk menutup akun online yang sudah tidak digunakan",
+   "Rapikan login lama tanpa menutup akun yang salah.",
+   "Menghapus data login tersimpan tidak menutup akun di penyedia layanan. Periksa dulu informasi yang masih dibutuhkan.",
+   [
+    "Identifikasi layanan dan nama pengguna. Periksa pesanan terbuka, langganan aktif, dan data yang masih diperlukan.",
+    "Jika ingin menutup akun, gunakan pengaturan resmi, baca ketentuannya, serta simpan dokumen yang diperlukan secara terpisah.",
+    "Setelah penutupan dikonfirmasi, perbarui atau hapus catatan pribadi yang sesuai. Jangan menghapus catatan akun lain pada layanan yang sama."
+   ],
+   "Contoh: akun belanja percobaan dengan email lama dan akun sehari-hari berbeda. Tutup hanya yang tidak digunakan.",
+   "Password & ID Wallet membantu mencari dan mengedit catatan lokal. Menghapus catatan tidak menutup akun di layanan eksternal."
+  ],
+  "ar": [
+   "قائمة مراجعة لإغلاق الحسابات غير المستخدمة",
+   "رتب بيانات الدخول القديمة دون إغلاق الحساب الخطأ.",
+   "حذف معلومات الدخول المحفوظة لا يغلق الحساب لدى المزود. تحقق أولاً مما لا يزال ضرورياً.",
+   [
+    "حدد الخدمة واسم المستخدم. راجع الطلبات المفتوحة والاشتراكات والبيانات التي تحتاج إليها.",
+    "إذا قررت إغلاق الحساب، استخدم الإعدادات الرسمية وراجع الشروط واحتفظ بالوثائق اللازمة منفصلة.",
+    "بعد تأكيد الإغلاق حدّث أو احذف السجل الخاص المقابل فقط. لا تحذف حسابات أخرى لدى المزود نفسه."
+   ],
+   "مثال: حساب تجريبي قديم للشراء وحسابك اليومي حسابان مختلفان. أغلق الحساب غير المطلوب فقط.",
+   "يساعد Password & ID Wallet في البحث عن السجلات المحلية وتعديلها. حذف السجل لا يغلق الحساب الخارجي."
+  ],
+  "he": [
+   "רשימת בדיקה לסגירת חשבונות מקוונים שאינם בשימוש",
+   "סדרו פרטי כניסה ישנים מבלי לסגור את החשבון הלא נכון.",
+   "מחיקת פרטי כניסה שמורים אינה סוגרת את החשבון אצל הספק. בדקו תחילה אילו פרטים עדיין נחוצים לכם.",
+   [
+    "זהו את השירות ושם המשתמש. בדקו הזמנות פתוחות, מנויים ונתונים שאתם צריכים.",
+    "אם אתם רוצים לסגור את החשבון, השתמשו בהגדרות הרשמיות, קראו את התנאים ושמרו מסמכים נחוצים בנפרד.",
+    "לאחר אישור הסגירה עדכנו או מחקו את הרשומה הפרטית המתאימה בלבד. השאירו חשבונות אחרים אצל אותו ספק."
+   ],
+   "לדוגמה: חשבון קניות ניסיוני עם דוא״ל ישן וחשבון לשימוש יומי הם שונים. סגרו רק את החשבון המיותר.",
+   "Password & ID Wallet מסייע באיתור ובעריכת רשומות מקומיות. מחיקת רשומה אינה סוגרת חשבון בשירות חיצוני."
   ]
  },
  "replacement-card-record-checklist": {
@@ -1169,6 +1929,126 @@
    ],
    "Örnek: yenilenen kütüphane kartında isim aynı kalabilir, ancak kart numarası ve geçerlilik süresi değişebilir.",
    "Password & ID Wallet kart ve belge bilgileri, fotoğraflar, notlar ve tarihlerin elle kaydını destekler. Kartları etkinleştirmez ve kopyaların kabulünü garanti etmez."
+  ],
+  "sv": [
+   "Vad ska uppdateras när ett kort byts ut?",
+   "Se till att dina privata dokumentposter stämmer med det nya kortet.",
+   "Ersättningskort kan ha ett annat nummer, giltighetsdatum eller användningsvillkor. Det gamla fotot kan vara sparat utan att kortet fortfarande gäller.",
+   [
+    "Bekräfta bytet hos utfärdaren via officiell kanal. Följ utfärdarens instruktioner vid förlust.",
+    "Kontrollera vilka uppgifter som ändrats och uppdatera rätt post. Spara bara nödvändiga uppgifter och skicka inga kortdata till webbplatsen.",
+    "Byt ut inaktuella foton vid behov och anteckna det nya datumet. Fråga utfärdaren om en kopia accepteras."
+   ],
+   "Exempel: ett nytt bibliotekskort har samma namn, men nytt kortnummer och slutdatum.",
+   "Password & ID Wallet sparar manuellt kort- och dokumentuppgifter, foton, anteckningar och datum. Appen aktiverar inte kort eller garanterar att kopior accepteras."
+  ],
+  "da": [
+   "Hvad skal opdateres, når et kort erstattes?",
+   "Tilpas dine private kort- og dokumentposter til det nye kort.",
+   "Et erstatningskort kan have nyt nummer, gyldighedsdato eller vilkår. Det gamle foto kan stadig være gemt, selv om kortet ikke er gyldigt.",
+   [
+    "Bekræft udskiftningen hos udstederen gennem officiel kanal. Ved tab følges udstederens anvisninger.",
+    "Kontrollér ændrede felter og opdatér den relevante post. Gem kun nødvendige oplysninger og send ingen kortoplysninger til dette websted.",
+    "Udskift gamle billeder efter behov, notér den nye dato, og spørg udstederen, om en kopi accepteres."
+   ],
+   "Eksempel: et nyt bibliotekskort har samme navn, men nyt nummer og ny gyldighedsdato.",
+   "Password & ID Wallet gemmer manuelt kort- og dokumentoplysninger, billeder, noter og datoer. Appen aktiverer ikke kort eller garanterer, at kopier accepteres."
+  ],
+  "nb": [
+   "Hva bør oppdateres når et kort erstattes?",
+   "Sørg for at private kort- og dokumentoppføringer stemmer med det nye kortet.",
+   "Et erstatningskort kan ha nytt nummer, ny gyldighetsdato eller nye vilkår. Det gamle bildet kan fortsatt ligge i oppføringen, selv om kortet ikke er gyldig.",
+   [
+    "Bekreft erstatningen via utstederens offisielle kanal. Følg instruksjonene ved tap.",
+    "Sjekk hvilke felt som er endret og oppdater relevant oppføring. Behold bare nødvendige opplysninger. Ikke send kortdata til dette nettstedet.",
+    "Bytt ut utdaterte bilder ved behov og noter ny dato. Sjekk med utsteder om en kopi vil bli akseptert."
+   ],
+   "Eksempel: et nytt bibliotekskort beholder navnet, men får et nytt nummer og ny utløpsdato.",
+   "Password & ID Wallet støtter manuelle kort- og dokumentoppføringer, bilder, notater og datoer. Appen aktiverer ikke kort og garanterer ikke at kopier godtas."
+  ],
+  "fi": [
+   "Mitä tietoja päivitetään kortin uusimisen jälkeen?",
+   "Pidä omat kortti- ja asiakirjamerkinnät uuden kortin mukaisina.",
+   "Korvaavassa kortissa voi olla uusi numero, voimassaolopäivä tai käyttöehdot. Vanha kuva voi olla tallessa, vaikka kortti ei ole enää voimassa.",
+   [
+    "Vahvista kortin vaihto myöntäjän virallisesta kanavasta. Jos kortti katosi, noudata myöntäjän ohjeita.",
+    "Tarkista muuttuneet tiedot ja päivitä oikea merkintä. Säilytä vain tarpeelliset tiedot, älä lähetä korttitietoja tälle sivulle.",
+    "Korvaa tarvittaessa vanhentuneet kuvat ja kirjaa uusi voimassaolo. Kysy myöntäjältä hyväksytäänkö kopio."
+   ],
+   "Esimerkki: uuden kirjastokortin nimi säilyy samana, mutta numero ja päättymispäivä vaihtuvat.",
+   "Password & ID Wallet tukee käsin tallennettuja kortti- ja asiakirjatietoja, kuvia, muistiinpanoja ja päivämääriä. Se ei aktivoi kortteja eikä takaa kopioiden hyväksymistä."
+  ],
+  "pl": [
+   "Co zaktualizować po wymianie karty?",
+   "Dopasuj prywatne wpisy do nowej karty lub dokumentu.",
+   "Karta zastępcza może mieć nowy numer, datę ważności albo zasady korzystania. Stare zdjęcie może pozostać, mimo że karta przestała być ważna.",
+   [
+    "Potwierdź wymianę u wystawcy oficjalnym kanałem. W przypadku utraty postępuj zgodnie z jego instrukcjami.",
+    "Sprawdź zmienione pola i popraw właściwy wpis. Zachowaj tylko niezbędne informacje; nie przesyłaj danych karty na tę stronę.",
+    "W razie potrzeby zastąp stare zdjęcia i zapisz nową datę. Zapytaj wystawcę, czy kopia jest akceptowana."
+   ],
+   "Przykład: nowa karta biblioteczna ma to samo imię, ale inny numer i termin ważności.",
+   "Password & ID Wallet umożliwia ręczne wpisy kart i dokumentów ze zdjęciami, notatkami i datami. Nie aktywuje kart ani nie gwarantuje akceptacji kopii."
+  ],
+  "hu": [
+   "Mit frissíts, ha új kártyát kapsz a régi helyett?",
+   "Igazítsd a személyes nyilvántartást az új kártyához.",
+   "A pótkártya új számmal, lejárattal vagy használati feltételekkel rendelkezhet. A régi kép még megmaradhat, de attól a kártya nem érvényes.",
+   [
+    "A kibocsátó hivatalos csatornáján ellenőrizd a cserét. Elvesztés esetén kövesd annak utasításait.",
+    "Azonosítsd a változott mezőket, módosítsd a megfelelő bejegyzést. Csak az elengedhetetlen adatokat őrizd meg; erre a webhelyre ne küldj kártyaadatokat.",
+    "Szükség szerint cseréld a régi fotót és rögzítsd az új dátumot. Kérdezd meg a kibocsátót, elfogadja-e a másolatot."
+   ],
+   "Példa: a könyvtári kártya neve megegyezik, de az új szám és érvényesség eltér.",
+   "A Password & ID Wallet kézi kártya- és dokumentumadatokat, fotókat, dátumokat és jegyzeteket tárol. Nem aktivál kártyát, és nem garantálja a másolat elfogadását."
+  ],
+  "hr": [
+   "Što ažurirati nakon zamjene kartice?",
+   "Uskladite vlastite zapise kartica i dokumenata s novom karticom.",
+   "Zamjenska kartica može imati drugi broj, datum valjanosti ili uvjete korištenja. Stara fotografija može ostati iako kartica više ne vrijedi.",
+   [
+    "Potvrdite zamjenu službenim kanalom izdavatelja. U slučaju gubitka slijedite njegove upute.",
+    "Provjerite promijenjena polja i ažurirajte odgovarajući zapis. Čuvajte samo nužne podatke; ne šaljite podatke kartice ovom web-mjestu.",
+    "Po potrebi zamijenite zastarjele fotografije, zapišite novu valjanost i provjerite prihvaća li izdavatelj kopije."
+   ],
+   "Primjer: nova iskaznica knjižnice zadržava ime, ali ima novi broj i datum valjanosti.",
+   "Password & ID Wallet podržava ručne zapise kartica i dokumenata s fotografijama, bilješkama i datumima. Ne aktivira kartice i ne jamči prihvaćanje kopija."
+  ],
+  "id": [
+   "Apa yang harus diperbarui setelah kartu diganti?",
+   "Sesuaikan catatan kartu dan dokumen pribadi dengan kartu baru.",
+   "Kartu pengganti dapat memiliki nomor, tanggal berlaku atau aturan penggunaan baru. Foto kartu lama mungkin masih tersimpan meskipun kartu tidak lagi berlaku.",
+   [
+    "Konfirmasikan penggantian lewat saluran resmi penerbit. Jika hilang, ikuti instruksi penerbit.",
+    "Cek kolom yang berubah dan perbarui catatan yang tepat. Simpan seperlunya, jangan mengirim data kartu ke situs ini.",
+    "Jika diperlukan, ganti foto usang dan tulis tanggal baru. Tanyakan kepada penerbit apakah salinan bisa diterima."
+   ],
+   "Contoh: kartu perpustakaan baru tetap atas nama sama, tetapi nomor dan tanggal berlaku berubah.",
+   "Password & ID Wallet menyimpan catatan kartu dan dokumen, foto, keterangan, serta tanggal secara manual. Aplikasi tidak mengaktifkan kartu atau menjamin salinan diterima."
+  ],
+  "ar": [
+   "ما الذي يجب تحديثه عند استبدال بطاقة؟",
+   "حدّث سجلات البطاقات والوثائق الخاصة لتتوافق مع البطاقة الجديدة.",
+   "قد تتغير الأرقام أو تاريخ الصلاحية أو شروط استخدام البطاقة البديلة. بقاء الصورة القديمة لا يعني أن البطاقة ما زالت سارية.",
+   [
+    "أكد الاستبدال لدى الجهة المصدرة عبر قناتها الرسمية. عند الفقد اتبع إجراءات الجهة المصدرة.",
+    "تحقق من الحقول المتغيرة وحدّث السجل المناسب. احتفظ بالضروري فقط ولا ترسل بيانات البطاقة إلى هذا الموقع.",
+    "استبدل الصور القديمة عند الحاجة، وأضف التاريخ الجديد. اسأل الجهة المصدرة عما إذا كانت النسخة مقبولة."
+   ],
+   "مثال: بطاقة المكتبة الجديدة تحتفظ بالاسم نفسه لكن قد يتغير الرقم وتاريخ الصلاحية.",
+   "يتيح Password & ID Wallet تسجيل البطاقات والوثائق والصور والملاحظات والتواريخ يدوياً. لا يفعّل البطاقات ولا يضمن قبول نسخها."
+  ],
+  "he": [
+   "מה לעדכן כשמקבלים כרטיס חלופי?",
+   "התאימו את רשומות הכרטיסים והמסמכים שלכם לכרטיס החדש.",
+   "לכרטיס חלופי עשויים להיות מספר, תאריך תוקף או כללי שימוש חדשים. התמונה הישנה עשויה להישאר שמורה גם אם הכרטיס כבר אינו תקף.",
+   [
+    "אמתו את ההחלפה בערוץ הרשמי של המנפיק. במקרה של אובדן פעלו לפי הנחיותיו.",
+    "בדקו אילו שדות השתנו ועדכנו את הרשומה המתאימה. שמרו רק פרטים נחוצים ואל תשלחו מידע על הכרטיס לאתר זה.",
+    "במידת הצורך החליפו תמונות ישנות ורשמו תאריך תוקף חדש. בדקו אצל המנפיק אם עותק מתקבל."
+   ],
+   "לדוגמה: כרטיס ספרייה חדש נושא את אותו שם, אך יש לו מספר ותאריך תוקף חדשים.",
+   "Password & ID Wallet מאפשר רישום ידני של כרטיסים, מסמכים, תמונות, הערות ותאריכים. אינו מפעיל כרטיסים או מבטיח שיקבלו עותק שלהם."
   ]
  },
  "review-account-recovery-email": {
@@ -1329,6 +2209,126 @@
    ],
    "Örnek: telefon numaranızı değiştirdiniz; parolanız çalışsa bile eski numaranın kurtarma ayarında kalıp kalmadığını kontrol edin.",
    "Password & ID Wallet elle girilen oturum bilgileri ve notları saklar. Kurtarma iletişim bilgilerini doğrulamaz, sağlayıcı ayarlarını değiştirmez ve hesapları kurtarmaz."
+  ],
+  "sv": [
+   "Kontrollera e-post och telefon för kontoåterställning",
+   "Se till att återställningskontakterna för viktiga konton fortfarande är tillgängliga.",
+   "En gammal e-postadress eller ett gammalt nummer kanske inte går att använda när du måste återställa ett konto. Kontrollera de faktiska inställningarna hos leverantören.",
+   [
+    "Lista viktiga konton du fortfarande når och öppna deras officiella säkerhets- och återställningsinställningar.",
+    "Kontrollera att du har tillgång till sparad kontaktuppgift och ändra gamla uppgifter via den officiella processen.",
+    "Anteckna aktuell återställningskontakt i en privat post. Lämna aldrig återställnings- eller verifieringskoder till någon som oväntat begär dem."
+   ],
+   "Exempel: du har bytt mobilnummer. Även om lösenordet fungerar kan numret för återställning vara det gamla.",
+   "Password & ID Wallet sparar manuella inloggningsuppgifter och anteckningar. Appen verifierar inte återställningskontakter, ändrar inte leverantörsinställningar och återställer inte konton."
+  ],
+  "da": [
+   "Kontrollér e-mail og telefon til kontogendannelse",
+   "Sørg for, at gendannelseskontakter til vigtige tjenester stadig er tilgængelige.",
+   "En gammel e-mail eller et gammelt telefonnummer kan være utilgængeligt, når du skal gendanne en konto. Kontrollér de virkelige indstillinger hos udbyderen.",
+   [
+    "Lav en liste over vigtige konti, du stadig kan tilgå, og gennemgå deres officielle sikkerheds- og gendannelsesindstillinger.",
+    "Kontrollér at du har adgang til den registrerede kontakt. Opdatér forældede oplysninger gennem den officielle procedure.",
+    "Notér den aktuelle kontakt i din private post. Del ikke gendannelses- eller bekræftelseskoder med personer, der uventet beder om dem."
+   ],
+   "Eksempel: du har skiftet telefonnummer. Selv om adgangskoden virker, kan det gamle nummer stadig være registreret til gendannelse.",
+   "Password & ID Wallet gemmer manuelt loginoplysninger og noter. Appen bekræfter ikke kontakter, ændrer ikke eksterne indstillinger og gendanner ikke konti."
+  ],
+  "nb": [
+   "Kontroller e-post og telefon for kontogjenoppretting",
+   "Sjekk at gjenopprettingskontakter for viktige tjenester fortsatt er tilgjengelige.",
+   "Gammel e-postadresse eller telefonnummer kan være utilgjengelig når du trenger å gjenopprette en konto. Sjekk de faktiske innstillingene hos leverandøren.",
+   [
+    "Lag en liste over viktige kontoer du fortsatt har tilgang til. Kontroller offisielle sikkerhets- og gjenopprettingsinnstillinger.",
+    "Bekreft at du fortsatt kontrollerer kontaktopplysningene, og oppdater utdaterte kontakter på offisiell måte.",
+    "Noter gjeldende kontakt i den private oppføringen. Ikke del gjenopprettings- eller bekreftelseskoder med personer som uventet ber om dem."
+   ],
+   "Eksempel: du har byttet telefonnummer. Selv om passordet fungerer, kan gammelt nummer fortsatt være registrert for gjenoppretting.",
+   "Password & ID Wallet lagrer innlogginger og notater manuelt. Appen bekrefter ikke kontakter, endrer ikke eksterne innstillinger og gjenoppretter ikke kontoer."
+  ],
+  "fi": [
+   "Tarkista tilien palautussähköposti ja puhelinnumero",
+   "Varmista, että pääset yhä tärkeiden tilien palautusyhteystietoihin.",
+   "Vanha sähköpostiosoite tai numero voi olla tavoittamattomissa, kun tili pitäisi palauttaa. Tarkista palvelun todelliset asetukset.",
+   [
+    "Listaa tärkeät tilit, joihin pääset edelleen, ja tarkista palvelun viralliset tietoturva- ja palautusasetukset.",
+    "Varmista, että hallitset rekisteröityä yhteystietoa, ja vaihda vanhentuneet yhteystiedot virallisella tavalla.",
+    "Merkitse nykyinen palautusyhteystieto yksityiseen merkintään. Älä luovuta palautus- tai vahvistuskoodeja yllättäen niitä pyytäville."
+   ],
+   "Esimerkki: vaihdoit puhelinnumeroa. Vaikka salasana toimii, vanha numero voi yhä olla palautusasetuksissa.",
+   "Password & ID Wallet tallentaa kirjautumistietoja ja muistiinpanoja käsin. Se ei vahvista yhteystietoja, muuta ulkoisia asetuksia tai palauta tilejä."
+  ],
+  "pl": [
+   "Jak sprawdzić e-mail i telefon do odzyskiwania konta",
+   "Upewnij się, że nadal kontrolujesz kontakty odzyskiwania ważnych usług.",
+   "Stary adres e-mail lub telefon może być niedostępny w chwili odzyskiwania konta. Sprawdź faktyczne ustawienia u dostawcy.",
+   [
+    "Spisz ważne konta, do których nadal masz dostęp, i sprawdź oficjalne ustawienia zabezpieczeń i odzyskiwania.",
+    "Potwierdź dostęp do zapisanego kontaktu, a nieaktualny zmień w oficjalnej procedurze.",
+    "Zapisz aktualny kontakt w prywatnym wpisie. Nie przekazuj kodów odzyskiwania i weryfikacji osobom, które niespodziewanie o nie proszą."
+   ],
+   "Przykład: po zmianie numeru telefonu hasło może nadal działać, ale stary numer pozostał w ustawieniach odzyskiwania.",
+   "Password & ID Wallet ręcznie zapisuje loginy i notatki. Nie weryfikuje kontaktów, nie zmienia ustawień dostawcy i nie odzyskuje kont."
+  ],
+  "hu": [
+   "Fiók-helyreállítási e-mail és telefonszám ellenőrzése",
+   "Győződj meg róla, hogy fontos fiókjaid helyreállítási elérhetőségei elérhetők.",
+   "Egy régi e-mail-cím vagy telefonszám épp a helyreállításkor lehet elérhetetlen. Ellenőrizd a szolgáltató tényleges beállításait.",
+   [
+    "Sorold fel a fontos, még hozzáférhető fiókokat, és nézd meg hivatalos biztonsági és helyreállítási beállításaikat.",
+    "Ellenőrizd az elérhetőséget, majd a hivatalos eljárással módosítsd az elavult adatokat.",
+    "Jegyezd fel a jelenlegi helyreállítási kapcsolatot a privát bejegyzésedben. Ne adj át helyreállítási vagy ellenőrzőkódokat váratlanul kérő személyeknek."
+   ],
+   "Példa: új telefonszámot kaptál. A jelszó még működik, de a régi szám szerepelhet a helyreállítási beállításban.",
+   "A Password & ID Wallet kézzel rögzített belépési adatokat és jegyzeteket tárol. Nem ellenőrzi a helyreállítási elérhetőséget, nem módosít külső beállításokat és nem állít helyre fiókot."
+  ],
+  "hr": [
+   "Kako provjeriti e-poštu i telefon za oporavak računa",
+   "Provjerite imate li još pristup kontaktima za oporavak važnih računa.",
+   "Stara e-adresa ili telefonski broj možda neće biti dostupni kada trebate oporaviti račun. Provjerite stvarne postavke pružatelja.",
+   [
+    "Popišite važne račune kojima još pristupate i otvorite službene sigurnosne postavke i postavke oporavka.",
+    "Provjerite kontrolirate li prijavljeni kontakt; zastarjele podatke promijenite službenim postupkom.",
+    "Zabilježite trenutni kontakt u privatnom zapisu. Ne dajte kodove oporavka ili potvrde osobama koje ih neočekivano traže."
+   ],
+   "Primjer: promijenili ste telefonski broj. Iako lozinka radi, stari broj možda je još registriran za oporavak.",
+   "Password & ID Wallet bilježi ručno unesene prijave i napomene. Ne provjerava kontakte za oporavak, ne mijenja vanjske postavke i ne oporavlja račune."
+  ],
+  "id": [
+   "Cara memeriksa email dan telepon pemulihan akun",
+   "Pastikan kontak pemulihan akun penting masih dapat Anda akses.",
+   "Email atau nomor telepon lama mungkin tidak dapat diakses ketika akun perlu dipulihkan. Periksa pengaturan sebenarnya pada layanan.",
+   [
+    "Buat daftar akun penting yang masih dapat diakses. Buka pengaturan keamanan dan pemulihan resmi masing-masing.",
+    "Pastikan Anda masih menguasai kontak yang terdaftar; ubah data yang sudah tidak berlaku melalui prosedur resmi.",
+    "Catat kontak pemulihan terkini pada catatan pribadi. Jangan memberikan kode pemulihan atau verifikasi kepada pihak yang memintanya secara tidak terduga."
+   ],
+   "Contoh: setelah berganti nomor telepon, nomor lama mungkin masih terdaftar sebagai kontak pemulihan meskipun kata sandi biasa berfungsi.",
+   "Password & ID Wallet memungkinkan pencatatan login dan keterangan secara manual. Aplikasi tidak memverifikasi kontak, mengubah pengaturan layanan, atau memulihkan akun."
+  ],
+  "ar": [
+   "كيفية مراجعة البريد والهاتف لاستعادة الحساب",
+   "تأكد من أنك ما زلت تتحكم في جهات اتصال الاستعادة للخدمات المهمة.",
+   "قد يتعذر الوصول إلى بريد أو رقم هاتف قديم عندما تحتاج إلى استعادة حساب. راجع الإعدادات الفعلية لدى المزود، وليس ملاحظاتك فقط.",
+   [
+    "ضع قائمة بالحسابات المهمة التي لا يزال بإمكانك الدخول إليها، وافتح إعدادات الأمان والاستعادة الرسمية.",
+    "تحقق من إمكانية الوصول إلى جهة الاتصال المسجلة، واستبدل البيانات القديمة من خلال الإجراء الرسمي.",
+    "دوّن جهة اتصال الاستعادة الحالية في سجلك الخاص. لا تشارك رموز الاستعادة أو التحقق مع من يطلبها على نحو غير متوقع."
+   ],
+   "مثال: بعد تغيير رقم هاتفك قد يظل الرقم القديم مسجلاً للاستعادة حتى لو كانت كلمة المرور الحالية تعمل.",
+   "يتيح Password & ID Wallet تسجيل بيانات الدخول والملاحظات يدوياً. لا يتحقق من جهات اتصال الاستعادة، ولا يغير إعدادات المزود أو يستعيد الحسابات."
+  ],
+  "he": [
+   "איך לבדוק דוא״ל ומספר טלפון לשחזור חשבון",
+   "ודאו שפרטי הקשר לשחזור חשבונות חשובים עדיין בשליטתכם.",
+   "כתובת דוא״ל ישנה או מספר טלפון ישן עלולים לא להיות זמינים כשצריך לשחזר חשבון. בדקו את ההגדרות בפועל אצל הספק.",
+   [
+    "הכינו רשימה של חשבונות חשובים שעדיין נגישים ובדקו את הגדרות האבטחה והשחזור הרשמיות שלהם.",
+    "ודאו שאתם שולטים בפרטי הקשר הרשומים ועדכנו פרטים מיושנים בדרך הרשמית.",
+    "רשמו את פרטי השחזור הנוכחיים ברשומה הפרטית. אל תמסרו קוד שחזור או אימות למי שמבקש אותם באופן לא צפוי."
+   ],
+   "דוגמה: החלפתם מספר טלפון. גם כאשר הסיסמה פועלת, המספר הישן עשוי עדיין להופיע בהגדרות השחזור.",
+   "Password & ID Wallet שומר ידנית פרטי כניסה והערות. אינו מאמת פרטי שחזור, משנה הגדרות חיצוניות או משחזר חשבונות."
   ]
  },
  "prepare-insurance-policy-reference": {
@@ -1489,6 +2489,126 @@
    ],
    "Örnek: Ev – güncel poliçe ve Seyahat – nisan adları iki farklı sözleşmeyi bulmaya yardımcı olur.",
    "Password & ID Wallet belge numaraları, fotoğraflar, tarihler ve notları elle saklar. Poliçeleri doğrulamaz ve sigorta kapsamı konusunda tavsiye vermez."
+  ],
+  "sv": [
+   "Förbered försäkringsuppgifter innan du kontaktar försäkringsbolaget",
+   "Hitta försäkringsnummer, officiell kontakt och giltighetstid utan alla papper.",
+   "En kort referens hjälper dig att identifiera rätt försäkring. Den ersätter inte försäkringsavtalet eller ett försäkringsbevis.",
+   [
+    "Kontrollera aktuella handlingar och anteckna försäkringsbolagets officiella kontakt, försäkringsnummer och period.",
+    "Ge den försäkrade personen eller saken en begriplig etikett. Bevara original separat och undvik onödiga personuppgifter.",
+    "Granska posten efter ändring eller förnyelse. Fråga bolaget direkt om skydd, skador och villkor."
+   ],
+   "Exempel: Hem – aktuell försäkring och Resa – april gör det lätt att skilja två försäkringar åt.",
+   "Password & ID Wallet sparar manuella dokumentposter med nummer, foton, datum och anteckningar. Appen verifierar inte försäkringar eller ger försäkringsråd."
+  ],
+  "da": [
+   "Forbered forsikringsoplysninger før kontakt med forsikringsselskabet",
+   "Find policenummer, officiel kontakt og periode uden at lede i alle dokumenter.",
+   "En kort reference hjælper dig med at finde den rigtige police. Den erstatter ikke forsikringsaftalen eller et forsikringsbevis.",
+   [
+    "Gennemgå de aktuelle dokumenter og notér selskabets officielle kontakt, policenummer og periode.",
+    "Giv den forsikrede person eller ting et genkendeligt navn. Gem originalerne separat og undgå unødvendige personoplysninger.",
+    "Gennemgå posten efter ændring eller fornyelse. Spørg selskabet direkte om dækning, skader og betingelser."
+   ],
+   "Eksempel: Bolig – aktuel police og Rejse – april er to forskellige referencer.",
+   "Password & ID Wallet gemmer manuelt dokumentnumre, billeder, datoer og noter. Appen validerer ikke forsikringer og rådgiver ikke om dækning."
+  ],
+  "nb": [
+   "Forbered forsikringsreferansen før du kontakter selskapet",
+   "Finn polisenummer, offisiell kontakt og periode uten å ta med alle dokumentene.",
+   "En kort oppføring kan hjelpe deg med riktig forsikring under en samtale. Den erstatter ikke selve forsikringsavtalen eller forsikringsbeviset.",
+   [
+    "Sjekk gjeldende dokumenter og noter forsikringsselskapets offisielle kontakt, polisenummer og periode.",
+    "Gi den forsikrede personen eller gjenstanden et forståelig navn. Oppbevar originaler separat og unngå unødvendige personopplysninger.",
+    "Kontroller oppføringen etter endring eller fornyelse. Kontakt forsikringsselskapet direkte om dekning, krav og vilkår."
+   ],
+   "Eksempel: Hjem – gjeldende forsikring og Reise – april skiller to forsikringer fra hverandre.",
+   "Password & ID Wallet lagrer manuelle dokumentoppføringer med nummer, bilder, datoer og notater. Appen validerer ikke forsikringer eller gir råd om dekning."
+  ],
+  "fi": [
+   "Valmistele vakuutuksen viitetiedot ennen yhteydenottoa",
+   "Löydä vakuutusnumero, virallinen yhteystieto ja vakuutuskausi ilman kaikkia papereita.",
+   "Lyhyt merkintä auttaa tunnistamaan oikean vakuutuksen yhteydenotossa. Se ei korvaa vakuutussopimusta tai virallista todistusta.",
+   [
+    "Tarkista nykyiset asiakirjat ja merkitse vakuutusyhtiön virallinen yhteystieto, vakuutusnumero ja kausi.",
+    "Nimeä vakuutettu henkilö tai esine selkeästi. Säilytä alkuperäiset asiakirjat erillään ja vältä tarpeettomia henkilötietoja.",
+    "Tarkista merkintä uusimisen tai muutoksen jälkeen. Kysy vakuutusyhtiöltä suoraan korvauksista, kattavuudesta ja ehdoista."
+   ],
+   "Esimerkki: Koti – nykyinen vakuutus ja Matka – huhtikuu ovat kaksi eri viitettä.",
+   "Password & ID Wallet tallentaa käsin asiakirjanumeroita, kuvia, päivämääriä ja muistiinpanoja. Sovellus ei tarkista vakuutuksia tai neuvo niiden kattavuudesta."
+  ],
+  "pl": [
+   "Przygotuj dane polisy przed kontaktem z ubezpieczycielem",
+   "Znajdź numer polisy, oficjalny kontakt i okres bez przeglądania wszystkich papierów.",
+   "Krótki wpis ułatwia rozpoznanie właściwej polisy podczas rozmowy, ale nie zastępuje umowy ani dowodu ubezpieczenia.",
+   [
+    "Sprawdź aktualne dokumenty, zapisz oficjalny kontakt ubezpieczyciela, numer polisy i okres.",
+    "Nadaj rozpoznawalną nazwę osobie lub rzeczy ubezpieczonej. Oddzielnie przechowuj oryginały i unikaj niepotrzebnych danych osobowych.",
+    "Sprawdź wpis po odnowieniu lub zmianie. Pytania o zakres ochrony, roszczenia i warunki kieruj bezpośrednio do ubezpieczyciela."
+   ],
+   "Przykład: Dom – obecna polisa i Podróż – kwiecień to dwie odrębne polisy.",
+   "Password & ID Wallet umożliwia ręczne przechowywanie numerów dokumentów, zdjęć, dat i notatek. Nie weryfikuje polis ani nie udziela porad o ubezpieczeniu."
+  ],
+  "hu": [
+   "Biztosítási kötvényadatok előkészítése ügyintézéshez",
+   "Találd meg a kötvényszámot, hivatalos kapcsolatot és időszakot a papírok keresése nélkül.",
+   "Egy rövid bejegyzés segíthet megtalálni a megfelelő szerződést. Nem helyettesíti a kötvényt vagy a biztosítási igazolást.",
+   [
+    "Nézd át a jelenlegi dokumentumokat; jegyezd fel a biztosító hivatalos elérhetőségét, a kötvényszámot és az időszakot.",
+    "Adj egyértelmű nevet a biztosított személynek vagy tárgynak. Az eredeti dokumentumokat külön őrizd meg, kerüld a felesleges személyes adatokat.",
+    "Megújítás vagy módosítás után nézd át a bejegyzést. A fedezetről, kárról és feltételekről közvetlenül a biztosítót kérdezd."
+   ],
+   "Példa: Lakás – aktuális kötvény és Utazás – április két külön biztosítási hivatkozás.",
+   "A Password & ID Wallet kézzel tárol dokumentumszámokat, képeket, dátumokat és jegyzeteket. Nem ellenőriz biztosítási kötvényeket és nem ad fedezeti tanácsot."
+  ],
+  "hr": [
+   "Pripremite podatke police prije razgovora s osiguravateljem",
+   "Pronađite broj police, službeni kontakt i razdoblje bez pretraživanja svih dokumenata.",
+   "Kratka referenca može pomoći u pronalaženju odgovarajuće police. Ne zamjenjuje ugovor ni dokaz osiguranja.",
+   [
+    "Provjerite aktualne dokumente i zapišite službeni kontakt osiguravatelja, broj police i razdoblje.",
+    "Označite osiguranu osobu ili predmet jasnim nazivom. Izvornike spremite odvojeno i izbjegavajte nepotrebne osobne podatke.",
+    "Pregledajte zapis nakon obnove ili promjene. Pitanja o pokriću, zahtjevima i uvjetima uputite osiguravatelju."
+   ],
+   "Primjer: Dom – trenutna polica i Putovanje – travanj označavaju dvije različite police.",
+   "Password & ID Wallet ručno sprema dokumentne brojeve, fotografije, datume i napomene. Ne potvrđuje valjanost polica i ne daje savjete o pokriću."
+  ],
+  "id": [
+   "Menyiapkan referensi polis sebelum menghubungi perusahaan asuransi",
+   "Temukan nomor polis, kontak resmi dan jangka waktu tanpa mencari semua dokumen.",
+   "Catatan singkat dapat membantu menemukan polis yang benar saat menghubungi perusahaan, tetapi bukan pengganti polis atau bukti asuransi.",
+   [
+    "Periksa dokumen terbaru dan catat kontak resmi perusahaan asuransi, nomor polis serta jangka waktunya.",
+    "Gunakan label yang mudah dikenali untuk orang atau benda yang diasuransikan. Simpan dokumen asli secara terpisah dan hindari data pribadi yang tidak diperlukan.",
+    "Periksa catatan setelah perubahan atau perpanjangan. Tanyakan langsung kepada perusahaan tentang pertanggungan, klaim dan persyaratan."
+   ],
+   "Contoh: Rumah – polis saat ini dan Perjalanan – April membantu membedakan dua referensi polis.",
+   "Password & ID Wallet menyimpan nomor dokumen, foto, tanggal dan catatan secara manual. Aplikasi tidak memvalidasi polis atau memberikan saran pertanggungan."
+  ],
+  "ar": [
+   "تجهيز بيانات وثيقة التأمين قبل الاتصال بشركة التأمين",
+   "اعثر على رقم الوثيقة وبيانات الاتصال الرسمية وفترة التأمين دون حمل كل الأوراق.",
+   "قد يساعد سجل مختصر في تحديد الوثيقة المناسبة أثناء الاتصال. لكنه لا يستبدل عقد التأمين أو إثبات التأمين الرسمي.",
+   [
+    "راجع الوثائق الحالية ودوّن قناة الاتصال الرسمية للشركة ورقم الوثيقة وفترة التأمين.",
+    "استخدم اسماً واضحاً للشخص أو الشيء المؤمن عليه. احتفظ بالأصول منفصلة وتجنب البيانات الشخصية غير اللازمة.",
+    "راجع السجل بعد التجديد أو التغيير. استفسر من شركة التأمين مباشرة عن التغطية والمطالبات والشروط."
+   ],
+   "مثال: منزل – الوثيقة الحالية وسفر – أبريل يساعدان على التمييز بين وثيقتين.",
+   "يتيح Password & ID Wallet تسجيل أرقام الوثائق والصور والتواريخ والملاحظات يدوياً. لا يتحقق من وثائق التأمين ولا يقدم مشورة حول التغطية."
+  ],
+  "he": [
+   "הכינו את פרטי הפוליסה לפני פנייה לחברת הביטוח",
+   "מצאו את מספר הפוליסה, פרטי הקשר הרשמיים והתקופה בלי לחפש בכל הניירת.",
+   "רשומה קצרה יכולה לסייע באיתור הפוליסה הנכונה בשיחה. היא אינה מחליפה את החוזה או אישור הביטוח.",
+   [
+    "עיינו במסמכים העדכניים ורשמו את פרטי הקשר הרשמיים של חברת הביטוח, מספר הפוליסה והתקופה.",
+    "תנו שם ברור לאדם או לפריט המבוטח. שמרו מסמכי מקור בנפרד והימנעו ממידע אישי מיותר.",
+    "בדקו את הרשומה לאחר שינוי או חידוש. בקשו מחברת הביטוח מידע על כיסוי, תביעות או תנאים."
+   ],
+   "דוגמה: בית – פוליסה נוכחית ונסיעה – אפריל הן שתי פוליסות שונות שקל לזהות.",
+   "Password & ID Wallet מאפשר לרשום ידנית מספרי מסמכים, תמונות, תאריכים והערות. אינו מאמת פוליסות ואינו מייעץ לגבי כיסוי."
   ]
  },
  "home-wifi-router-logins": {
@@ -1649,6 +2769,126 @@
    ],
    "Örnek: Ev Wi-Fi – ağ ve Ev yönlendirici – yönetici farklı kayıtlardır. Cihaz destekliyorsa misafir ağı da ayrı olabilir.",
    "Password & ID Wallet elle girilen erişim bilgilerini düzenler ve arar. Modemi yapılandırmaz, cihazları bağlamaz veya Wi-Fi parolası kurtarmaz."
+  ],
+  "sv": [
+   "Organisera Wi-Fi-lösenord och routerinloggning separat",
+   "Skilj nätverkets lösenord från routerns administratörskonto.",
+   "Lösenordet för att ansluta till nätverket och administratörslösenordet för routern används för olika saker.",
+   [
+    "Kontrollera nätverksnamn och administrerande enhet i din egen routerdokumentation.",
+    "Om du sparar privata poster, namnge nätverksinloggning och administratörsinloggning var för sig. Spara dem inte i offentliga anteckningar.",
+    "Följ tillverkarens officiella anvisningar vid säkerhetsändringar och uppdatera rätt post."
+   ],
+   "Exempel: Hemma-Wi-Fi – nätverk och Hemmarouter – administration är två poster. Ett gästnätverk kan ha en separat post om routern stöder det.",
+   "Password & ID Wallet lagrar och söker manuella inloggningar. Appen konfigurerar inte routrar, ansluter inte enheter eller återställer Wi-Fi-lösenord."
+  ],
+  "da": [
+   "Organisér Wi-Fi-kode og routerens administratorlogin adskilt",
+   "Skeln mellem netværksadgang og adgang til routerens indstillinger.",
+   "Adgangskoden til det trådløse netværk og adgangskoden til routeradministration har forskellige formål.",
+   [
+    "Find netværkets navn og den administrerende enhed i din egen routerdokumentation.",
+    "Hvis du opretter private poster, navngiv netværksadgang og administratorlogin separat. Brug ikke offentlige noter.",
+    "Følg producentens officielle anvisninger ved sikkerhedsændringer, og opdatér kun den relevante post."
+   ],
+   "Eksempel: Hjemme-Wi-Fi – netværk og Hjemmerouter – administrator er to poster. Et gæstenetværk kan være separat, hvis routeren understøtter det.",
+   "Password & ID Wallet søger og gemmer manuelt registrerede logins. Appen konfigurerer ikke routere, forbinder ikke enheder og gendanner ikke Wi-Fi-koder."
+  ],
+  "nb": [
+   "Organiser Wi-Fi-passord og rutertilgang hver for seg",
+   "Skill nettverkspassordet fra administratorinnloggingen.",
+   "Passordet for å koble til et trådløst nettverk og passordet for å administrere ruteren har forskjellige formål.",
+   [
+    "Finn nettverksnavnet og enheten som administrerer det i egen ruterdokumentasjon.",
+    "Hvis du velger å lagre private oppføringer, gi nettverkstilgang og administratortilgang separate navn. Ikke lagre passord i offentlige notater.",
+    "Ved sikkerhetsendringer følger du produsentens offisielle instruksjoner og oppdaterer kun aktuell oppføring."
+   ],
+   "Eksempel: Hjemme-Wi-Fi – nettverk og Hjemmeruter – administrator er to forskjellige oppføringer. Gjestenett kan holdes separat dersom ruteren støtter det.",
+   "Password & ID Wallet kan lagre og søke manuelt registrerte innlogginger. Appen konfigurerer ikke rutere, kobler ikke til enheter og gjenoppretter ikke Wi-Fi-passord."
+  ],
+  "fi": [
+   "Kodin Wi-Fi-salasanan ja reitittimen hallinnan järjestäminen",
+   "Erota verkkoyhteyden salasana reitittimen ylläpitotunnuksesta.",
+   "Langattomaan verkkoon liittymisen salasanaa ja reitittimen asetusten hallintatunnusta käytetään eri tarkoituksiin.",
+   [
+    "Tarkista verkon nimi ja hallintalaite oman reitittimesi ohjeista.",
+    "Jos pidät yksityisiä merkintöjä, nimeä verkkoyhteys ja ylläpitotunnus erikseen. Älä tallenna niitä julkisiin muistiinpanoihin.",
+    "Noudata tietoturvamuutoksissa valmistajan virallisia ohjeita ja päivitä vain muuttunut merkintä."
+   ],
+   "Esimerkki: Kodin Wi-Fi – verkko ja Kotireititin – ylläpito ovat eri merkintöjä. Vierasverkko voidaan erottaa, jos laite tukee sitä.",
+   "Password & ID Wallet tallentaa ja hakee käsin syötettyjä kirjautumistietoja. Se ei määritä reititintä, yhdistä laitteita eikä palauta Wi-Fi-salasanoja."
+  ],
+  "pl": [
+   "Jak oddzielić hasło do Wi-Fi od danych administratora routera",
+   "Zapisuj oddzielnie dostęp do sieci i panelu zarządzania.",
+   "Hasło do połączenia z siecią bezprzewodową i dane logowania do zarządzania routerem mają inne zastosowania.",
+   [
+    "Sprawdź nazwę sieci i urządzenie zarządzające w dokumentacji własnego routera.",
+    "Jeśli zapisujesz prywatne wpisy, nazwij osobno dostęp do sieci i administratora. Nie zapisuj ich w publicznych notatkach.",
+    "Przy zmianach bezpieczeństwa stosuj oficjalne instrukcje producenta, aktualizując tylko właściwy wpis."
+   ],
+   "Przykład: Domowe Wi-Fi – sieć i Router domowy – administrator to dwa wpisy. Sieć dla gości można zapisać osobno, jeśli router ją obsługuje.",
+   "Password & ID Wallet zapisuje i wyszukuje ręcznie wprowadzone loginy. Nie konfiguruje routera ani urządzeń i nie odzyskuje haseł Wi-Fi."
+  ],
+  "hu": [
+   "Otthoni Wi-Fi és routerkezelői belépések rendszerezése",
+   "Különítsd el a hálózat jelszavát a router adminisztrátori belépésétől.",
+   "A vezeték nélküli hálózat eléréséhez és a router beállításainak kezeléséhez különböző adatok szükségesek.",
+   [
+    "Keresd meg a hálózat nevét és a kezelő eszközt a saját router dokumentációjában.",
+    "Ha privát bejegyzéseket használsz, külön nevezd el a hálózati és adminisztrátori hozzáférést. Ne tedd nyilvános jegyzetbe.",
+    "Biztonsági beállítás változtatásánál kövesd a gyártó hivatalos útmutatóját, és csak a megváltozott adatot módosítsd."
+   ],
+   "Példa: Otthoni Wi-Fi – hálózat és Otthoni router – admin két külön bejegyzés. A vendéghálózat is külön vezethető, ha támogatott.",
+   "A Password & ID Wallet kézzel rögzített belépések tárolását és keresését támogatja. Nem állít be routert, nem csatlakoztat eszközöket és nem állít vissza Wi-Fi-jelszót."
+  ],
+  "hr": [
+   "Kako odvojiti kućni Wi-Fi i administratorsku prijavu usmjerivača",
+   "Razlikujte lozinku mreže i pristup postavkama usmjerivača.",
+   "Lozinka za spajanje na bežičnu mrežu i lozinka za upravljanje usmjerivačem imaju različite svrhe.",
+   [
+    "Pronađite naziv mreže i uređaj za upravljanje u dokumentaciji vlastitog usmjerivača.",
+    "Ako čuvate privatne zapise, različito označite mrežni pristup i administratorski pristup. Ne spremajte ih u javne bilješke.",
+    "Pri promjenama sigurnosti slijedite službene upute proizvođača i ažurirajte samo odgovarajući zapis."
+   ],
+   "Primjer: Kućni Wi-Fi – mreža i Kućni usmjerivač – administrator dvije su stavke. Ako uređaj podržava mrežu za goste, vodite je odvojeno.",
+   "Password & ID Wallet omogućuje ručno spremanje prijava i njihovo pretraživanje. Ne konfigurira usmjerivače, ne povezuje uređaje i ne oporavlja Wi-Fi lozinke."
+  ],
+  "id": [
+   "Cara memisahkan kata sandi Wi-Fi dan login administrator router",
+   "Bedakan akses jaringan dari akses pengaturan router.",
+   "Kata sandi untuk menyambung ke jaringan nirkabel memiliki fungsi berbeda dari akses untuk mengelola pengaturan router.",
+   [
+    "Kenali nama jaringan dan perangkat pengelola dari dokumentasi router Anda sendiri.",
+    "Jika menyimpan catatan pribadi, beri nama terpisah pada akses jaringan dan administrator. Jangan menyimpannya di catatan publik.",
+    "Untuk perubahan keamanan, ikuti petunjuk resmi produsen lalu perbarui hanya catatan terkait."
+   ],
+   "Contoh: Wi-Fi rumah – jaringan dan Router rumah – administrator adalah dua catatan berbeda. Jaringan tamu bisa dipisahkan jika didukung.",
+   "Password & ID Wallet menyimpan dan mencari login yang dicatat manual. Aplikasi tidak mengatur router, menghubungkan perangkat, atau memulihkan kata sandi Wi-Fi."
+  ],
+  "ar": [
+   "كيفية تنظيم كلمة مرور Wi-Fi وتسجيل دخول مدير جهاز التوجيه",
+   "افصل بين الوصول إلى الشبكة وإدارة إعدادات جهاز التوجيه.",
+   "كلمة المرور للاتصال بالشبكة اللاسلكية تختلف في الغرض عن كلمة مرور حساب إدارة جهاز التوجيه.",
+   [
+    "حدد اسم الشبكة والجهاز الذي يديرها من دليل جهاز التوجيه الخاص بك.",
+    "إذا اخترت حفظ سجلات خاصة، سمِّ سجل الوصول للشبكة وسجل المدير بصورة منفصلة. لا تضعهما في ملاحظات عامة.",
+    "اتبع تعليمات الشركة المصنعة الرسمية عند تغيير إعدادات الأمان، وعدّل السجل المعني فقط."
+   ],
+   "مثال: شبكة Wi-Fi المنزلية – اتصال وجهاز التوجيه – مدير سجلان مختلفان. يمكن تسجيل شبكة الضيوف منفصلة إذا كان الجهاز يدعمها.",
+   "يتيح Password & ID Wallet حفظ بيانات الدخول والبحث فيها يدوياً. لا يضبط أجهزة التوجيه أو يوصل الأجهزة أو يستعيد كلمات مرور Wi-Fi."
+  ],
+  "he": [
+   "איך לארגן בנפרד גישה לרשת Wi-Fi וכניסת מנהל הנתב",
+   "הפרידו בין סיסמת הרשת לבין פרטי ניהול הנתב.",
+   "סיסמה להתחברות לרשת אלחוטית משמשת למטרה אחרת מזו של סיסמת ניהול הגדרות הנתב.",
+   [
+    "בדקו את שם הרשת ואת המכשיר המנהל בתיעוד הנתב שלכם.",
+    "אם בחרתם לנהל רשומות פרטיות, תנו שמות שונים לגישה לרשת ולכניסת המנהל. אל תשמרו אותן בהערות פומביות.",
+    "בעת שינוי אבטחה עקבו אחר ההוראות הרשמיות של היצרן ועדכנו רק את הרשומה הנכונה."
+   ],
+   "דוגמה: Wi-Fi ביתי – רשת ונתב ביתי – מנהל הן רשומות נפרדות. אם הנתב תומך ברשת אורחים, אפשר לתעד גם אותה בנפרד.",
+   "Password & ID Wallet שומר ומחפש פרטי כניסה ידניים. אינו מגדיר נתבים, מחבר מכשירים או משחזר סיסמאות Wi-Fi."
   ]
  },
  "monthly-yearly-subscription-calculator": {
@@ -1809,6 +3049,126 @@
    ],
    "Örnek: ayda 100 TL yılda 1.200 TL eder. Yıllık fiyat 900 TL ise fiyatlar değişmediğinde 300 TL daha ucuzdur.",
    "Password & ID Wallet abonelikleri ve tarihleri elle kaydetmenizi sağlar. Bu hesaplayıcı ayrıdır, banka veya fatura bilgilerini okumaz."
+  ],
+  "sv": [
+   "Kalkylator för månads- eller årsabonnemang",
+   "Jämför månadskostnaden och årsavgiften med leverantörens priser.",
+   "Ange båda beloppen i samma valuta. Kalkylatorn jämför tolv månadsbetalningar med årsavgiften och förutser inte skatter, prishöjningar eller kampanjer.",
+   [
+    "Kontrollera leverantörens normala månads- och årspris.",
+    "Ange båda beloppen i samma valuta utan kontouppgifter.",
+    "Jämför årsbeloppen och fundera på om du ska använda tjänsten i tolv månader."
+   ],
+   "Exempel: 50 kr per månad blir 600 kr per år. Ett årsabonnemang för 450 kr är 150 kr billigare vid oförändrade priser.",
+   "Password & ID Wallet lagrar manuellt abonnemang och förnyelsedatum. Kalkylatorn är separat och läser inte konton eller fakturor."
+  ],
+  "da": [
+   "Beregner for måneds- eller årsabonnement",
+   "Sammenlign månedspris og årspris med udbyderens tilbud.",
+   "Indtast begge beløb i samme valuta. Beregneren sammenligner tolv månedlige betalinger med årsbetalingen; den forudsiger ikke skatter, ændringer eller kampagner.",
+   [
+    "Find udbyderens normale måneds- og årspriser.",
+    "Indtast beløbene i samme valuta uden kontooplysninger.",
+    "Sammenlign de samlede årspriser og overvej, om du bruger tjenesten alle tolv måneder."
+   ],
+   "Eksempel: 50 kr. om måneden er 600 kr. om året. Et årsabonnement til 450 kr. koster 150 kr. mindre ved uændrede priser.",
+   "Password & ID Wallet gemmer manuelt abonnementer og fornyelsesdatoer. Denne beregner er særskilt og læser ikke konti eller fakturaer."
+  ],
+  "nb": [
+   "Kalkulator for måneds- eller årsabonnement",
+   "Sammenlign månedspris med årspris fra leverandøren.",
+   "Oppgi begge beløp i samme valuta. Kalkulatoren sammenligner tolv månedsbetalinger med årsbetalingen, uten å forutse prisøkninger, avgifter eller kampanjer.",
+   [
+    "Finn leverandørens normale måneds- og årspris.",
+    "Skriv inn beløpene i samme valuta, uten kontoopplysninger.",
+    "Sammenlign årsbeløpene og vurder om du vil bruke tjenesten alle tolv måneder."
+   ],
+   "Eksempel: 50 kr per måned blir 600 kr per år. Et årsabonnement til 450 kr koster 150 kr mindre ved uendrede priser.",
+   "Password & ID Wallet lagrer abonnementer og fornyelsesdatoer manuelt. Kalkulatoren er separat og leser ikke kontoer eller fakturaer."
+  ],
+  "fi": [
+   "Kuukausi- vai vuositilaus? Hintalaskuri",
+   "Vertaa kuukausi- ja vuosihintaa palveluntarjoajan ilmoittamilla hinnoilla.",
+   "Syötä molemmat summat samassa valuutassa. Laskuri vertaa 12 kuukausimaksua vuosimaksuun eikä ennusta veroja, hinnankorotuksia tai kampanjoita.",
+   [
+    "Tarkista palveluntarjoajan normaalit kuukausi- ja vuosihinnat.",
+    "Syötä hinnat samassa valuutassa ilman tilitietoja.",
+    "Vertaa vuoden kokonaishintoja ja arvioi, käytätkö palvelua kaikki 12 kuukautta."
+   ],
+   "Esimerkki: 5 euroa kuukaudessa on 60 euroa vuodessa. 45 euron vuosimaksu on 15 euroa halvempi hintojen pysyessä ennallaan.",
+   "Password & ID Wallet tallentaa tilaukset ja uusimispäivät käsin. Laskuri toimii erillisenä eikä lue tilejä tai laskuja."
+  ],
+  "pl": [
+   "Kalkulator subskrypcji miesięcznej i rocznej",
+   "Porównaj miesięczne i roczne ceny dostawcy.",
+   "Obie kwoty wpisz w tej samej walucie. Kalkulator porównuje dwanaście miesięcznych opłat z opłatą roczną; nie przewiduje podatków, podwyżek ani promocji.",
+   [
+    "Sprawdź u dostawcy zwykłą cenę miesięczną i roczną.",
+    "Wpisz dwie kwoty w tej samej walucie bez danych konta.",
+    "Porównaj roczne sumy i zastanów się, czy będziesz korzystać z usługi przez wszystkie dwanaście miesięcy."
+   ],
+   "Przykład: 20 zł miesięcznie to 240 zł rocznie. Plan roczny za 180 zł jest o 60 zł tańszy, jeśli ceny się nie zmienią.",
+   "Password & ID Wallet ręcznie zapisuje subskrypcje i daty odnowienia. Ten niezależny kalkulator nie odczytuje kont ani faktur."
+  ],
+  "hu": [
+   "Havi vagy éves előfizetés? Díjkalkulátor",
+   "Hasonlítsd össze a szolgáltató havi és éves árait.",
+   "Mindkét összeget azonos pénznemben add meg. A kalkulátor tizenkét havi díjat hasonlít össze egy éves díjjal; adót, jövőbeli árváltozást vagy akciót nem jelez előre.",
+   [
+    "Keresd meg a szolgáltató normál havi és éves árát.",
+    "Add meg a két összeget ugyanabban a pénznemben, fiókadatok nélkül.",
+    "Hasonlítsd össze az éves végösszegeket, és mérlegeld, hogy tizenkét hónapig használnád-e a szolgáltatást."
+   ],
+   "Példa: havi 2 000 Ft évente 24 000 Ft; a 18 000 Ft-os éves díj 6 000 Ft-tal olcsóbb változatlan árnál.",
+   "A Password & ID Wallet kézzel rögzíti az előfizetéseket és megújítási dátumokat. Ez az önálló kalkulátor nem olvas bankszámlát vagy számlát."
+  ],
+  "hr": [
+   "Kalkulator mjesečne ili godišnje pretplate",
+   "Usporedite cijene mjesečnog i godišnjeg plana kod pružatelja.",
+   "Unesite obje cijene u istoj valuti. Kalkulator uspoređuje dvanaest mjesečnih naknada s godišnjom, bez predviđanja poreza, promjena ili akcija.",
+   [
+    "Provjerite redovitu mjesečnu i godišnju cijenu pružatelja.",
+    "Unesite dva iznosa u istoj valuti bez podataka računa.",
+    "Usporedite godišnje ukupne iznose i razmotrite hoćete li uslugu koristiti svih dvanaest mjeseci."
+   ],
+   "Primjer: 5 € mjesečno iznosi 60 € godišnje. Godišnja cijena od 45 € niža je za 15 € uz nepromijenjene cijene.",
+   "Password & ID Wallet ručno sprema pretplate i datume obnove. Ovaj kalkulator je neovisan i ne čita račune ili fakture."
+  ],
+  "id": [
+   "Kalkulator biaya langganan bulanan atau tahunan",
+   "Bandingkan harga bulanan dan tahunan yang ditawarkan penyedia.",
+   "Masukkan kedua nominal dengan mata uang yang sama. Kalkulator membandingkan 12 pembayaran bulanan dengan sekali pembayaran tahunan; tidak memprediksi pajak, perubahan harga, atau promo.",
+   [
+    "Cari harga normal bulanan dan tahunan dari penyedia.",
+    "Masukkan dua harga dengan mata uang yang sama tanpa data akun.",
+    "Bandingkan total setahun dan pertimbangkan apakah Anda akan menggunakan layanan selama 12 bulan."
+   ],
+   "Contoh: Rp50.000 sebulan menjadi Rp600.000 setahun. Paket tahunan Rp450.000 lebih murah Rp150.000 jika harga tidak berubah.",
+   "Password & ID Wallet dapat mencatat langganan dan tanggal perpanjangan secara manual. Kalkulator ini terpisah dan tidak membaca rekening atau tagihan."
+  ],
+  "ar": [
+   "حاسبة مقارنة الاشتراك الشهري والسنوي",
+   "قارن أسعار الخطط الشهرية والسنوية التي يعرضها المزود.",
+   "أدخل السعرين بالعملة نفسها. تقارن الحاسبة 12 دفعة شهرية بدفعة سنوية واحدة، دون توقع الضرائب أو تغير الأسعار أو العروض.",
+   [
+    "تحقق من السعر الشهري والسنوي المعتاد لدى المزود.",
+    "أدخل المبلغين بالعملة نفسها دون بيانات الحساب.",
+    "قارن الإجمالي السنوي وفكّر فيما إذا كنت ستستخدم الخدمة لمدة 12 شهراً."
+   ],
+   "مثال: 5 شهرياً تعادل 60 سنوياً. الخطة السنوية بتكلفة 45 أقل بمقدار 15 إذا بقيت الأسعار كما هي.",
+   "يتيح Password & ID Wallet تسجيل الاشتراكات ومواعيد التجديد يدوياً. هذه الحاسبة مستقلة ولا تقرأ الحسابات أو الفواتير."
+  ],
+  "he": [
+   "מחשבון מנוי חודשי או שנתי",
+   "השוו בין מחיר חודשי לשנתי לפי המחירים שמציע הספק.",
+   "הזינו שני מחירים באותו מטבע. המחשבון משווה 12 תשלומים חודשיים לתשלום שנתי אחד, ואינו חוזה מסים, שינויי מחיר או מבצעים.",
+   [
+    "בדקו את המחירים החודשיים והשנתיים הרגילים אצל הספק.",
+    "הזינו את שני הסכומים באותו מטבע, ללא פרטי חשבון.",
+    "השוו את העלויות השנתיות ושקלו אם תשתמשו בשירות במשך כל 12 החודשים."
+   ],
+   "לדוגמה: תשלום חודשי של 5 מסתכם ב-60 בשנה. מחיר שנתי של 45 נמוך ב-15 כל עוד המחירים אינם משתנים.",
+   "Password & ID Wallet מאפשר לרשום ידנית מנויים ותאריכי חידוש. המחשבון נפרד ואינו קורא חשבונות או חשבוניות."
   ]
  },
  "document-expiry-date-calculator": {
@@ -1969,6 +3329,126 @@
    ],
    "Örnek: belge 30 Haziran'da sona eriyorsa 30 gün öncesi 31 Mayıs'tır. Resmî koşullar daha erken işlem gerektirebilir.",
    "Password & ID Wallet belge geçerlilik tarihlerini cihazda saklamanızı sağlar. Bu hesaplayıcı girilen tarihi kaydetmez, bildirim ayarlamaz ve belge numarası veya kişisel veri istemez."
+  ],
+  "sv": [
+   "Kalkylator för dokuments återstående giltighetstid",
+   "Beräkna antalet dagar kvar och välj ett eget granskningsdatum.",
+   "Ange endast det tryckta datumet och hur många dagar i förväg du vill granska. Kalkylatorn räknar kalenderdatum, inte juridisk giltighet, resevillkor eller officiella tidsfrister.",
+   [
+    "Kontrollera datumet på ditt aktuella dokument.",
+    "Välj en egen tidsmarginal, inte ett myndighetskrav.",
+    "Beräkna dagar kvar och granskningsdatum. Fråga utfärdaren om verkliga regler."
+   ],
+   "Exempel: 30 juni minus 30 dagar ger 31 maj. Officiella regler kan kräva att du agerar tidigare.",
+   "Password & ID Wallet kan lagra utgångsdatum på enheten. Kalkylatorn sparar inget datum och ställer inte in notiser; inget dokumentnummer eller personuppgifter behövs."
+  ],
+  "da": [
+   "Beregner for dokumenters udløbsdato og kontroldato",
+   "Beregn resterende kalenderdage og vælg din egen kontroldato.",
+   "Indtast kun udløbsdatoen på dokumentet og det ønskede antal dages varsel. Beregningen afgør ikke juridisk gyldighed, rejsekrav eller officielle frister.",
+   [
+    "Kontrollér den trykte dato på dit nuværende dokument.",
+    "Vælg en personlig tidsmargin, ikke et officielt krav.",
+    "Beregn resterende dage og kontroldato. Kontrollér faktiske regler hos udstederen."
+   ],
+   "Eksempel: dokumentet udløber 30. juni, og 30 dages varsel giver 31. maj. Officielle krav kan gøre det nødvendigt at handle tidligere.",
+   "Password & ID Wallet kan gemme dokumenters udløbsdatoer lokalt. Beregneren gemmer ikke datoen og indstiller ikke påmindelser; dokumentnummer og personlige oplysninger er unødvendige."
+  ],
+  "nb": [
+   "Kalkulator for utløpsdato og kontrolldato",
+   "Beregn gjenstående dager på dokumentet og velg din egen kontrolldato.",
+   "Oppgi bare utløpsdatoen på dokumentet og ønsket antall dager i forkant. Kalkulatoren regner kalenderdatoer, ikke juridisk gyldighet, reisekrav eller offisielle frister.",
+   [
+    "Sjekk datoen på det nåværende dokumentet.",
+    "Velg din egen tidsmargin, ikke et offentlig krav.",
+    "Beregn gjenstående dager og kontrolldato. Spør utsteder om de faktiske reglene."
+   ],
+   "Eksempel: utløpsdato 30. juni med 30 dagers varsel gir 31. mai. Offisielle krav kan bety at du bør handle tidligere.",
+   "Password & ID Wallet kan lagre dokumentenes utløpsdatoer på enheten. Kalkulatoren lagrer ikke datoen, setter ikke varsler og trenger ikke dokumentnummer eller personopplysninger."
+  ],
+  "fi": [
+   "Asiakirjan voimassaolo- ja tarkistuspäivän laskuri",
+   "Laske jäljellä olevat päivät ja valitse oma tarkistuspäiväsi.",
+   "Syötä vain asiakirjaan merkitty päättymispäivä ja haluamasi ennakkoaika. Laskenta koskee kalenteripäiviä, ei oikeudellista voimassaoloa, matkustuskelpoisuutta tai virallisia määräaikoja.",
+   [
+    "Tarkista nykyiseen asiakirjaan merkitty päättymispäivä.",
+    "Valitse itsellesi sopiva ennakkoaika, ei virallista vaatimusta.",
+    "Laske jäljellä olevat päivät ja tarkistuspäivä. Tarkista todelliset säännöt myöntäjältä."
+   ],
+   "Esimerkki: 30. kesäkuuta miinus 30 päivää on 31. toukokuuta. Viralliset säännöt saattavat edellyttää aiempaa toimintaa.",
+   "Password & ID Wallet tallentaa asiakirjojen voimassaolopäivät laitteelle. Laskuri ei tallenna päivää tai aseta ilmoituksia eikä vaadi asiakirjanumeroa tai henkilötietoja."
+  ],
+  "pl": [
+   "Kalkulator dni do wygaśnięcia dokumentu i daty kontroli",
+   "Oblicz pozostałą liczbę dni i wybierz własny termin sprawdzenia.",
+   "Wpisz tylko datę ważności wydrukowaną na dokumencie i liczbę dni wyprzedzenia. Obliczenia dotyczą kalendarza, nie ważności prawnej, warunków podróży ani oficjalnych terminów.",
+   [
+    "Sprawdź datę na aktualnym dokumencie.",
+    "Wybierz własne wyprzedzenie, a nie oficjalny wymóg.",
+    "Oblicz pozostałe dni i datę kontroli. Wiążące reguły sprawdź u wystawcy."
+   ],
+   "Przykład: wygaśnięcie 30 czerwca, kontrola z 30-dniowym wyprzedzeniem wypada 31 maja. Przepisy mogą wymagać wcześniejszego działania.",
+   "Password & ID Wallet przechowuje daty dokumentów lokalnie. Kalkulator nie zapisuje wprowadzonej daty i nie ustawia powiadomień; nie potrzebuje numeru dokumentu ani danych osobowych."
+  ],
+  "hu": [
+   "Dokumentumlejárati és ellenőrzési dátum kalkulátor",
+   "Számítsd ki a hátralévő napokat és válassz saját ellenőrzési dátumot.",
+   "Csak a dokumentumra nyomtatott lejárati időt és a kívánt előzetes napok számát add meg. Naptári dátumokat számol, nem állapít meg jogi érvényességet, utazási jogosultságot vagy hivatalos határidőt.",
+   [
+    "Ellenőrizd a jelenlegi dokumentumra nyomtatott dátumot.",
+    "Válassz saját időtartalékot, ne hivatalos követelményt.",
+    "Számítsd ki a hátralévő napokat és az ellenőrzési dátumot. A tényleges szabályokról a kibocsátót kérdezd."
+   ],
+   "Példa: június 30. mínusz 30 nap = május 31. A hivatalos feltételek korábbi ügyintézést írhatnak elő.",
+   "A Password & ID Wallet a dokumentumok lejárati dátumát helyben tárolhatja. A kalkulátor nem menti a megadott dátumot, nem állít be értesítést, és nincs szüksége dokumentumszámra vagy személyes adatokra."
+  ],
+  "hr": [
+   "Kalkulator isteka dokumenta i datuma provjere",
+   "Izračunajte preostale dane i odaberite vlastiti datum provjere.",
+   "Unesite samo datum isteka otisnut na dokumentu i željeni broj dana unaprijed. Izračun se odnosi na kalendar, a ne pravnu valjanost, uvjete putovanja ili službene rokove.",
+   [
+    "Provjerite datum na svom trenutačnom dokumentu.",
+    "Odaberite osobni vremenski razmak, a ne službeni zahtjev.",
+    "Izračunajte preostale dane i datum provjere. Stvarna pravila provjerite kod izdavatelja."
+   ],
+   "Primjer: 30. lipnja minus 30 dana jest 31. svibnja. Službeni uvjeti mogu zahtijevati raniji postupak.",
+   "Password & ID Wallet može lokalno spremati datume isteka. Kalkulator ne sprema datum i ne postavlja obavijesti; ne traži broj dokumenta ni osobne podatke."
+  ],
+  "id": [
+   "Kalkulator sisa masa berlaku dokumen dan tanggal pemeriksaan",
+   "Hitung jumlah hari tersisa dan tentukan tanggal pemeriksaan pribadi.",
+   "Masukkan hanya tanggal kedaluwarsa yang tercetak dan jumlah hari sebelumnya yang dipilih. Kalkulator menghitung tanggal kalender, bukan keabsahan hukum, kelayakan bepergian, maupun tenggat resmi.",
+   [
+    "Periksa tanggal pada dokumen Anda saat ini.",
+    "Pilih waktu pemeriksaan pribadi, bukan persyaratan resmi.",
+    "Hitung hari tersisa dan tanggal pemeriksaan. Periksa aturan sebenarnya dengan penerbit."
+   ],
+   "Contoh: kedaluwarsa 30 Juni dikurangi 30 hari adalah 31 Mei. Aturan resmi mungkin mengharuskan Anda bertindak lebih awal.",
+   "Password & ID Wallet dapat menyimpan tanggal kedaluwarsa dokumen pada perangkat. Kalkulator ini tidak menyimpan tanggal atau mengatur notifikasi; tidak memerlukan nomor dokumen atau data pribadi."
+  ],
+  "ar": [
+   "حاسبة الأيام حتى انتهاء الوثيقة وتاريخ المراجعة",
+   "احسب الأيام المتبقية واختر موعداً شخصياً لمراجعة التجديد.",
+   "أدخل تاريخ الانتهاء المطبوع وعدد الأيام التي تريد المراجعة قبلها فقط. تحسب الأداة تواريخ التقويم، ولا تحدد الصلاحية القانونية أو شروط السفر أو المهل الرسمية.",
+   [
+    "راجع التاريخ على وثيقتك الحالية.",
+    "اختر مهلة شخصية للمراجعة وليس شرطاً رسمياً.",
+    "احسب الأيام المتبقية وتاريخ المراجعة. تحقق من القواعد الفعلية لدى الجهة المصدرة."
+   ],
+   "مثال: انتهاء الوثيقة في 30 يونيو والمراجعة قبل 30 يوماً تعني 31 مايو. قد تتطلب القواعد الرسمية إجراءً أبكر.",
+   "يحفظ Password & ID Wallet تواريخ انتهاء الوثائق على الجهاز. هذه الحاسبة لا تخزن التاريخ ولا تضبط تنبيهات ولا تحتاج لرقم وثيقة أو معلومات شخصية."
+  ],
+  "he": [
+   "מחשבון ימים עד לפקיעת מסמך ותאריך בדיקה",
+   "חשבו את הימים שנותרו ובחרו תאריך בדיקה אישי.",
+   "הזינו רק את תאריך התוקף המודפס ואת מספר הימים הרצוי מראש. החישוב הוא של ימי לוח שנה, לא תוקף משפטי, תנאי נסיעה או מועדים רשמיים.",
+   [
+    "בדקו את התאריך על המסמך הנוכחי.",
+    "בחרו מרווח זמן אישי לבדיקה, לא דרישה רשמית.",
+    "חשבו ימים שנותרו ותאריך בדיקה. בדקו מול המנפיק מהם הכללים בפועל."
+   ],
+   "דוגמה: תוקף עד 30 ביוני ובדיקה 30 ימים מראש נותנים 31 במאי. כללים רשמיים עשויים לחייב פעולה מוקדמת יותר.",
+   "Password & ID Wallet מאפשר לשמור תאריכי תוקף של מסמכים במכשיר. מחשבון זה אינו שומר תאריכים או קובע התראות ואינו זקוק למספר מסמך או למידע אישי."
   ]
  }
 }
