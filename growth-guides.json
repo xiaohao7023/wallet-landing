@@ -3450,5 +3450,845 @@
    "דוגמה: תוקף עד 30 ביוני ובדיקה 30 ימים מראש נותנים 31 במאי. כללים רשמיים עשויים לחייב פעולה מוקדמת יותר.",
    "Password & ID Wallet מאפשר לשמור תאריכי תוקף של מסמכים במכשיר. מחשבון זה אינו שומר תאריכים או קובע התראות ואינו זקוק למספר מסמך או למידע אישי."
   ]
+ },
+ "trial-end-reminder": {
+  "source": "https://support.apple.com/en-us/118428",
+  "related": "/subscription-tracker/",
+  "hu": [
+   "A próbaidőszak végének rögzítése az első terhelés előtt",
+   "Válassz saját ellenőrzési dátumot, mielőtt a próba fizetőssé válik.",
+   "A próba ára és a megújítási ár eltérhet. A szolgáltatónál ellenőrizd a valódi befejezési dátumot, az új díjat és a lemondási feltételeket.",
+   [
+    "Keresd meg az ajánlatban vagy fiókbeállításokban a próba végét és a következő árat.",
+    "Ha az Apple számlázza az ingyenes vagy kedvezményes próbát, amelyet nem kívánsz megújítani, az Apple legalább 24 órával a vége előtti lemondást javasol. Más szolgáltatók eltérő feltételeket szabhatnak.",
+    "Jegyezd fel a dátumot, a díjat és egy korábbi ellenőrzési napot. A lemondást mindig igazold a szolgáltatónál."
+   ],
+   "Példa: a próba május 20-án ér véget. Válassz korábbi személyes ellenőrzési időpontot a tényleges feltétel alapján. Ez nem szerződéses határidő.",
+   "A Password & ID Wallet kézzel rögzíti a csomagokat és dátumokat. Nem észleli vagy mondja le a próbákat automatikusan és nem garantálja a terhelés elmaradását."
+  ],
+  "hr": [
+   "Kako zabilježiti kraj probnog razdoblja prije prve naplate",
+   "Odaberite vlastiti datum provjere prije nego što probna ponuda postane plaćena.",
+   "Probna cijena i cijena obnove mogu biti različite. Kod pružatelja provjerite pravi datum završetka, sljedeću cijenu i rok otkazivanja.",
+   [
+    "Pronađite datum završetka i cijenu u ponudi ili postavkama računa.",
+    "Za besplatno ili sniženo probno razdoblje koje naplaćuje Apple i koje ne želite obnoviti, Apple preporučuje otkazivanje najmanje 24 sata prije kraja. Drugi pružatelji mogu imati vlastite uvjete.",
+    "Zapišite datum, sljedeću naplatu i raniji dan provjere. Potvrdite otkaz kod pružatelja."
+   ],
+   "Primjer: probno razdoblje završava 20. svibnja. Odaberite osobnu provjeru prije stvarnog roka; nije isto što i ugovorni rok.",
+   "Password & ID Wallet ručno bilježi planove i datume. Ne otkriva ni ne otkazuje probna razdoblja automatski i ne jamči izostanak naplate."
+  ],
+  "id": [
+   "Cara mencatat akhir uji coba gratis sebelum tagihan pertama",
+   "Tentukan tanggal pemeriksaan sebelum paket percobaan berubah menjadi berbayar.",
+   "Harga uji coba bisa berbeda dari harga perpanjangan. Periksa tanggal akhir, harga berikutnya dan ketentuan pembatalan pada penyedia.",
+   [
+    "Temukan tanggal akhir uji coba dan harga berikutnya dalam penawaran atau pengaturan akun.",
+    "Jika tidak ingin memperpanjang uji coba gratis atau diskon yang ditagihkan Apple, Apple menyarankan membatalkannya setidaknya 24 jam sebelum berakhir. Penyedia lain mungkin memiliki aturan berbeda.",
+    "Catat tanggal, biaya berikutnya dan tanggal pemeriksaan lebih awal. Konfirmasikan setiap pembatalan kepada penyedia."
+   ],
+   "Contoh: uji coba berakhir 20 Mei. Pilih hari pemeriksaan pribadi sebelum tenggat sebenarnya, bukan sebagai tenggat kontrak.",
+   "Password & ID Wallet mencatat paket dan tanggal secara manual. Aplikasi tidak otomatis menemukan atau membatalkan uji coba dan tidak menjamin tidak ada tagihan."
+  ],
+  "ar": [
+   "كيفية تسجيل نهاية الفترة التجريبية المجانية قبل الخصم",
+   "اختر موعد مراجعة شخصياً قبل أن تتحول التجربة إلى اشتراك مدفوع.",
+   "قد يختلف سعر التجربة عن سعر التجديد. تحقق من الموعد الحقيقي للانتهاء والسعر التالي وشروط الإلغاء لدى المزود.",
+   [
+    "ابحث عن تاريخ نهاية التجربة والسعر التالي في العرض أو إعدادات الحساب.",
+    "إذا كانت تجربة مجانية أو مخفضة يفوترها Apple ولا ترغب في تجديدها، توصي Apple بالإلغاء قبل انتهائها بـ24 ساعة على الأقل. وقد تختلف شروط المزودين الآخرين.",
+    "سجّل تاريخ الانتهاء والمبلغ التالي وموعد مراجعة أبكر، وتأكد من نتيجة أي إلغاء لدى المزود."
+   ],
+   "مثال: تنتهي التجربة في 20 مايو. اختر موعد مراجعة مبكراً قبل المهلة الفعلية؛ موعدك الشخصي ليس موعداً تعاقدياً.",
+   "يسجل Password & ID Wallet الخطط والتواريخ يدوياً. لا يكتشف التجارب أو يلغيها تلقائياً ولا يضمن عدم الخصم."
+  ],
+  "he": [
+   "איך לרשום את סיום תקופת הניסיון לפני החיוב הראשון",
+   "בחרו תאריך בדיקה לפני שמעבר מניסיון חינם הופך למנוי בתשלום.",
+   "מחיר תקופת הניסיון ומחיר החידוש עשויים להיות שונים. בדקו אצל הספק את תאריך הסיום, המחיר הבא ותנאי הביטול.",
+   [
+    "מצאו את תאריך סיום הניסיון ואת המחיר הבא בהצעה או בחשבון.",
+    "אם Apple מחייבת על ניסיון חינם או מוזל ואינכם רוצים לחדש, Apple ממליצה לבטל לפחות 24 שעות לפני הסיום. לספקים אחרים עשויים להיות תנאים משלהם.",
+    "רשמו את התאריך, החיוב הבא ותאריך בדיקה מוקדם יותר. אמתו כל ביטול אצל הספק."
+   ],
+   "דוגמה: הניסיון מסתיים ב-20 במאי. בחרו לבדוק לפני המועד האמיתי לביטול; תאריך הבדיקה אינו המועד החוזי.",
+   "Password & ID Wallet רושם מנויים ותאריכים ידנית. אינו מגלה או מבטל תקופות ניסיון אוטומטית ואינו מבטיח שלא תחויבו."
+  ],
+  "ko": [
+   "무료 체험이 유료 결제로 전환되기 전 종료일을 기록하는 방법",
+   "체험 종료 전에 직접 검토할 날짜를 정하세요.",
+   "체험 가격과 갱신 가격은 다를 수 있습니다. 실제 종료일, 다음 결제 금액과 해지 조건은 서비스 제공업체에서 확인하세요.",
+   [
+    "가입 안내나 계정 설정에서 체험 종료일과 다음 요금을 확인합니다.",
+    "Apple에서 청구하는 무료 또는 할인 체험을 갱신하지 않으려면 Apple 안내에 따라 종료 최소 24시간 전에 취소합니다. 다른 업체는 별도 조건을 확인해야 합니다.",
+    "종료일과 다음 요금, 그보다 이른 확인일을 기록하고 취소했다면 결과를 확인합니다."
+   ],
+   "예: 5월 20일에 체험이 종료됩니다. 실제 취소 조건보다 앞서 검토일을 잡고, 개인 검토일과 계약상 마감일을 혼동하지 마세요.",
+   "Password & ID Wallet은 요금제 및 갱신일을 수동으로 기록합니다. 체험 자동 발견이나 취소를 하지 않으며 결제가 발생하지 않는다는 보장도 하지 않습니다."
+  ],
+  "nl": [
+   "Het einde van een proefperiode noteren vóór de eerste afschrijving",
+   "Plan zelf een controledatum voordat een proefperiode betaald wordt.",
+   "De proefprijs kan afwijken van de vervolgprijs. Controleer einddatum, vervolgprijs en opzegtermijn bij de aanbieder.",
+   [
+    "Zoek de einddatum van de proef en volgende prijs in de aanbieding of accountinstellingen.",
+    "Bij een gratis of voordelige proefperiode die via Apple wordt gefactureerd en die je niet wilt verlengen, adviseert Apple minstens 24 uur vóór het einde op te zeggen. Andere aanbieders kunnen eigen voorwaarden hebben.",
+    "Noteer datum, volgende prijs en een eerdere controledatum. Controleer de eventuele opzegbevestiging."
+   ],
+   "Voorbeeld: de proef eindigt op 20 mei. Kies een eerdere controledatum volgens de werkelijke voorwaarden, niet als contractuele termijn.",
+   "Password & ID Wallet legt plannen en data handmatig vast. De app ontdekt of stopt proefperioden niet automatisch en garandeert niet dat er geen afschrijving plaatsvindt."
+  ],
+  "cs": [
+   "Jak zaznamenat konec zkušebního období před první platbou",
+   "Zvolte vlastní kontrolní datum, než se zkušební období změní na placené.",
+   "Zkušební a obnovovací cena se mohou lišit. Ověřte konec zkoušky, další cenu a podmínky zrušení u poskytovatele.",
+   [
+    "Najděte konec zkušebního období a cenu v nabídce či nastavení účtu.",
+    "Bezplatnou nebo zlevněnou zkoušku účtovanou přes Apple, kterou nechcete obnovit, doporučuje Apple zrušit nejméně 24 hodin před jejím koncem. Jiní poskytovatelé mohou mít vlastní podmínky.",
+    "Zapište datum, následnou cenu a dřívější kontrolní datum. Případné zrušení ověřte u poskytovatele."
+   ],
+   "Příklad: zkušební období končí 20. května. Nastavte kontrolu před skutečnou lhůtou, nikoli jako smluvní termín.",
+   "Password & ID Wallet zaznamenává plány a obnovení ručně. Zkušební období neodhaluje ani automaticky neruší a nezaručuje, že nebude účtována platba."
+  ],
+  "tr": [
+   "Ücretsiz deneme bitmeden önce bitiş tarihini kaydetme",
+   "Ücretli plana geçmeden önce kendi kontrol tarihinizi belirleyin.",
+   "Deneme fiyatı yenileme fiyatından farklı olabilir. Gerçek bitiş, yeni ücret ve iptal koşullarını sağlayıcıdan öğrenin.",
+   [
+    "Teklif veya hesap ayarlarından deneme bitişi ve sonraki fiyatı bulun.",
+    "Apple üzerinden ücretlendirilen ücretsiz veya indirimli denemeyi yenilemek istemiyorsanız Apple, bitişten en az 24 saat önce iptal etmenizi önerir. Diğer sağlayıcıların koşulları farklı olabilir.",
+    "Tarih, sonraki ücret ve daha erken bir kontrol günü kaydedin. İptal sonucunu sağlayıcıyla teyit edin."
+   ],
+   "Örnek: deneme 20 Mayıs'ta sona eriyor. Gerçek iptal süresinden önce kontrol günü seçin; bu gün sözleşme son tarihi değildir.",
+   "Password & ID Wallet abonelik ve tarihleri elle kaydeder. Denemeleri otomatik algılamaz veya iptal etmez ve ücret alınmayacağını garanti etmez."
+  ],
+  "en": [
+   "How to record a free-trial end date before you are charged",
+   "Set your own review date before a promotional trial turns into a paid plan.",
+   "A free trial may have a different renewal price from the offer shown at sign-up. Check the provider’s real billing terms and the deadline for cancelling before you decide.",
+   [
+    "Find the trial end date and recurring price in the original offer or your account.",
+    "If the trial is billed by Apple, its official support guidance says to cancel an unwanted free or discounted trial at least 24 hours before the end; other providers may have different terms.",
+    "Record the trial date, next charge and a review day before that deadline. Confirm any cancellation with the provider."
+   ],
+   "Example: a trial ends on 20 May and the provider requires advance cancellation. Set your own review earlier; do not confuse the review day with the contractual deadline.",
+   "Password & ID Wallet records plan and renewal information manually. It does not detect or cancel trials, or guarantee that a charge will not occur."
+  ],
+  "zh-hans": [
+   "试用期快结束了，怎样提前记录扣费日期？",
+   "在优惠试用转为收费之前，提前安排一次检查。",
+   "试用价格和续费价格可能不同。先在服务商页面确认真实试用结束日期、续费金额及取消期限。",
+   [
+    "从试用确认信息或账号设置查找结束日期和下一次续费价格。",
+    "若由 Apple 扣款，苹果官方指引建议不想续费的免费或折扣试用至少在结束前24小时取消；其他服务商按各自条件。",
+    "记下实际日期、费用及更早的检查日；取消后确认结果。"
+   ],
+   "示例：试用5月20日结束，服务商要求提前取消。为自己设置更早的检查日期，不把检查日误当作合同截止日。",
+   "密码证件夹支持手动记录订阅和续费日期，不自动发现或取消试用，也不能保证不会扣款。"
+  ],
+  "zh-hant": [
+   "試用快結束了，如何提前記錄扣款日期？",
+   "在優惠試用變為收費前，安排一次檢查。",
+   "試用價與續約價可能不同。先在服務商頁面確認實際試用結束、續約價格及取消期限。",
+   [
+    "從試用確認或帳號設定核對結束日期及下次收費。",
+    "若由 Apple 扣款，Apple 官方指引建議不想續約的免費或折扣試用至少在結束前24小時取消；其他服務商依各自條款。",
+    "記錄日期、費用及提前檢查日；取消後確認結果。"
+   ],
+   "範例：試用5月20日結束，服務商要求提前取消。請選更早的個人檢查日，不將其視為合約截止日。",
+   "密碼證件夾可手動記錄訂閱和續約日期，不會自動發現或取消試用，也不能保證不扣款。"
+  ],
+  "ja": [
+   "無料トライアル終了日を記録して次回の請求を確認する方法",
+   "有料プランに切り替わる前に、自分で確認する日を決めましょう。",
+   "トライアル時の料金と更新料金は異なる場合があります。終了日、更新料金、解約条件を提供元で確認しましょう。",
+   [
+    "契約時の案内またはアカウント設定でトライアル終了日と次の請求額を確認します。",
+    "Apple経由の無料・割引トライアルを継続しない場合は、Apple公式案内に従い終了の少なくとも24時間前に解約します。他社の契約はそれぞれの条件を確認してください。",
+    "終了日、料金とそれより早い確認日を記録し、解約した場合は結果を確認します。"
+   ],
+   "例：5月20日にトライアルが終了するとき、確認日は契約上の期限より早く設定します。",
+   "Password & ID Walletはサブスク情報と日付を手動管理できます。トライアルの自動検出や解約、請求がないことの保証は行いません。"
+  ],
+  "de": [
+   "Das Ende einer Testphase vor der ersten Abbuchung notieren",
+   "Planen Sie einen eigenen Prüftermin, bevor eine kostenlose Testphase kostenpflichtig wird.",
+   "Testpreis und Verlängerungspreis können unterschiedlich sein. Prüfen Sie Enddatum, Folgepreis und Kündigungsfrist beim Anbieter.",
+   [
+    "Ermitteln Sie das Ende der Testphase und den Folgepreis aus dem Angebot oder den Kontoeinstellungen.",
+    "Bei über Apple abgerechneten kostenlosen oder vergünstigten Testphasen empfiehlt Apple mindestens 24 Stunden vor Ende zu kündigen, wenn Sie nicht verlängern möchten. Andere Anbieter haben eigene Bedingungen.",
+    "Notieren Sie Datum, Folgepreis und einen früheren Prüftermin. Bestätigen Sie eine Kündigung beim Anbieter."
+   ],
+   "Beispiel: Testende 20. Mai. Wenn eine Kündigungsfrist gilt, wählen Sie einen früheren persönlichen Termin. Dieser ist keine vertragliche Frist.",
+   "Password & ID Wallet speichert Abos und Termine manuell. Die App erkennt oder kündigt keine Testphasen automatisch und garantiert nicht, dass keine Kosten entstehen."
+  ],
+  "fr": [
+   "Noter la fin d’un essai gratuit avant le premier prélèvement",
+   "Prévoyez une vérification avant le passage à un forfait payant.",
+   "Le tarif d’essai peut différer du tarif de renouvellement. Vérifiez la date de fin, le prix suivant et les conditions de résiliation auprès du fournisseur.",
+   [
+    "Relevez la fin d’essai et le prochain prix dans l’offre ou les paramètres du compte.",
+    "Pour un essai gratuit ou à prix réduit facturé par Apple que vous ne souhaitez pas renouveler, Apple conseille de l’annuler au moins 24 heures avant la fin. Les autres fournisseurs peuvent appliquer leurs propres règles.",
+    "Notez la date, le prochain montant et une date de contrôle anticipée. Vérifiez la confirmation auprès du fournisseur."
+   ],
+   "Exemple : un essai prend fin le 20 mai. Choisissez de vérifier suffisamment tôt selon les conditions du fournisseur ; la date personnelle n’est pas l’échéance contractuelle.",
+   "Password & ID Wallet permet de saisir manuellement les plans et dates. L’app ne détecte ou n’annule pas les essais et ne garantit pas l’absence de prélèvement."
+  ],
+  "es": [
+   "Anotar el fin de una prueba gratuita antes del primer cobro",
+   "Programa tu propia revisión antes de pasar a una suscripción de pago.",
+   "El precio de prueba puede ser distinto del precio de renovación. Consulta la fecha de fin, el importe y el plazo de cancelación con el proveedor.",
+   [
+    "Localiza la fecha de finalización y el próximo precio en la oferta o tu cuenta.",
+    "Para una prueba gratuita o con descuento facturada por Apple que no deseas renovar, Apple recomienda cancelarla al menos 24 horas antes de que acabe. Otros proveedores pueden tener condiciones propias.",
+    "Registra la fecha, el importe y el día de revisión anterior. Si cancelas, confirma el resultado con el proveedor."
+   ],
+   "Ejemplo: la prueba termina el 20 de mayo. Elige una revisión anterior al plazo real; no confundas tu recordatorio con el plazo contractual.",
+   "Password & ID Wallet registra manualmente planes y fechas. No detecta ni cancela pruebas ni garantiza que no se cobre."
+  ],
+  "pt-br": [
+   "Como anotar o fim do teste grátis antes da cobrança",
+   "Escolha uma data de revisão antes que o período de teste vire um plano pago.",
+   "O preço do teste pode ser diferente da renovação. Confira o fim do período, o próximo valor e o prazo de cancelamento com o fornecedor.",
+   [
+    "Identifique a data final e o próximo preço na oferta ou nas configurações da conta.",
+    "Para testes gratuitos ou com desconto cobrados pela Apple que você não deseja renovar, a Apple orienta cancelar pelo menos 24 horas antes do fim. Outros fornecedores têm regras próprias.",
+    "Registre a data, próxima cobrança e uma data de revisão anterior. Confirme o cancelamento com o fornecedor."
+   ],
+   "Exemplo: o teste termina em 20 de maio. Escolha um dia anterior ao prazo de cancelamento real; sua data de revisão não é o prazo contratual.",
+   "Password & ID Wallet registra planos e renovações manualmente. Não detecta ou cancela testes de forma automática nem garante ausência de cobranças."
+  ],
+  "it": [
+   "Annotare la fine di una prova gratuita prima dell’addebito",
+   "Programma un controllo prima che la prova diventi a pagamento.",
+   "Il prezzo di prova può differire dal rinnovo. Verifica termine, prezzo successivo e condizioni di disdetta presso il fornitore.",
+   [
+    "Trova la data di scadenza e il prezzo successivo nell’offerta o nell’account.",
+    "Se non vuoi rinnovare una prova gratuita o scontata fatturata da Apple, Apple raccomanda di disdirla almeno 24 ore prima della fine. Altri fornitori possono avere regole proprie.",
+    "Registra data, prossimo importo e giorno di controllo anticipato. Verifica l’eventuale disdetta con il fornitore."
+   ],
+   "Esempio: la prova finisce il 20 maggio. Scegli un controllo prima del vero termine, senza confonderlo con la scadenza contrattuale.",
+   "Password & ID Wallet permette di registrare manualmente piani e date. Non rileva o annulla prove automaticamente e non garantisce l’assenza di addebiti."
+  ],
+  "sv": [
+   "Skriv upp testperiodens slutdatum före första debiteringen",
+   "Välj ett eget granskningsdatum innan provperioden blir betald.",
+   "Testperiodens pris kan skilja sig från förnyelsepriset. Bekräfta datum, pris och uppsägningsvillkor hos leverantören.",
+   [
+    "Hitta slutdatum och nästa pris i erbjudandet eller kontoinställningarna.",
+    "För en gratis eller rabatterad provperiod som faktureras via Apple rekommenderar Apple uppsägning minst 24 timmar före slutet om du inte vill förnya. Andra leverantörer kan ha egna villkor.",
+    "Registrera datum, nästa belopp och ett tidigare granskningsdatum. Kontrollera eventuell uppsägningsbekräftelse med leverantören."
+   ],
+   "Exempel: testperioden slutar 20 maj. Välj ett datum tidigare än leverantörens faktiska tidsfrist, inte som avtalsvillkor.",
+   "Password & ID Wallet registrerar abonnemang och datum manuellt. Appen hittar eller avslutar inte provperioder automatiskt och garanterar inte att du slipper debitering."
+  ],
+  "da": [
+   "Notér slutdatoen for en prøveperiode før første opkrævning",
+   "Planlæg en kontroldato inden prøveperioden bliver betalt.",
+   "Prøvepris og fornyelsespris kan være forskellige. Kontrollér slutdato, efterfølgende pris og opsigelsesvilkår hos udbyderen.",
+   [
+    "Find prøveperiodens slutdato og næste pris i tilbuddet eller kontoindstillingerne.",
+    "Hvis en gratis eller nedsat prøveperiode faktureres gennem Apple og ikke ønskes forlænget, anbefaler Apple opsigelse mindst 24 timer før udløb. Andre udbydere kan have egne vilkår.",
+    "Notér dato, næste betaling og en tidligere kontroldato. Bekræft en eventuel opsigelse hos udbyderen."
+   ],
+   "Eksempel: prøveperioden slutter 20. maj. Vælg en personlig kontroldato før den faktiske frist. Datoen ændrer ikke aftalens vilkår.",
+   "Password & ID Wallet registrerer planer og fornyelser manuelt. Appen opdager eller opsiger ikke prøveperioder og garanterer ikke, at betalingen undgås."
+  ],
+  "nb": [
+   "Noter når prøveperioden avsluttes før første trekk",
+   "Velg en egen kontrolldato før gratisperioden blir betalt.",
+   "Prøvepris og fornyelsespris kan være ulike. Sjekk sluttdato, neste pris og oppsigelsesfrist hos leverandøren.",
+   [
+    "Finn sluttdato og neste pris i tilbudet eller kontoinnstillingene.",
+    "For en gratis eller rabattert prøveperiode som faktureres via Apple og du ikke vil fornye, anbefaler Apple oppsigelse minst 24 timer før slutten. Andre leverandører kan ha egne vilkår.",
+    "Noter dato, neste beløp og en tidligere kontrolldato. Kontroller en eventuell oppsigelse hos leverandøren."
+   ],
+   "Eksempel: prøveperioden slutter 20. mai. Velg en egen dato før den faktiske fristen; kontrolldatoen er ikke en kontraktsfrist.",
+   "Password & ID Wallet registrerer planer og fornyelser manuelt. Appen oppdager eller avslutter ikke prøveperioder og garanterer ikke at du unngår trekk."
+  ],
+  "fi": [
+   "Merkitse maksuttoman kokeilun päättymispäivä ennen veloitusta",
+   "Valitse oma tarkistuspäivä ennen maksullisen tilauksen alkua.",
+   "Kokeiluhinta ja uudistuksen hinta voivat erota. Tarkista todellinen päättymispäivä, seuraava hinta ja peruutusehdot tarjoajalta.",
+   [
+    "Etsi kokeilun päättymispäivä ja seuraava maksu tarjouksesta tai tiliasetuksista.",
+    "Jos Apple laskuttaa ilmaisen tai alennetun kokeilun etkä halua jatkaa, Apple ohjeistaa peruuttamaan vähintään 24 tuntia ennen loppua. Muilla tarjoajilla voi olla omat ehtonsa.",
+    "Merkitse päivä, seuraava hinta ja aikaisempi tarkistuspäivä. Vahvista peruutus tarjoajalta."
+   ],
+   "Esimerkki: kokeilu päättyy 20. toukokuuta. Valitse tarkistuspäivä ajoissa ennen todellista määräaikaa; se ei ole sopimuksen määräaika.",
+   "Password & ID Wallet tallentaa tilaukset käsin. Se ei tunnista tai peruuta kokeiluja automaattisesti eikä takaa, ettei veloitusta tule."
+  ],
+  "pl": [
+   "Jak zapisać koniec okresu próbnego przed pierwszą opłatą",
+   "Wybierz własny termin kontroli przed rozpoczęciem płatnej subskrypcji.",
+   "Cena próbna może różnić się od ceny odnowienia. Sprawdź datę końcową, następną opłatę i warunki anulowania u dostawcy.",
+   [
+    "Ustal datę zakończenia okresu próbnego i następną cenę z oferty lub ustawień konta.",
+    "Gdy Apple rozlicza bezpłatny lub promocyjny okres próbny, a nie chcesz go odnawiać, Apple zaleca anulowanie przynajmniej 24 godziny przed końcem. Inni dostawcy mogą mieć inne warunki.",
+    "Zapisz datę, kwotę i wcześniejszy dzień kontroli. Potwierdź ewentualne anulowanie z dostawcą."
+   ],
+   "Przykład: okres próbny kończy się 20 maja. Ustaw kontrolę przed rzeczywistym terminem; nie jest to termin umowny.",
+   "Password & ID Wallet zapisuje plany i odnowienia ręcznie. Nie wykrywa ani nie anuluje prób automatycznie i nie gwarantuje braku opłaty."
+  ]
+ },
+ "warranty-receipt-record": {
+  "source": "https://apps.apple.com/app/id6793384013",
+  "related": "/document-vault-app/",
+  "hu": [
+   "Vásárlási bizonylatok és jótállási hivatkozások rendszerezése",
+   "Tartsd kéznél a vásárlás dátumát, eladót, modellt és jótállási hivatkozást.",
+   "A nyugta és a jótállási feltételek különböző célt szolgálnak. Saját bejegyzésed segít megtalálni az eredetiket, de nem igazolja a jótállási jogosultságot.",
+   [
+    "Tartsd meg külön a valódi bizonylatot és a feltételeket.",
+    "Írd fel az eladót, modellt, vásárlási dátumot és szükség esetén a sorozatszámot vagy hivatkozást. Kerüld a felesleges fizetési vagy személyes adatokat.",
+    "A gyártó vagy eladó által megadott dátumokat használd, és csere után frissíts. A feltételeket kérdezd a felelős féltől."
+   ],
+   "Példa: a laptop nyugtája a vásárlás dátumát, a jótállási irat másik hivatkozást tartalmaz. Jegyezd fel mindkettőt, és tartsd meg az eredetiket.",
+   "A Password & ID Wallet kézzel tárol dokumentumképeket, számokat, dátumokat és jegyzeteket. Nem vizsgál jótállást, és nem helyettesíti az eredeti bizonylatot."
+  ],
+  "hr": [
+   "Kako organizirati račune za kupnju i jamstvene reference",
+   "Pronađite datum kupnje, prodavatelja, model i jamstvenu referencu zajedno.",
+   "Račun i uvjeti jamstva imaju različitu svrhu. Privatni zapis služi pronalasku izvornika, ali ne dokazuje pravo na jamstvo.",
+   [
+    "Čuvajte stvarni račun i uvjete jamstva odvojeno.",
+    "Zapišite prodavatelja, model, datum kupnje i po potrebi serijski broj ili referencu. Izbjegavajte nepotrebne osobne i platne podatke.",
+    "Koristite datume prodavatelja ili proizvođača i ažurirajte nakon zamjene. O uvjetima upitajte odgovornu stranu."
+   ],
+   "Primjer: račun za prijenosno računalo sadrži datum kupnje, a jamstveni dokument drugi broj. Zapišite oba i zadržite izvornike.",
+   "Password & ID Wallet ručno sprema fotografije dokumenata, brojeve, datume i bilješke. Ne procjenjuje jamstvo i ne zamjenjuje izvorni račun."
+  ],
+  "id": [
+   "Cara mengatur kuitansi pembelian dan referensi garansi",
+   "Temukan tanggal pembelian, penjual, model dan referensi garansi saat dibutuhkan.",
+   "Kuitansi dan ketentuan garansi memiliki fungsi berbeda. Catatan pribadi membantu menemukan dokumen asli tetapi tidak membuktikan hak garansi.",
+   [
+    "Simpan kuitansi resmi dan ketentuan garansi secara terpisah.",
+    "Catat penjual, model, tanggal pembelian dan nomor seri atau referensi garansi jika diperlukan. Hindari data pribadi dan pembayaran yang tidak perlu.",
+    "Ikuti tanggal dari penjual atau produsen, lalu perbarui setelah penggantian. Tanyakan ketentuan garansi kepada pihak yang bertanggung jawab."
+   ],
+   "Contoh: kuitansi laptop memuat tanggal pembelian dan dokumen garansi memiliki nomor berbeda. Catat keduanya sambil tetap menyimpan dokumen asli.",
+   "Password & ID Wallet menyimpan foto dokumen, nomor, tanggal dan catatan secara manual. Aplikasi bukan pemeriksa garansi dan tidak menggantikan kuitansi asli."
+  ],
+  "ar": [
+   "كيفية تنظيم إيصالات الشراء ومراجع الضمان",
+   "احتفظ بتاريخ الشراء والبائع والطراز ومرجع الضمان معاً لتسهيل العثور عليها.",
+   "يختلف غرض إيصال الشراء عن شروط الضمان. السجل الخاص يساعدك على إيجاد الأصول ولا يثبت استحقاق الضمان.",
+   [
+    "احتفظ بالإيصال الفعلي وشروط الضمان منفصلين.",
+    "دوّن البائع والطراز وتاريخ الشراء والرقم التسلسلي أو مرجع الضمان عند الحاجة. تجنب بيانات الدفع أو المعلومات الشخصية غير الضرورية.",
+    "استخدم تواريخ البائع أو الشركة المصنعة وحدّث السجل بعد استبدال المنتج. استفسر عن الشروط لدى الجهة المسؤولة."
+   ],
+   "مثال: إيصال الحاسوب يحتوي تاريخ الشراء ووثيقة الضمان فيها رقم مختلف. دوّن المرجعين واحتفظ بالأصول.",
+   "يحفظ Password & ID Wallet صور الوثائق والأرقام والتواريخ والملاحظات يدوياً. لا يوافق على الضمان ولا يستبدل إيصال الشراء الأصلي."
+  ],
+  "he": [
+   "איך לארגן קבלות רכישה ופרטי אחריות",
+   "מצאו יחד את תאריך הרכישה, המוכר, הדגם ופרטי האחריות.",
+   "לקבלת רכישה ולתנאי האחריות מטרות שונות. רשומה פרטית עוזרת למצוא את מסמכי המקור, אך אינה מוכיחה זכאות לאחריות.",
+   [
+    "שמרו בנפרד את הקבלה בפועל ואת תנאי האחריות.",
+    "רשמו מוכר, דגם, תאריך קנייה ומספר סידורי או אסמכתא במידת הצורך. הימנעו מפרטי תשלום ומידע אישי שאינם נחוצים.",
+    "השתמשו בתאריכים שנמסרו על ידי המוכר או היצרן ועדכנו לאחר החלפת מוצר. שאלו את הגורם האחראי על תנאי האחריות."
+   ],
+   "לדוגמה: קבלה על מחשב נייד מכילה תאריך רכישה, ובמסמך האחריות יש מספר אחר. רשמו את שניהם ושמרו את המקור.",
+   "Password & ID Wallet שומר תמונות מסמכים, מספרים, תאריכים והערות ידניים. אינו בודק תביעת אחריות ואינו מחליף קבלת מקור."
+  ],
+  "ko": [
+   "구매 영수증과 보증 관련 정보를 정리하는 방법",
+   "구매일, 판매처, 모델명, 보증 참고 정보를 함께 찾아보세요.",
+   "영수증과 보증 조건의 역할은 다릅니다. 개인 기록은 원본을 찾는 데 도움이 되지만 보증 대상이라는 증명은 아닙니다.",
+   [
+    "실제 영수증과 보증 조건을 별도로 보관합니다.",
+    "판매처, 모델명, 구매일, 필요한 일련번호 또는 보증 참조번호를 기록합니다. 불필요한 결제·개인정보는 저장하지 않습니다.",
+    "판매처나 제조업체가 안내한 날짜를 기록하고 제품 교환 후에는 기록을 수정합니다. 보증 범위나 청구 조건은 담당자에게 문의하세요."
+   ],
+   "예: 노트북 영수증에는 구매일이, 보증서에는 또 다른 참조번호가 있습니다. 두 정보를 함께 기록하고 원본도 보관합니다.",
+   "Password & ID Wallet은 문서 사진, 번호, 날짜와 메모를 수동으로 관리합니다. 보증 심사나 영수증 원본 대체는 하지 않습니다."
+  ],
+  "nl": [
+   "Aankoopbonnen en garantiereferenties organiseren",
+   "Vind aankoopdatum, verkoper, model en garantiereferentie terug.",
+   "Een bon en garantievoorwaarden dienen verschillende doelen. Een privévermelding helpt de originelen te vinden, maar bewijst niet dat er dekking is.",
+   [
+    "Bewaar de werkelijke bon en garantievoorwaarden afzonderlijk.",
+    "Noteer verkoper, model, aankoopdatum en indien nodig serienummer of referentie. Vermijd onnodige betaal- of persoonsgegevens.",
+    "Gebruik de data van fabrikant of verkoper en wijzig de gegevens na vervanging. Vraag de verantwoordelijke partij naar garantieaanspraken."
+   ],
+   "Voorbeeld: de laptopbon vermeldt de aankoopdatum, het garantiebewijs heeft een ander referentienummer. Noteer beide en bewaar de originelen.",
+   "Password & ID Wallet ondersteunt handmatige foto's, nummers, datums en notities. De app beoordeelt geen garanties en vervangt geen originele aankoopbon."
+  ],
+  "cs": [
+   "Jak uspořádat doklady o nákupu a záruční údaje",
+   "Mějte po ruce datum nákupu, prodejce, model a referenci záruky.",
+   "Účtenka a podmínky záruky mají odlišné účely. Soukromý záznam pomáhá nalézt originály, ale neprokazuje nárok na záruku.",
+   [
+    "Uchovejte skutečnou účtenku a podmínky záruky samostatně.",
+    "Zapište prodejce, model, datum nákupu a případně nezbytné sériové číslo nebo referenci. Vynechte nepotřebné platební či osobní údaje.",
+    "Zaznamenejte termíny výrobce nebo prodejce a změny po výměně výrobku. Na podmínky se ptejte odpovědné strany."
+   ],
+   "Příklad: účtenka za notebook obsahuje datum nákupu, záruční list jiné referenční číslo. Obě reference zaznamenejte a ponechte originály.",
+   "Password & ID Wallet ručně ukládá fotografie dokumentů, čísla, data a poznámky. Neověřuje záruční nárok ani nenahrazuje originál účtenky."
+  ],
+  "tr": [
+   "Satın alma makbuzları ve garanti bilgileri nasıl düzenlenir?",
+   "Satın alma tarihi, satıcı, ürün modeli ve garanti referansını kolayca bulun.",
+   "Makbuz ve garanti koşulları farklı amaçlara hizmet eder. Bir özel kayıt orijinalleri bulmaya yardım eder ancak garanti hakkını kanıtlamaz.",
+   [
+    "Gerçek makbuzu ve garanti koşullarını ayrı saklayın.",
+    "Satıcı, model, satın alma tarihi ve gerekirse seri numarası veya referansı kaydedin. Gereksiz ödeme ve kişisel bilgileri tutmayın.",
+    "Satıcı veya üreticinin belirttiği tarihleri kullanın, ürün değiştirilirse bilgileri güncelleyin. Garantiyi sorumlu tarafla doğrulayın."
+   ],
+   "Örnek: dizüstü bilgisayar makbuzunda alış tarihi, garanti belgesinde farklı referans vardır. İki bilgiyi birlikte kaydedin, orijinalleri koruyun.",
+   "Password & ID Wallet belge fotoğraflarını, numara, tarih ve notları elle saklar. Garanti onayı vermez ve orijinal makbuzun yerine geçmez."
+  ],
+  "en": [
+   "How to organize purchase receipts and warranty references",
+   "Keep the purchase date, seller and document reference together so you can find them later.",
+   "A receipt and a warranty reference serve different purposes. A digital note can help you locate the originals without establishing warranty coverage or eligibility.",
+   [
+    "Keep the actual receipt and warranty terms in a place you can find.",
+    "Create a reference entry with seller, product model, purchase date, and the relevant serial number or warranty reference if needed. Avoid unnecessary payment or personal details.",
+    "Keep coverage dates as printed by the manufacturer or seller and update the note after an exchange. Ask the responsible party about coverage or claims."
+   ],
+   "Example: a laptop receipt has the purchase date and the warranty document lists a different reference number. Store the two references together while preserving the original documents.",
+   "Password & ID Wallet supports document photos, numbers, dates and notes recorded manually. It is not a warranty approval service or a substitute for an original receipt."
+  ],
+  "zh-hans": [
+   "购物凭证和保修信息怎样整理？",
+   "把购买时间、商家、商品型号和保修参考信息组合起来，方便日后查找。",
+   "购物凭证与保修条款用途不同，自己保存的资料能帮助找到原件，不代表已经满足保修条件。",
+   [
+    "另外保存真实购物凭证和保修条款。",
+    "根据需要记录商家、型号、购买日期、必要的序列号或保修参考编号，不额外录入支付或个人隐私信息。",
+    "按卖家或厂商提供的真实日期记录，换货后更新。保修范围或理赔由实际负责方确认。"
+   ],
+   "示例：笔记本购物收据有购买日期，保修卡有单独编号；把两项参考信息记录在一起，原件仍应保留。",
+   "密码证件夹支持手动保存证件或文件照片、编号、日期及备注，不提供保修审核或替代原始购物凭证。"
+  ],
+  "zh-hant": [
+   "購物憑證和保固資訊如何整理？",
+   "將購買時間、店家、型號及保固參考資訊放在一起，方便日後查找。",
+   "購物憑證與保固條款用途不同。私人記錄可幫助找到原始資料，不代表符合保固條件。",
+   [
+    "另外保存真實購物憑證、保固條款。",
+    "按需要記錄店家、型號、購買日、必要序號或保固參考編號，不另外保存付款或無關個資。",
+    "依實際商家或製造商資訊記錄日期，換貨後更新。保固範圍與申請須向負責方確認。"
+   ],
+   "範例：筆電購物收據有購買日，保固卡有另一個編號；可一起記錄參考資料，仍需保留原件。",
+   "密碼證件夾支援手動保存文件照片、編號、日期與備註，不審核保固，也不代替購物憑證原件。"
+  ],
+  "ja": [
+   "購入時のレシートと保証情報を整理する方法",
+   "購入日、販売店、製品型番、保証の参照情報をまとめましょう。",
+   "レシートと保証書の用途は異なります。自分用の記録は原本を探す手助けになりますが、保証を受けられることの証明ではありません。",
+   [
+    "領収書や保証の条件を別途保管します。",
+    "販売店、製品型番、購入日、必要なシリアル番号や保証番号を記録します。不要な決済情報や個人情報は保存しません。",
+    "正式な保証日付を確認し、製品交換時には記録も更新します。保証や請求については提供元に確認します。"
+   ],
+   "例：パソコンのレシートには購入日、保証書には別の番号があります。参照情報をまとめつつ、原本も保管します。",
+   "Password & ID Walletは書類写真や番号、日付、メモを手動管理できます。保証の審査や領収書原本の代替は行いません。"
+  ],
+  "de": [
+   "Kaufbelege und Garantiereferenzen organisieren",
+   "Kaufdatum, Händler, Modell und Garantiereferenz zusammenhalten.",
+   "Kaufbeleg und Garantiebedingungen erfüllen unterschiedliche Zwecke. Eine private Referenz hilft, die Originale zu finden, beweist aber keinen Garantieanspruch.",
+   [
+    "Bewahren Sie Kaufbeleg und Garantiebedingungen separat auf.",
+    "Notieren Sie Händler, Modell, Kaufdatum und bei Bedarf Seriennummer oder Referenz. Vermeiden Sie unnötige Zahlungs- oder Personendaten.",
+    "Übernehmen Sie Datumsangaben des Verkäufers oder Herstellers und prüfen Sie den Eintrag nach einem Austausch. Fragen zu Garantien klären Sie mit der zuständigen Stelle."
+   ],
+   "Beispiel: Die Laptop-Quittung zeigt das Kaufdatum, der Garantiebeleg eine eigene Nummer. Beide Referenzen in einer Übersicht, Originale separat.",
+   "Password & ID Wallet speichert Dokumentfotos, Nummern, Daten und Notizen manuell. Die App prüft keine Garantie und ersetzt keinen Originalbeleg."
+  ],
+  "fr": [
+   "Organiser ses reçus d’achat et références de garantie",
+   "Retrouvez le vendeur, la date d’achat, le modèle et les références de garantie.",
+   "Le reçu et les conditions de garantie ont des rôles différents. Une fiche personnelle permet de retrouver les originaux, mais ne prouve pas un droit à la garantie.",
+   [
+    "Gardez les reçus et conditions de garantie séparément.",
+    "Notez vendeur, modèle, date d’achat et, si utile, numéro de série ou de référence. Évitez les données de paiement ou données personnelles inutiles.",
+    "Relevez les dates indiquées par le vendeur ou le fabricant ; actualisez après un échange. Vérifiez les modalités auprès de la partie responsable."
+   ],
+   "Exemple : le reçu d’un ordinateur indique la date d’achat et le document de garantie contient une référence différente. Conservez les deux références et gardez les originaux.",
+   "Password & ID Wallet stocke manuellement photos, numéros, dates et notes. Il ne valide pas une garantie ni ne remplace un reçu original."
+  ],
+  "es": [
+   "Cómo organizar los recibos de compra y las referencias de garantía",
+   "Localiza vendedor, modelo, fecha de compra y referencia de garantía.",
+   "El recibo y las condiciones de garantía tienen finalidades diferentes. Una ficha sirve para encontrar los originales, pero no acredita el derecho a cobertura.",
+   [
+    "Conserva por separado los recibos reales y las condiciones de garantía.",
+    "Anota vendedor, modelo, fecha de compra y, si es necesario, número de serie o referencia. Evita datos de pago o personales innecesarios.",
+    "Utiliza las fechas facilitadas por el fabricante o vendedor y actualiza la información tras un cambio. Consulta las condiciones con el responsable."
+   ],
+   "Ejemplo: el recibo de un portátil indica la fecha de compra y la garantía tiene otra referencia. Registra ambas sin desechar los originales.",
+   "Password & ID Wallet guarda manualmente documentos, notas, fotos, números y fechas. No valida garantías ni sustituye el recibo original."
+  ],
+  "pt-br": [
+   "Como organizar comprovantes de compra e dados de garantia",
+   "Tenha fácil acesso à data de compra, vendedor, modelo e referência de garantia.",
+   "O comprovante de compra e as condições da garantia têm finalidades diferentes. Uma anotação pessoal ajuda a localizar documentos originais, mas não comprova direito à garantia.",
+   [
+    "Guarde separadamente o comprovante e as condições da garantia.",
+    "Anote vendedor, modelo, data de compra e, se necessário, número de série ou referência. Evite guardar dados de pagamento ou informações pessoais desnecessárias.",
+    "Use as datas fornecidas pelo vendedor ou fabricante e atualize os dados após uma troca. Consulte o responsável sobre a cobertura."
+   ],
+   "Exemplo: a nota fiscal de um notebook traz a data de compra e o documento de garantia tem outra referência. Guarde ambas sem descartar os originais.",
+   "Password & ID Wallet registra manualmente fotos, números, datas e notas de documentos. Não analisa garantias nem substitui comprovantes originais."
+  ],
+  "it": [
+   "Come organizzare ricevute e riferimenti di garanzia",
+   "Ritrova data di acquisto, venditore, modello e riferimenti di garanzia.",
+   "La ricevuta e le condizioni di garanzia svolgono funzioni diverse. Una scheda privata aiuta a trovare gli originali ma non dimostra la copertura.",
+   [
+    "Conserva separatamente ricevuta e condizioni di garanzia.",
+    "Segna venditore, modello, data di acquisto e, se necessario, numero seriale o riferimento. Evita dati personali o di pagamento non indispensabili.",
+    "Usa le date fornite dal produttore o venditore; aggiorna dopo sostituzioni. Verifica la copertura con il responsabile."
+   ],
+   "Esempio: la ricevuta del portatile riporta la data e il documento di garanzia un diverso riferimento. Registra entrambi e conserva gli originali.",
+   "Password & ID Wallet registra manualmente foto, numeri, date e note. Non verifica le garanzie e non sostituisce le ricevute originali."
+  ],
+  "sv": [
+   "Organisera kvitton och garantireferenser",
+   "Hitta inköpsdatum, butik, modell och garantireferens tillsammans.",
+   "Kvitto och garantivillkor har olika syften. En privat anteckning hjälper dig att hitta originalen men bevisar inte rätten till garanti.",
+   [
+    "Spara själva kvittot och garantivillkoren separat.",
+    "Anteckna säljare, modell, köpdatum och vid behov serienummer eller garantireferens. Undvik överflödiga betalnings- eller personuppgifter.",
+    "Använd datumen från tillverkaren eller säljaren och uppdatera efter ett byte. Fråga ansvarig part om garantin."
+   ],
+   "Exempel: ett datorkvitto visar köpdatum, garantidokumentet har ett annat referensnummer. Samla referenserna men behåll originalen.",
+   "Password & ID Wallet lagrar dokumentbilder, nummer, datum och anteckningar manuellt. Appen bedömer inte garantianspråk eller ersätter originalkvitto."
+  ],
+  "da": [
+   "Sådan organiserer du købskvitteringer og garantireferencer",
+   "Find købsdato, forhandler, model og garantireference samlet.",
+   "Kvittering og garantibetingelser har forskellige funktioner. En privat post hjælper med at finde originalerne, men beviser ikke et garantikrav.",
+   [
+    "Gem kvitteringen og de faktiske garantibetingelser separat.",
+    "Notér forhandler, model, købsdato og eventuelt serienummer eller referencenummer. Undgå unødvendige betalings- og personoplysninger.",
+    "Brug de datoer, producenten eller forhandleren oplyser, og opdatér ved ombytning. Spørg den ansvarlige part om garantien."
+   ],
+   "Eksempel: en kvittering for en bærbar har købsdatoen, garantidokumentet har et andet nummer. Gem begge referencer og behold originalerne.",
+   "Password & ID Wallet gemmer dokumentbilleder, numre, datoer og noter manuelt. Appen undersøger ikke garantikrav og erstatter ikke originale kvitteringer."
+  ],
+  "nb": [
+   "Organiser kjøpskvitteringer og garantireferanser",
+   "Finn kjøpsdato, selger, modell og garantireferanse samlet.",
+   "Kvitteringen og garantivilkårene har ulike formål. En privat referanse hjelper deg å finne originalene, men beviser ikke et garantikrav.",
+   [
+    "Oppbevar kvitteringen og de faktiske garantivilkårene separat.",
+    "Noter selger, modell, kjøpsdato og ved behov serienummer eller garantireferanse. Unngå unødvendige person- eller betalingsopplysninger.",
+    "Bruk datoene fra selger eller produsent og oppdater etter bytte. Sjekk vilkår med den ansvarlige parten."
+   ],
+   "Eksempel: datamaskinkvitteringen viser kjøpsdato og garantibeviset har en annen referanse. Registrer begge, og behold originalene.",
+   "Password & ID Wallet lagrer dokumentbilder, numre, datoer og notater manuelt. Appen vurderer ikke garanti og erstatter ikke originalkvitteringen."
+  ],
+  "fi": [
+   "Ostokuittien ja takuutietojen järjestäminen",
+   "Löydä yhdessä ostopäivä, myyjä, malli ja takuun viitetiedot.",
+   "Ostokuitilla ja takuuehdoilla on eri tehtävät. Oma merkintä auttaa löytämään alkuperäiset asiakirjat, mutta ei osoita takuuseen oikeuttamista.",
+   [
+    "Säilytä varsinainen kuitti ja takuuehdot erillään.",
+    "Kirjaa myyjä, malli, ostopäivä ja tarvittaessa sarja- tai takuuviitenumero. Älä tallenna tarpeettomia maksu- tai henkilötietoja.",
+    "Käytä valmistajan tai myyjän ilmoittamia päivämääriä ja päivitä merkintä vaihdon jälkeen. Kysy takuun ehdot vastuulliselta taholta."
+   ],
+   "Esimerkki: kannettavan kuitissa näkyy ostopäivä ja takuupaperissa eri viitenumero. Kirjaa molemmat mutta säilytä alkuperäiset.",
+   "Password & ID Wallet tallentaa käsin asiakirjakuvia, numeroita, päivämääriä ja muistiinpanoja. Ei arvioi takuuta eikä korvaa alkuperäistä kuittia."
+  ],
+  "pl": [
+   "Jak uporządkować dowody zakupu i numery gwarancyjne",
+   "Trzymaj razem datę zakupu, sprzedawcę, model i referencję gwarancji.",
+   "Dowód zakupu i warunki gwarancji mają różne cele. Prywatna notatka pomaga znaleźć oryginały, ale nie dowodzi prawa do gwarancji.",
+   [
+    "Zachowaj osobno dowód zakupu i dokument warunków gwarancji.",
+    "Zapisz sprzedawcę, model, datę oraz niezbędny numer seryjny lub referencyjny. Unikaj zbędnych danych płatniczych i osobowych.",
+    "Notuj daty podane przez sprzedawcę lub producenta, a po wymianie zaktualizuj wpis. O warunki zapytaj odpowiednią stronę."
+   ],
+   "Przykład: paragon za laptop pokazuje datę, karta gwarancyjna inny numer. Zapisz obie referencje i zachowaj oryginały.",
+   "Password & ID Wallet przechowuje ręcznie zdjęcia, numery, daty i notatki. Nie ocenia roszczeń gwarancyjnych i nie zastępuje oryginalnego dowodu zakupu."
+  ]
+ },
+ "subscription-budget-calculator": {
+  "source": "https://apps.apple.com/app/id6793384013",
+  "related": "/subscription-tracker/",
+  "hu": [
+   "Havi és éves előfizetési költségvetés-kalkulátor",
+   "Számítsd ki több csomag költségét fiókadatok megadása nélkül.",
+   "Az összegeket havi, negyedéves és éves fizetés szerint add össze ugyanabban a pénznemben. Az eredmény éves költség és havi átlag, nem tényleges terhelési dátum.",
+   [
+    "Ellenőrizd a normál díjakat az akciók lejárta után, és használj egy pénznemet.",
+    "A csomagokat fizetési időszak szerint összegezd, és csak a három összeget add meg.",
+    "Tekintsd át az éves összeget és a havi átlagot; a megújítási napokat külön vezesd."
+   ],
+   "Példa: havi 1 000 Ft, negyedéves 3 000 Ft és éves 6 000 Ft díj együtt 12 000 + 12 000 + 6 000 = 30 000 Ft évente, havi átlag 2 500 Ft.",
+   "A Password & ID Wallet előfizetéseket és dátumokat kézzel rögzít. Ez a külön kalkulátor nem olvas számlákat, számlakivonatokat vagy fizetési adatokat."
+  ],
+  "hr": [
+   "Kalkulator mjesečnog i godišnjeg budžeta za pretplate",
+   "Izračunajte troškove više planova bez podataka računa.",
+   "Zbrojite mjesečne, tromjesečne i godišnje iznose u istoj valuti. Rezultat su godišnji trošak i mjesečni prosjek, a ne stvarni datumi naplate.",
+   [
+    "Provjerite redovite cijene nakon ponuda i koristite istu valutu.",
+    "Zbrojite planove prema razdoblju i unesite samo tri iznosa.",
+    "Provjerite godišnji zbroj i mjesečni prosjek. Zasebno spremite datume obnove."
+   ],
+   "Primjer: 10 mjesečno, 30 tromjesečno i 60 godišnje daju 120 + 120 + 60 = 300 godišnje, odnosno prosječno 25 mjesečno.",
+   "Password & ID Wallet ručno bilježi pretplate i datume obnove. Ovaj neovisni kalkulator ne čita račune, fakture ili platne podatke."
+  ],
+  "id": [
+   "Kalkulator anggaran langganan bulanan dan tahunan",
+   "Hitung biaya beberapa paket tanpa memasukkan nama penyedia atau data akun.",
+   "Jumlahkan biaya bulanan, triwulanan dan tahunan dalam mata uang yang sama. Hasilnya merupakan pengeluaran tahunan dan rata-rata bulanan, bukan tanggal penagihan sebenarnya.",
+   [
+    "Periksa harga normal setelah promosi dan gunakan satu mata uang.",
+    "Jumlahkan paket sesuai frekuensi pembayaran, lalu masukkan tiga totalnya saja.",
+    "Tinjau total tahunan dan rata-rata bulanan. Catat tanggal perpanjangan sebenarnya secara terpisah."
+   ],
+   "Contoh: Rp10.000 per bulan, Rp30.000 per triwulan dan Rp60.000 per tahun menjadi Rp120.000 + Rp120.000 + Rp60.000 = Rp300.000 per tahun atau rata-rata Rp25.000 per bulan.",
+   "Password & ID Wallet mencatat langganan dan tanggal secara manual. Kalkulator terpisah ini tidak membaca akun, tagihan atau informasi pembayaran."
+  ],
+  "ar": [
+   "حاسبة ميزانية الاشتراكات الشهرية والسنوية",
+   "احسب تكاليف عدة خطط دون إدخال أسماء المزودين أو بيانات الحساب.",
+   "اجمع الدفعات الشهرية وربع السنوية والسنوية بالعملة نفسها. الناتج هو إجمالي التكلفة السنوية والمتوسط الشهري، وليس مواعيد الخصم الفعلية.",
+   [
+    "تحقق من الأسعار العادية بعد العروض واستخدم عملة واحدة.",
+    "اجمع الخطط حسب دورة الدفع وأدخل المجاميع الثلاثة فقط.",
+    "راجع الإجمالي السنوي والمتوسط الشهري، واحفظ تواريخ التجديد الفعلية منفصلة."
+   ],
+   "مثال: 10 شهرياً و30 كل ربع سنة و60 سنوياً تعني 120 + 120 + 60 = 300 سنوياً، ومتوسط 25 شهرياً.",
+   "يسجل Password & ID Wallet الاشتراكات وتواريخ التجديد يدوياً. هذه الحاسبة مستقلة ولا تقرأ الحسابات أو الفواتير أو بيانات الدفع."
+  ],
+  "he": [
+   "מחשבון הוצאות מנויים לפי חודש ושנה",
+   "חשבו את העלות של מספר מנויים ללא הזנת פרטי חשבון או שמות ספקים.",
+   "סכמו תשלומים חודשיים, רבעוניים ושנתיים באותו מטבע. התוצאה היא עלות שנתית וממוצע חודשי, לא לוח תאריכי חיוב בפועל.",
+   [
+    "בדקו את המחירים הרגילים אחרי מבצעים והשתמשו במטבע אחד.",
+    "סכמו את התשלומים לפי מחזור והזינו רק את שלושת הסכומים.",
+    "בדקו את סך העלות השנתי והממוצע החודשי; שמרו את תאריכי החידוש בנפרד."
+   ],
+   "לדוגמה: 10 לחודש, 30 לרבעון ו-60 לשנה מסתכמים ב-120 + 120 + 60 = 300 לשנה, ממוצע חודשי 25.",
+   "Password & ID Wallet רושם מנויים ותאריכי חידוש ידנית. המחשבון העצמאי אינו קורא חשבונות, חיובים או נתוני תשלום."
+  ],
+  "ko": [
+   "월간·연간 구독 예산 계산기",
+   "서비스명과 계정 정보 없이 여러 구독의 연간 비용을 계산하세요.",
+   "월간, 분기별, 연간 결제 금액을 각각 같은 통화로 합산합니다. 결과는 연간 총액과 월평균이며 실제 청구 날짜가 아닙니다.",
+   [
+    "프로모션 종료 후 정상 가격과 통화를 확인합니다.",
+    "월간, 분기별, 연간 요금의 합계를 각각 계산해 금액만 입력합니다.",
+    "연간 합계와 월평균을 확인하고 실제 갱신일은 따로 기록하세요."
+   ],
+   "예: 월 10,000원, 분기 30,000원, 연 60,000원은 120,000 + 120,000 + 60,000 = 연 300,000원, 월평균 25,000원입니다.",
+   "Password & ID Wallet은 각 구독의 비용과 갱신일을 수동으로 관리합니다. 이 독립 계산기는 계정, 청구서 또는 결제 정보를 읽지 않습니다."
+  ],
+  "nl": [
+   "Rekenmachine voor maandelijkse en jaarlijkse abonnementskosten",
+   "Bereken de kosten van meerdere abonnementen zonder namen of accountgegevens in te voeren.",
+   "Tel maand-, kwartaal- en jaarbedragen op in dezelfde valuta. Het resultaat geeft jaaruitgaven en maandgemiddelde, niet de werkelijke afschrijfdata.",
+   [
+    "Controleer normale prijzen na aanbiedingen en gebruik één valuta.",
+    "Tel de abonnementen per betaalperiode op en typ alleen de drie totalen in.",
+    "Bekijk het jaartotaal en maandgemiddelde; bewaar verlengingsdata apart."
+   ],
+   "Voorbeeld: 10 per maand, 30 per kwartaal en 60 per jaar geven 120 + 120 + 60 = 300 per jaar, gemiddeld 25 per maand.",
+   "Password & ID Wallet registreert abonnementen en verlengingsdata handmatig. Deze aparte rekenmachine leest geen accounts, facturen of betaalgegevens."
+  ],
+  "cs": [
+   "Kalkulačka měsíčního a ročního rozpočtu na předplatná",
+   "Spočítejte náklady více předplatných bez názvů poskytovatelů či údajů o účtu.",
+   "Sečtěte měsíční, čtvrtletní a roční platby ve stejné měně. Získáte roční náklad a měsíční průměr, nikoli skutečné termíny plateb.",
+   [
+    "Ověřte běžné ceny po skončení akcí a používejte stejnou měnu.",
+    "Sečtěte částky podle období a zadejte pouze tři součty.",
+    "Zkontrolujte roční součet a měsíční průměr; skutečné termíny evidujte samostatně."
+   ],
+   "Příklad: 10 měsíčně, 30 čtvrtletně a 60 ročně znamená 120 + 120 + 60 = 300 za rok, tedy průměrně 25 měsíčně.",
+   "Password & ID Wallet ručně ukládá předplatná a termíny obnovení. Samostatná kalkulačka nečte účty, doklady nebo platební údaje."
+  ],
+  "tr": [
+   "Aylık ve yıllık abonelik bütçesi hesaplayıcı",
+   "Hesap veya sağlayıcı adı girmeden birden fazla planın yıllık maliyetini hesaplayın.",
+   "Aylık, üç aylık ve yıllık ödemeleri aynı para biriminde toplayın. Sonuç yıllık maliyet ve aylık ortalamadır, gerçek ödeme tarihleri değildir.",
+   [
+    "Kampanya sonrası normal ücretleri kontrol edin ve tek para birimi kullanın.",
+    "Her ödeme dönemindeki planları ayrı toplayıp sadece üç toplamı girin.",
+    "Yıllık toplam ve aylık ortalamayı kontrol edin, gerçek yenileme tarihlerini ayrıca tutun."
+   ],
+   "Örnek: aylık 100 TL, üç aylık 300 TL ve yıllık 600 TL toplamı 1.200 + 1.200 + 600 = yılda 3.000 TL, aylık ortalama 250 TL.",
+   "Password & ID Wallet ayrı abonelikleri ve yenileme tarihlerini elle kaydeder. Bu bağımsız hesaplayıcı banka hesabı, fatura veya ödeme bilgisi okumaz."
+  ],
+  "en": [
+   "Monthly and yearly subscription budget calculator",
+   "Calculate the annual cost of several recurring plans without entering provider or account names.",
+   "Add up the amounts charged every month, every quarter, and every year in a single currency. The result shows the annual cost and monthly average, not actual individual billing dates.",
+   [
+    "Check the real recurring prices after introductory offers, and use one currency.",
+    "Sum your monthly plans, quarterly plans and annual plans in separate groups. Enter only their amounts in this local calculator.",
+    "Review the annual total and monthly average; retain actual renewal dates separately."
+   ],
+   "Example: 10 monthly, 30 quarterly and 60 annually total 120 + 120 + 60 = 300 per year, averaging 25 per month.",
+   "Password & ID Wallet records individual subscriptions and renewal dates manually. This independent web calculator does not read accounts, invoices or payment credentials."
+  ],
+  "zh-hans": [
+   "订阅支出预算计算器：每月和每年要花多少？",
+   "输入各周期的费用合计，不需要填写商家或账号信息。",
+   "按照相同币种汇总按月、季度、年度结算的订阅金额，可得全年费用和月均费用。月均并不是实际扣款安排。",
+   [
+    "核对优惠期结束后的真实费用，并统一币种。",
+    "把按月、按季度、按年的费用分别相加，只输入金额。",
+    "查看全年总额和月均支出，实际续费日期另外保存。"
+   ],
+   "示例：月费合计10、季度费30、年费60，则全年为120＋120＋60＝300，月均25。",
+   "密码证件夹可手动记录单个订阅的费用和续费日期；本计算器独立运行，不读取账号、账单或支付凭证。"
+  ],
+  "zh-hant": [
+   "訂閱費用預算計算器：每月和每年要花多少？",
+   "輸入各付款週期的費用，不需要店家或帳號資訊。",
+   "使用相同幣別，將月付、季付、年付金額分別加總，計算全年與月均支出；月均並非實際扣款安排。",
+   [
+    "核對優惠結束後的真實費用，統一幣別。",
+    "分別加總月付、季付、年付費用，只輸入金額。",
+    "檢查全年總額與月均支出，實際續約日期另外保存。"
+   ],
+   "範例：月費10、季費30、年費60，全年為120＋120＋60＝300，平均每月25。",
+   "密碼證件夾可手動記錄單項訂閱費用和續約日期；此獨立計算器不讀取帳號、帳單或付款資料。"
+  ],
+  "ja": [
+   "月額・年額サブスク予算計算機",
+   "サービス名やアカウント情報を入力せず、複数プランの年間費用を計算。",
+   "月払い、四半期払い、年払いの料金を同じ通貨で合計し、年間費用と月平均を算出します。月平均は実際の請求日程とは異なります。",
+   [
+    "割引終了後の通常の料金と通貨を確認します。",
+    "月額、四半期額、年額のプランごとに金額を合計して入力します。",
+    "年間合計と月平均を確認し、実際の更新日は別に記録してください。"
+   ],
+   "例：月額1,000円、四半期3,000円、年額6,000円の合計は年間30,000円、月平均2,500円です。",
+   "Password & ID Walletでは各契約の料金と更新日を手動管理できます。この計算機は独立して動作し、口座、請求、支払い情報を読み取りません。"
+  ],
+  "de": [
+   "Monatliche und jährliche Abo-Kostensumme berechnen",
+   "Berechnen Sie die jährlichen Kosten mehrerer Abos ohne Namen oder Kontodaten.",
+   "Addieren Sie Monats-, Quartals- und Jahreszahlungen in derselben Währung. Die Ausgabe zeigt Jahreskosten und Monatsdurchschnitt, keine tatsächlichen Abbuchungstermine.",
+   [
+    "Prüfen Sie die normalen Folgepreise nach Angeboten und verwenden Sie dieselbe Währung.",
+    "Addieren Sie die Abos nach Zahlungsperiode und geben Sie nur die drei Summen ein.",
+    "Vergleichen Sie die Jahressumme und den Monatsdurchschnitt. Halten Sie Verlängerungsdaten separat fest."
+   ],
+   "Beispiel: 10 monatlich, 30 quartalsweise und 60 jährlich ergeben 120 + 120 + 60 = 300 pro Jahr, im Monatsdurchschnitt 25.",
+   "Password & ID Wallet erfasst einzelne Abos und Termine manuell. Dieser separate Rechner liest keine Konten, Rechnungen oder Zahlungsdaten."
+  ],
+  "fr": [
+   "Calculateur de budget d’abonnements mensuel et annuel",
+   "Calculez les coûts de plusieurs abonnements sans données de compte.",
+   "Additionnez les paiements mensuels, trimestriels et annuels dans la même devise. Le résultat donne le coût annuel et la moyenne mensuelle, pas le calendrier des prélèvements.",
+   [
+    "Vérifiez les prix normaux après les offres et utilisez une devise unique.",
+    "Additionnez les forfaits par fréquence et entrez uniquement les trois totaux.",
+    "Examinez le total annuel et la moyenne mensuelle ; conservez séparément les dates de renouvellement."
+   ],
+   "Exemple : 10 par mois, 30 par trimestre et 60 par an donnent 120 + 120 + 60 = 300 par an, soit 25 en moyenne par mois.",
+   "Password & ID Wallet enregistre manuellement les abonnements et leurs échéances. Ce calculateur indépendant ne lit pas vos comptes, factures ou identifiants de paiement."
+  ],
+  "es": [
+   "Calculadora de presupuesto mensual y anual de suscripciones",
+   "Calcula el coste de varios planes sin introducir proveedores o datos de cuenta.",
+   "Suma los pagos mensuales, trimestrales y anuales en la misma moneda. Obtendrás el total anual y el promedio mensual, no las fechas reales de los cobros.",
+   [
+    "Comprueba las tarifas normales tras las promociones y usa una sola moneda.",
+    "Agrupa las suscripciones por periodo e introduce solo los tres importes totales.",
+    "Revisa el total anual y promedio mensual; conserva las fechas reales de renovación por separado."
+   ],
+   "Ejemplo: 10 al mes, 30 por trimestre y 60 al año suman 120 + 120 + 60 = 300 al año, 25 al mes de promedio.",
+   "Password & ID Wallet registra manualmente planes y fechas. Esta calculadora independiente no consulta cuentas, facturas ni credenciales de pago."
+  ],
+  "pt-br": [
+   "Calculadora de gastos mensais e anuais com assinaturas",
+   "Calcule o custo de vários planos sem informar dados de conta ou nomes dos fornecedores.",
+   "Some os pagamentos mensais, trimestrais e anuais em uma mesma moeda. O resultado mostra custo anual e média mensal, não o calendário real de cobranças.",
+   [
+    "Confira os valores normais após as promoções e use uma única moeda.",
+    "Some planos mensais, trimestrais e anuais em grupos e informe apenas os três totais.",
+    "Revise o total anual e a média mensal; mantenha as datas de renovação separadamente."
+   ],
+   "Exemplo: R$ 10 mensais, R$ 30 trimestrais e R$ 60 anuais resultam em R$ 120 + R$ 120 + R$ 60 = R$ 300 ao ano, média de R$ 25 por mês.",
+   "Password & ID Wallet permite registrar assinaturas e renovações manualmente. Esta calculadora independente não lê contas, faturas ou dados de pagamento."
+  ],
+  "it": [
+   "Calcolatore del budget mensile e annuale degli abbonamenti",
+   "Calcola il costo di più piani senza digitare dati del conto.",
+   "Somma gli importi mensili, trimestrali e annuali nella stessa valuta. Il risultato indica il costo annuale e la media mensile, non le date reali di fatturazione.",
+   [
+    "Verifica i prezzi normali dopo le promozioni e usa una sola valuta.",
+    "Somma i piani per periodicità e inserisci soltanto i tre importi.",
+    "Controlla totale annuale e media mensile; conserva separatamente le date di rinnovo."
+   ],
+   "Esempio: 10 al mese, 30 al trimestre e 60 all’anno danno 120 + 120 + 60 = 300 l’anno, circa 25 al mese.",
+   "Password & ID Wallet registra manualmente piani e rinnovi. Questo calcolatore indipendente non legge conti, fatture o credenziali di pagamento."
+  ],
+  "sv": [
+   "Budgetkalkylator för månads- och årskostnader för abonnemang",
+   "Beräkna kostnaden för flera abonnemang utan att ange kontouppgifter.",
+   "Summera månads-, kvartals- och årsbetalningar i samma valuta. Resultatet visar årskostnad och månadssnitt, inte de faktiska betalningsdatumen.",
+   [
+    "Kontrollera ordinarie priser efter erbjudanden och använd en valuta.",
+    "Summera abonnemangen för varje betalningsperiod och ange bara de tre beloppen.",
+    "Granska årskostnad och månadssnitt. Spara förnyelsedatum separat."
+   ],
+   "Exempel: 10 per månad, 30 per kvartal och 60 per år blir 120 + 120 + 60 = 300 per år, i snitt 25 per månad.",
+   "Password & ID Wallet registrerar abonnemang och förnyelsedatum manuellt. Den här separata kalkylatorn läser inte konton, fakturor eller betalningsuppgifter."
+  ],
+  "da": [
+   "Budgetberegner for månedlige og årlige abonnementer",
+   "Beregn årsprisen for flere abonnementer uden kontooplysninger.",
+   "Summér månedlige, kvartalsvise og årlige beløb i samme valuta. Resultatet viser årspris og månedligt gennemsnit, ikke faktiske opkrævningsdatoer.",
+   [
+    "Kontrollér normalpriserne efter tilbud og brug samme valuta.",
+    "Summér abonnementerne pr. betalingsperiode og indtast kun de tre beløb.",
+    "Gennemgå årspris og månedligt gennemsnit, og gem faktiske fornyelsesdatoer separat."
+   ],
+   "Eksempel: 10 om måneden, 30 i kvartalet og 60 om året giver 120 + 120 + 60 = 300 årligt, dvs. 25 pr. måned i gennemsnit.",
+   "Password & ID Wallet registrerer abonnementer og fornyelser manuelt. Denne separate beregner læser ikke konti, fakturaer eller betalingsoplysninger."
+  ],
+  "nb": [
+   "Budsjettkalkulator for månedlige og årlige abonnementer",
+   "Regn ut årskostnaden for flere planer uten kontoopplysninger.",
+   "Summer månedlige, kvartalsvise og årlige beløp i samme valuta. Resultatet viser årskostnad og månedlig gjennomsnitt, ikke de virkelige trekkdatoene.",
+   [
+    "Kontroller normalprisene etter kampanjer og bruk samme valuta.",
+    "Summer planene per betalingsperiode og skriv bare inn de tre beløpene.",
+    "Gjennomgå årsbeløpet og månedsgjennomsnittet; oppbevar fornyelsesdatoer separat."
+   ],
+   "Eksempel: 10 månedlig, 30 kvartalsvis og 60 årlig gir 120 + 120 + 60 = 300 per år, i gjennomsnitt 25 per måned.",
+   "Password & ID Wallet registrerer abonnementer og fornyelsesdatoer manuelt. Denne separate kalkulatoren leser ikke kontoer, fakturaer eller betalingsopplysninger."
+  ],
+  "fi": [
+   "Tilauspalveluiden kuukausi- ja vuosibudjettilaskuri",
+   "Laske useiden tilausten vuotuinen kustannus ilman tilitietoja.",
+   "Laske yhteen kuukausittaiset, neljännesvuosittaiset ja vuosittaiset maksut samassa valuutassa. Tulos on vuosikustannus ja kuukausikeskiarvo, ei todellinen maksuaikataulu.",
+   [
+    "Tarkista normaalit hinnat kampanjan jälkeen ja käytä yhtä valuuttaa.",
+    "Summaa tilaukset omiin maksujaksoihinsa ja syötä vain kolme summaa.",
+    "Tarkista vuosikustannus ja kuukausikeskiarvo; säilytä todelliset uusimispäivät erikseen."
+   ],
+   "Esimerkki: 10 kuukaudessa, 30 neljännesvuodessa ja 60 vuodessa tarkoittavat 120 + 120 + 60 = 300 vuodessa, keskimäärin 25 kuukaudessa.",
+   "Password & ID Wallet tallentaa yksittäisiä tilauksia ja päivämääriä käsin. Erillinen laskuri ei lue tilejä, laskuja tai maksutietoja."
+  ],
+  "pl": [
+   "Kalkulator miesięcznego i rocznego budżetu subskrypcji",
+   "Oblicz koszt kilku planów bez nazw usługodawców i danych konta.",
+   "Zsumuj miesięczne, kwartalne i roczne płatności w jednej walucie. Wynik podaje koszt roczny i średnią miesięczną, a nie rzeczywiste daty płatności.",
+   [
+    "Sprawdź normalne ceny po promocjach i używaj tej samej waluty.",
+    "Zsumuj plany według okresów i wpisz tylko trzy sumy.",
+    "Przejrzyj sumę roczną oraz średnią miesięczną; aktualne daty odnowienia zapisz osobno."
+   ],
+   "Przykład: 10 miesięcznie, 30 kwartalnie i 60 rocznie to 120 + 120 + 60 = 300 rocznie, średnio 25 miesięcznie.",
+   "Password & ID Wallet ręcznie zapisuje subskrypcje i terminy. Ten osobny kalkulator nie czyta kont, faktur ani danych płatniczych."
+  ]
  }
 }

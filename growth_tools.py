@@ -1,5 +1,6 @@
 """Anonymous client-side calculators; no storage, transmission or external script."""
 import html,json
+from growth_budget import budget_tool
 LABELS={
 'en':['Monthly price','Annual price','Annual total if paid monthly','Annual plan price','Monthly total minus annual plan','Expiry date','Review lead days','Days remaining (negative = expired)','Personal review date','Calculate','Enter valid nonnegative amounts or dates.'],
 'de':['Monatspreis','Jahrespreis','Jahressumme bei Monatszahlung','Jahresabo','Monatssumme minus Jahresabo','Ablaufdatum','Vorlauf in Tagen','Resttage (negativ = abgelaufen)','Persönlicher Prüftermin','Berechnen','Gültige nichtnegative Beträge oder Daten eingeben.'],
@@ -26,6 +27,7 @@ LABELS={
 'zh-hant':['月費','年費','按月付費的全年總額','年費方案總額','月費全年總額減去年費','到期日期','提前檢查天數','剩餘天數（負數表示已過期）','個人檢查日期','計算','請輸入有效日期或非負金額。']
 }
 def tool(slug,lang):
+    if slug=="subscription-budget-calculator": return budget_tool(lang)
     if slug not in ('monthly-yearly-subscription-calculator','document-expiry-date-calculator'): return ''
     L=LABELS[lang]; h=html.escape
     calc=slug.startswith('monthly')

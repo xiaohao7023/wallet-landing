@@ -34,12 +34,14 @@ def feature_generate(root):
   switch=" · ".join(f'<a href="{path_for(code,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())
   orig=root/original/"index.html"
   text=orig.read_text()
-  # Idempotent, do not change existing original copy.
-  text=re.sub(r'\n?<link data-growth-feature="1"[^>]*>', '',text)
-  text=re.sub(r'<section id="feature-language-switch">.*?</section>','',text,flags=re.S)
-  assert "</head>" in text and "<footer>" in text
-  text=text.replace("</head>","\n"+alt+"\n</head>",1).replace("<footer>",f'<section id="feature-language-switch"><div class="wrap"><h2>Languages</h2><p>{switch}</p></div></section><footer>',1)
-  orig.write_text(text)
+  # Do not rewrite an existing English page if its language links are already current.
+  language_section=f'<section id="feature-language-switch"><div class="wrap"><h2>Languages</h2><p>{switch}</p></div></section>'
+  if alt not in text or language_section not in text:
+   text=re.sub(r'\n?<link data-growth-feature="1"[^>]*>', '',text)
+   text=re.sub(r'<section id="feature-language-switch">.*?</section>','',text,flags=re.S)
+   assert "</head>" in text and "<footer>" in text
+   text=text.replace("</head>","\n"+alt+"\n</head>",1).replace("<footer>",language_section+"<footer>",1)
+   orig.write_text(text)
   for lang,strings in content.items():
    title,lead,operation,limit=strings[code]
    native,home,guideslabel,steps,example,applabel,sourcelabel,relatedlabel,download=LOCALES[lang]
