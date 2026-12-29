@@ -7,6 +7,9 @@ LABELS={
 'fr':['Prix mensuel','Prix annuel','Total annuel en mensualités','Prix du forfait annuel','Total en mensualités moins forfait annuel','Date d’expiration','Délai de vérification (jours)','Jours restants (négatif = expiré)','Date de vérification personnelle','Calculer','Saisissez des montants positifs ou nuls, ou des dates valides.'],
 'es':['Precio mensual','Precio anual','Total anual pagando por mes','Precio del plan anual','Total mensualizado menos plan anual','Fecha de caducidad','Días de margen','Días restantes (negativo = vencido)','Fecha de revisión personal','Calcular','Introduce importes no negativos o fechas válidas.'],
 'zh-hans':['月费','年费','按月付费的全年总额','年费方案总额','月费全年总额减去年费','到期日期','提前检查天数','剩余天数（负数表示已过期）','个人检查日期','计算','请输入有效日期或非负金额。'],
+'pt-br':['Preço mensal','Preço anual','Total anual pagando por mês','Preço do plano anual','Total mensalizado menos preço anual','Data de validade','Dias de antecedência','Dias restantes (negativo = vencido)','Data pessoal de revisão','Calcular','Informe valores não negativos ou datas válidas.'],
+'it':['Prezzo mensile','Prezzo annuale','Totale annuo pagando ogni mese','Costo del piano annuale','Totale delle mensilità meno prezzo annuale','Data di scadenza','Giorni di anticipo','Giorni rimanenti (negativo = scaduto)','Data personale di controllo','Calcola','Inserisci date valide o importi non negativi.'],
+'ko':['월간 요금','연간 요금','매월 결제 시 연간 합계','연간 요금제 가격','월간 요금 연간 합계 − 연간 가격','만료 날짜','사전 확인 일수','남은 일수 (음수 = 만료)','개인 확인일','계산','유효한 날짜 또는 0 이상 금액을 입력하세요.'],
 'zh-hant':['月費','年費','按月付費的全年總額','年費方案總額','月費全年總額減去年費','到期日期','提前檢查天數','剩餘天數（負數表示已過期）','個人檢查日期','計算','請輸入有效日期或非負金額。']
 }
 def tool(slug,lang):
