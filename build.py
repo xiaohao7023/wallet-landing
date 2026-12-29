@@ -603,3 +603,6 @@ print("sitemap+robots done,", len(paths), "urls")
 # Individually authored localized growth guides
 from growth_guides import generate
 generate(ROOT)
+
+from growth_features import feature_generate
+feature_generate(ROOT)

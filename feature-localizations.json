@@ -1,0 +1,1630 @@
+{
+ "sv": {
+  "01": [
+   "Organisera identitetshandlingar i mobilen",
+   "Sortera pass, ID-kort, körkort och medlemskort med nödvändiga foton, nummer och giltighetsdatum.",
+   "Lägg till ett dokument du ofta använder, välj kategori och ange de uppgifter du behöver. Sök efter posten i stället för att leta i fotogalleriet.",
+   "En privat referens är inte en officiell digital identitetshandling. Kontrollera om mottagaren accepterar ett foto."
+  ],
+  "02": [
+   "Ordna privata dokument",
+   "Samla certifikat, försäkringspapper och viktiga handlingar som separata poster i stället för en blandad fotomapp.",
+   "Ange tydliga titlar, kategorier och nödvändiga anteckningar. Lägg till datum när det är relevant och bevara viktiga original separat.",
+   "Appen ersätter inte officiella handlingar eller nödvändiga original. Undvik onödiga kopior av känsliga uppgifter."
+  ],
+  "03": [
+   "Hantera abonnemang och förnyelser manuellt",
+   "Samla kostnader, betalningsperioder och nästa förnyelse utan att koppla ett bankkonto.",
+   "Skapa en post per abonnemang utifrån kvittot, och anteckna nästa datum. Vill du avsluta, gör det hos leverantören som debiterar.",
+   "Appen upptäcker inte abonnemang automatiskt, läser inte fakturor och genomför inte betalningar eller uppsägningar."
+  ],
+  "04": [
+   "Organisera dokument per familjemedlem",
+   "Tilldela varje dokument rätt person för att hitta det lättare.",
+   "Hantera familjemedlemmar i inställningarna och koppla rätt person till dokumentet. Använd tydliga namn och lägg till relevanta giltighetsdatum.",
+   "Spara enbart uppgifter du har rätt att hantera. Detta är lokal sortering, inte ett delat konto eller synkronisering mellan enheter."
+  ],
+  "05": [
+   "Spara och hitta information på enheten",
+   "Privata poster på iPhone och iPad kan hanteras offline utan registrering eller molnsynkronisering.",
+   "Lägg till nödvändiga uppgifter i förväg och sök bland sparade poster utan nät. Förbered en egen säkerhetskopia vid byte eller förlust av enhet.",
+   "Lokal lagring är ingen absolut säkerhetsgaranti. Skydda enheten och exportfilerna; utan säkerhetskopia är återställning inte garanterad."
+  ],
+  "06": [
+   "Lås appen med Face ID",
+   "På kompatibla enheter kan du aktivera Face ID-lås i appens inställningar för att skydda åtkomsten.",
+   "Kontrollera enhetens biometriska inställningar, aktivera låset och öppna appen igen för att kontrollera funktionen. Följ instruktionerna på skärmen om autentiseringen misslyckas.",
+   "Låset ersätter inte enhetssäkerhet eller säkerhetskopia och garanterar inte separat kryptering av varje fil."
+  ],
+  "07": [
+   "Påminnelser om utgångsdatum och förnyelse",
+   "Dokuments giltighet och återkommande abonnemangs datum kan ge lokala påminnelser.",
+   "Ange korrekt datum, aktivera påminnelsen för posten och tillåt notiser på enheten. Uppdatera posten när datumet ändras.",
+   "Tidsmarginalen beror på typ och inställningar. Appen förnyar inte dokument, gör inte betalningar och säger inte upp tjänster."
+  ],
+  "08": [
+   "Förvara och hantera säkerhetskopior",
+   "Exportera en .pvault-fil för egen förvaring och senare import.",
+   "Exportera i inställningarna, välj en plats du kontrollerar och notera datumet. Exportera på nytt efter viktiga ändringar.",
+   "Detta är inte löpande molnsynkronisering och ingen garanti för att varje export har ett användarlösenord. Behandla filerna som konfidentiella."
+  ],
+  "09": [
+   "Lösenord och ID-handlingar i samma app",
+   "Organisera inloggningar och dokument som olika sökbara poster.",
+   "Konton kan innehålla webbplats, användarnamn och lösenord; handlingar kan innehålla nödvändiga nummer, foton, datum och ägare. Kontrollera rätt post före kopiering.",
+   "Appen stöder manuell registrering, sökning och kopiering. Den ändrar inte externa lösenord, loggar inte in åt dig och lovar ingen synkronisering."
+  ],
+  "10": [
+   "Vanliga frågor om lokala poster",
+   "För iPhone och iPad, utan konto och registrering. Du lägger in och söker upp informationen på enheten.",
+   "Exportera säkerhetskopian före enhetsbyte och följ importanvisningarna. Tillåt notiser för påminnelser. Gratis nedladdning; aktuella köp i appen och priser visas i App Store.",
+   "Utan säkerhetskopia efter enhetsförlust är återställning inte garanterad. Appen förnyar eller avslutar inte externa tjänster."
+  ],
+  "11": [
+   "Exportera och importera säkerhetskopian",
+   "Använd export- och importalternativen i inställningarna för att förvara .pvault-filen på en plats du kontrollerar.",
+   "Exportera före enhetsbyte och kontrollera filens plats. På nya enheten väljer du filen vid import och granskar förhandsvisningen före sammanfogning eller ersättning. Ersättning skriver över befintliga poster; säkerhetskopiera dem först.",
+   "Vid importfel behåll originalfilen, kontrollera format och åtkomst. Radera inte gamla uppgifter eller kopior förrän innehållet på nya enheten är verifierat."
+  ],
+  "12": [
+   "Ta bort dina lokala uppgifter",
+   "Det finns inget registrerat konto att stänga. Att ta bort appen och att ta bort exporterade kopior är olika steg.",
+   "Avgör först om en kopia behövs. Välj Radera app i iOS, inte enbart Avlasta app. Hantera exporterade filer och enhetsbackuper separat.",
+   "Lokala data kan vara omöjliga att återskapa efter radering. Kopior på andra platser eller i enhetsbackuper försvinner inte automatiskt."
+  ]
+ },
+ "pl": {
+  "01": [
+   "Organizowanie dokumentów tożsamości na telefonie",
+   "Uporządkuj dowody osobiste, paszporty, prawa jazdy i karty członkowskie wraz z niezbędnymi zdjęciami, numerami i terminami.",
+   "Dodaj często używany dokument, wybierz kategorię i wpisz potrzebne dane. Znajdź wpis przez wyszukiwanie zamiast przeszukiwania galerii zdjęć.",
+   "To prywatna referencja, nie oficjalny dokument cyfrowy. Sprawdź u instytucji, czy akceptuje zdjęcie."
+  ],
+  "02": [
+   "Organizowanie prywatnych dokumentów",
+   "Zapisuj certyfikaty, polisy i ważne dokumenty w oddzielnych wpisach zamiast w zbiorze pomieszanych zdjęć.",
+   "Nadaj rozpoznawalny tytuł, kategorię i potrzebne notatki. Jeśli dokument ma termin ważności, dodaj go; ważne oryginały przechowuj osobno.",
+   "Aplikacja nie zastępuje oficjalnych dokumentów i wymaganych oryginałów. Nie twórz zbędnych kopii danych wrażliwych."
+  ],
+  "03": [
+   "Ręczne zarządzanie subskrypcjami",
+   "Rejestruj koszty, cykle i daty odnowienia bez łączenia konta bankowego.",
+   "Według rzeczywistych rachunków twórz osobne wpisy planów z następną datą odnowienia. Anuluj w razie potrzeby u dostawcy, który pobiera opłaty.",
+   "Aplikacja nie wykrywa subskrypcji automatycznie, nie odczytuje faktur i nie wykonuje płatności ani anulowania."
+  ],
+  "04": [
+   "Dokumenty dla członków rodziny",
+   "Przypisuj dokumenty do osób, których dotyczą, aby łatwiej je odnaleźć.",
+   "Zarządzaj członkami w ustawieniach i przypisz dokument do odpowiedniej osoby. Stosuj rozróżnialne nazwy i istotne daty ważności.",
+   "Zapisuj tylko dane, do których zarządzania masz uprawnienia. To organizacja lokalna, a nie wspólne konto czy synchronizacja urządzeń."
+  ],
+  "05": [
+   "Przechowywanie i wyszukiwanie danych na urządzeniu",
+   "Prywatne wpisy na iPhonie i iPadzie można obsługiwać offline, bez konta i synchronizacji w chmurze.",
+   "Zapisz potrzebne dane zawczasu i wyszukuj istniejące wpisy bez sieci. Przygotuj własną kopię na wypadek wymiany lub zgubienia urządzenia.",
+   "Lokalna pamięć nie oznacza całkowitego bezpieczeństwa. Chroń urządzenie i eksportowane pliki; bez kopii odzyskanie nie jest gwarantowane."
+  ],
+  "06": [
+   "Blokada aplikacji za pomocą Face ID",
+   "Na zgodnym urządzeniu włącz blokadę Face ID w ustawieniach aplikacji, aby chronić dostęp.",
+   "Sprawdź ustawienia biometrii urządzenia, aktywuj blokadę i ponownie otwórz aplikację, aby przetestować działanie. Przy nieudanym uwierzytelnieniu postępuj według wskazówek na ekranie.",
+   "Blokada nie zastępuje zabezpieczenia urządzenia i kopii ani nie gwarantuje odrębnego szyfrowania każdego pliku."
+  ],
+  "07": [
+   "Przypomnienia o ważności i odnowieniu",
+   "Daty wygaśnięcia dokumentów i odnowienia subskrypcji mogą służyć do lokalnych przypomnień.",
+   "Wpisz prawdziwą datę, włącz przypomnienie w danej pozycji oraz pozwól na powiadomienia urządzenia. Przy zmianie daty zaktualizuj wpis.",
+   "Wyprzedzenie zależy od typu pozycji i ustawień. Aplikacja nie odnawia dokumentów, nie realizuje płatności ani nie anuluje usług."
+  ],
+  "08": [
+   "Przechowywanie i zarządzanie plikami kopii",
+   "Plik .pvault można wyeksportować do samodzielnego przechowania i późniejszego importu.",
+   "Wykonaj eksport z ustawień, wybierz miejsce pod swoją kontrolą i zapisz datę utworzenia. Po dużych zmianach zrób nowy eksport.",
+   "To nie jest stała synchronizacja z chmurą i nie ma gwarancji, że każda kopia ma własne hasło użytkownika. Traktuj kopie jako pliki poufne."
+  ],
+  "09": [
+   "Hasła i dokumenty tożsamości w jednej aplikacji",
+   "Organizuj dane logowania i dokumenty jako odmienne wpisy, wyszukiwane po nazwie.",
+   "Dla konta zapisz stronę, użytkownika i hasło, a dla dokumentu niezbędny numer, zdjęcia, ważność i właściciela. Sprawdź właściwy wpis przed kopiowaniem.",
+   "Aplikacja obsługuje ręczny zapis, wyszukiwanie i kopiowanie. Nie zmienia haseł w usługach, nie loguje się za użytkownika i nie obiecuje synchronizacji."
+  ],
+  "10": [
+   "Najczęstsze pytania o lokalne dane",
+   "Aplikacja na iPhone i iPada, bez rejestracji i konta, pozwala ręcznie zapisywać i wyszukiwać dane na urządzeniu.",
+   "Przed wymianą urządzenia wyeksportuj kopię i postępuj zgodnie z komunikatami importu. Włącz powiadomienia dla przypomnień. Pobranie jest bezpłatne, bieżące zakupy i ceny sprawdzisz w App Store.",
+   "Bez kopii odzyskanie danych po utracie urządzenia nie jest gwarantowane. Aplikacja nie odnawia ani nie anuluje zewnętrznych usług."
+  ],
+  "11": [
+   "Eksportowanie i importowanie kopii zapasowej",
+   "Użyj eksportu i importu w ustawieniach, aby przechować .pvault w miejscu pod własną kontrolą.",
+   "Przed zmianą telefonu wyeksportuj plik i sprawdź jego położenie. Na nowym urządzeniu wskaż plik, sprawdź podgląd i wybierz scalanie lub zastępowanie. Zastępowanie nadpisuje obecne dane, najpierw przygotuj ich kopię.",
+   "Przy błędzie zachowaj pierwotny plik i zweryfikuj format oraz dostęp. Nie usuwaj starych danych ani kopii przed sprawdzeniem odtworzonych wpisów."
+  ],
+  "12": [
+   "Jak usunąć własne dane lokalne",
+   "Nie ma zarejestrowanego konta do zamknięcia, a usunięcie aplikacji i wyeksportowanych kopii to osobne czynności.",
+   "Zdecyduj najpierw, czy potrzebujesz kopii. W iOS wybierz Usuń aplikację, a nie tylko odinstaluj z zachowaniem danych. Osobno zarządzaj eksportami i kopiami urządzenia.",
+   "Po usunięciu lokalne dane mogą być nie do odzyskania. Kopie w innych miejscach albo kopiach urządzenia nie znikają automatycznie."
+  ]
+ },
+ "ja": {
+  "01": [
+   "スマートフォンで身分証明書を整理する",
+   "身分証、パスポート、運転免許証、会員証などの必要な写真、番号、有効期限を種類別にまとめます。",
+   "よく使う証明書を1件追加し、分類と必要な情報を入力します。写真を必要に応じて保存し、アルバムではなく記録を検索できます。",
+   "自分用の参照記録であり、公的な電子証明書ではありません。写真が受理されるかは提出先に確認してください。"
+  ],
+  "02": [
+   "重要な書類を個人用の記録に整理",
+   "証明書、保険契約などをそれぞれ記録にして、写真の混在を避けます。",
+   "分かりやすいタイトルと分類、必要なメモを入力し、期限のある書類には日付を設定します。重要な原本は別に保管してください。",
+   "公的な証明書や法的な原本の代わりにはなりません。不要な機密情報は保存しないようにしましょう。"
+  ],
+  "03": [
+   "サブスクリプションと更新日の手動管理",
+   "各サービスの料金、請求周期と更新日を銀行口座に接続せず整理します。",
+   "実際の領収書を確認し、各プランの名前、料金、周期、次回更新日を記録します。解約は請求元のサービスで行ってください。",
+   "契約の自動検出、請求履歴の取得、決済や解約手続きは行いません。"
+  ],
+  "04": [
+   "家族の書類を持ち主ごとに整理",
+   "家族の証明書などをそれぞれの持ち主と関連付けて、必要な情報を見つけやすくします。",
+   "設定でメンバーを管理し、書類に該当のメンバーを設定します。区別しやすい名称を使用し、更新が必要なら有効期限も記録します。",
+   "管理する権限のある情報のみ保存してください。端末内での分類であり、共有アカウントや端末間同期ではありません。"
+  ],
+  "05": [
+   "端末内で書類とログイン情報を保存",
+   "iPhoneやiPadで登録不要の個人用記録を作成し、クラウド同期なしでオフライン検索できます。",
+   "出発前に必要な情報を端末に登録してください。機種変更や紛失に備え、自分でエクスポートしたバックアップを用意しましょう。",
+   "端末内保存は完全な安全を保証しません。端末のアクセスとバックアップを保護し、バックアップがない場合は復元できない可能性があります。"
+  ],
+  "06": [
+   "Face IDロックの使い方",
+   "対応端末でFace IDロックを有効にし、アプリを開くときのアクセスを保護します。",
+   "端末の生体認証設定を確認してからアプリ設定でロックを有効にします。一度アプリを離れて開き直し、動作を確認してください。認証に失敗した場合は画面の案内に従います。",
+   "端末の保護やバックアップの代わりにはなりません。ロックが個々のファイルの暗号化を意味するわけではありません。"
+  ],
+  "07": [
+   "証明書の有効期限とサブスクの更新通知",
+   "保存した書類の期限や定期契約の更新日をもとに端末上の通知を利用できます。",
+   "正しい有効期限または次回更新日を記録し、その記録の通知を有効にします。端末の通知も許可し、日付が変わったら記録を更新します。",
+   "通知の先行日数は種類や設定によります。書類の更新、料金の支払い、契約の解約は行いません。"
+  ],
+  "08": [
+   "バックアップファイルの保管と管理",
+   ".pvaultファイルをアプリからエクスポートし、自分で保管して後からインポートできます。",
+   "設定からエクスポートし、自分が管理できる場所に保管します。作成日を確認し、大切な記録を変更した後は再度エクスポートします。",
+   "クラウドとの常時同期ではなく、各バックアップにユーザーのパスワードが必ず付くわけではありません。機密ファイルとして保護してください。"
+  ],
+  "09": [
+   "ログイン情報と身分証を1つのアプリで管理",
+   "アカウントの記録と書類の記録を分けて作り、名前で検索できます。",
+   "アカウントにサイト、ユーザー名、パスワードを登録し、書類には必要な番号、写真、有効期限と持ち主を記録します。コピーする前に対象が正しいか確認します。",
+   "手動登録、検索とコピーの機能です。サービスのパスワード変更や自動ログイン、端末間同期は保証しません。"
+  ],
+  "10": [
+   "よくある質問：端末内の記録について",
+   "iPhoneとiPad向けで、アカウント登録は不要です。手動で記録し、検索できます。",
+   "機種変更の前にバックアップをエクスポートし、新端末でインポートします。通知を使う場合は端末の許可設定を確認してください。無料ダウンロードで、アプリ内課金は最新App Store表示を確認してください。",
+   "遠隔アカウントやクラウド同期はないため、端末紛失後の復元は保証できません。契約更新や解約を代理で行いません。"
+  ],
+  "11": [
+   "バックアップのエクスポートとインポート方法",
+   "アプリ設定のエクスポートとインポートで、自分が管理できる場所に.pvaultファイルを保管します。",
+   "機種変更前にファイルを作成し場所を確認します。新端末でアプリを入れ、インポート時にファイルを選び、プレビュー後にマージまたは置き換えを選択します。置き換えは現在の記録を上書きするので別にバックアップしてください。",
+   "インポートに失敗しても元ファイルを残し、形式やアクセス権を確認します。新端末の内容が揃うまで旧端末や旧バックアップを消さないでください。"
+  ],
+  "12": [
+   "端末内の個人データを削除する",
+   "アカウント登録は不要で、アプリ削除と外部に書き出したファイルの削除は別の操作です。",
+   "消去する前にバックアップを残すか判断します。iOSでAppを取り除くのではなく「Appを削除」を選び、書き出したファイルと端末バックアップは個別に管理してください。",
+   "消去後に端末の記録を復元できない場合があります。他の場所のコピーや端末バックアップまで自動的に消えるとは限りません。"
+  ]
+ },
+ "fr": {
+  "01": [
+   "Classer ses pièces d’identité sur iPhone",
+   "Organisez cartes d’identité, passeports, permis et cartes de membre avec les photos, références et dates de validité nécessaires.",
+   "Ajoutez un document courant, choisissez sa catégorie et renseignez les données utiles. Recherchez ensuite la fiche plutôt que de parcourir la galerie photo.",
+   "Une fiche privée n’est pas un titre d’identité numérique officiel. Vérifiez auprès de l’organisme si une photo est acceptée."
+  ],
+  "02": [
+   "Organiser ses documents privés",
+   "Regroupez attestations, contrats d’assurance et autres papiers en fiches distinctes au lieu d’une galerie encombrée.",
+   "Donnez un titre reconnaissable, une catégorie et des notes utiles à chaque document. Ajoutez une date lorsqu’elle est pertinente et gardez les originaux importants séparément.",
+   "Ce rangement ne remplace pas les pièces officielles ou les originaux requis. N’ajoutez pas de copies sensibles superflues."
+  ],
+  "03": [
+   "Suivi manuel des abonnements et renouvellements",
+   "Conservez les coûts, périodicités et échéances sans connexion à votre compte bancaire.",
+   "Créez une fiche pour chaque plan à partir du reçu réel, avec son prix et sa prochaine échéance. Pour résilier, passez par le fournisseur qui facture.",
+   "L’application ne découvre pas automatiquement les abonnements, ne lit pas les factures et n’exécute ni paiement ni résiliation."
+  ],
+  "04": [
+   "Classer les documents des membres de la famille",
+   "Attribuez les documents aux personnes concernées pour les retrouver facilement.",
+   "Gérez les membres dans les réglages puis associez chaque document à son propriétaire. Employez des noms distinctifs et indiquez les échéances pertinentes.",
+   "Ne conservez que les données que vous êtes autorisé à gérer. Ce classement local ne crée pas de compte partagé ni de synchronisation entre appareils."
+  ],
+  "05": [
+   "Conserver ses informations sur l’appareil",
+   "Les fiches sur iPhone et iPad sont utilisables hors ligne, sans inscription ni synchronisation en ligne.",
+   "Enregistrez les informations utiles avant un déplacement et recherchez les fiches existantes sans réseau. Préparez une sauvegarde personnelle en cas de changement ou de perte d’appareil.",
+   "Le stockage local n’est pas une garantie absolue. Protégez l’accès à votre appareil et les fichiers exportés ; sans sauvegarde, la restauration n’est pas garantie."
+  ],
+  "06": [
+   "Verrouiller l’application avec Face ID",
+   "Sur les appareils compatibles, activez Face ID dans les réglages de l’application pour protéger l’accès à son contenu.",
+   "Vérifiez les réglages biométriques de l’appareil, activez le verrou puis rouvrez l’application pour contrôler son fonctionnement. En cas d’échec d’authentification, suivez les indications à l’écran.",
+   "Le verrou ne remplace pas la sécurité de l’appareil ni la sauvegarde et ne garantit pas le chiffrement indépendant de chaque fichier."
+  ],
+  "07": [
+   "Rappels d’expiration et de renouvellement",
+   "Les dates de validité des documents et de renouvellement des abonnements peuvent servir à des rappels locaux.",
+   "Saisissez la bonne date, activez le rappel de la fiche et autorisez les notifications sur l’appareil. Mettez la fiche à jour après un changement réel.",
+   "Le délai dépend du type de fiche et des réglages. L’application ne renouvelle pas les documents et n’effectue ni paiement ni résiliation."
+  ],
+  "08": [
+   "Conserver et gérer un fichier de sauvegarde",
+   "L’export .pvault permet de conserver les fiches et de les importer ultérieurement.",
+   "Exportez depuis les réglages et rangez le fichier dans un emplacement que vous maîtrisez. Notez la date et refaites un export après une modification importante.",
+   "Il ne s’agit pas d’une synchronisation permanente dans le cloud. Tous les exports ne sont pas nécessairement protégés par un mot de passe personnel ; traitez les sauvegardes comme des fichiers confidentiels."
+  ],
+  "09": [
+   "Identifiants et pièces d’identité dans la même application",
+   "Créez des fiches distinctes pour les accès et les documents, consultables par recherche.",
+   "Pour un compte, notez le site, l’utilisateur et le mot de passe ; pour un document, conservez les références nécessaires, photos, dates et propriétaire. Vérifiez la bonne fiche avant de copier.",
+   "L’application propose une saisie manuelle, la recherche et la copie. Elle ne change pas vos mots de passe externes et ne promet pas de connexion automatique ou de synchronisation."
+  ],
+  "10": [
+   "Questions fréquentes sur les fiches locales",
+   "Disponible sur iPhone et iPad, sans compte ; les informations sont saisies et recherchées sur l’appareil.",
+   "Exportez une sauvegarde avant un changement d’appareil et suivez les indications d’importation. Autorisez les notifications si vous souhaitez des rappels. Téléchargement gratuit, achats intégrés et tarifs actuels sur l’App Store.",
+   "Sans sauvegarde, la restauration après perte de l’appareil n’est pas garantie. Aucun abonnement externe n’est renouvelé ou résilié par l’application."
+  ],
+  "11": [
+   "Exporter et importer sa sauvegarde",
+   "Les réglages permettent d’exporter et d’importer votre fichier .pvault dans un emplacement que vous contrôlez.",
+   "Sur l’ancien appareil, exportez la sauvegarde et vérifiez où se trouve le fichier. Sur le nouveau, ouvrez l’import, choisissez le fichier et examinez l’aperçu avant de choisir fusionner ou remplacer. Remplacer écrase les données présentes : sauvegardez-les séparément.",
+   "Si l’import échoue, conservez le fichier d’origine et vérifiez son format et son accès. N’effacez pas l’ancien appareil avant de vérifier les données restaurées."
+  ],
+  "12": [
+   "Supprimer ses données locales",
+   "Il n’y a pas de compte à fermer. Supprimer l’application et effacer des sauvegardes exportées sont deux démarches distinctes.",
+   "Décidez d’abord si une sauvegarde est nécessaire. Dans iOS, choisissez Supprimer l’app et non simplement Décharger l’app ; gérez les fichiers exportés et sauvegardes d’appareil séparément.",
+   "Après suppression, les données locales peuvent être irrécupérables. Les copies conservées ailleurs et les sauvegardes d’appareil ne sont pas automatiquement supprimées."
+  ]
+ },
+ "tr": {
+  "01": [
+   "Kimlik belgelerini telefonda düzenleme",
+   "Kimlik kartı, pasaport, ehliyet ve üyelik kartlarının gerekli fotoğraf, numara ve geçerlilik tarihlerini türüne göre düzenleyin.",
+   "Sık kullanılan bir belgeyi ekleyin, kategorisini seçin ve gerekli bilgileri girin. Fotoğraf galerisinde dolaşmak yerine kaydı arayarak bulun.",
+   "Bu kişisel bir referanstır, resmî dijital kimlik değildir. Fotoğrafın kabul edilip edilmediğini ilgili kurumdan öğrenin."
+  ],
+  "02": [
+   "Kişisel belgeleri düzenleme",
+   "Sertifikaları, poliçeleri ve önemli evrakı karışık fotoğraflar yerine ayrı kayıtlar olarak saklayın.",
+   "Her belgeye tanınabilir bir başlık, kategori ve gerekli notları ekleyin. Geçerlilik süresi varsa tarihini girin, önemli orijinalleri ayrıca koruyun.",
+   "Resmî belgelerin veya gerekli orijinallerin yerine geçmez. Gereksiz hassas bilgi kopyaları oluşturmayın."
+  ],
+  "03": [
+   "Abonelikleri ve yenileme tarihlerini elle yönetme",
+   "Banka hesabınıza bağlanmadan fiyatları, ödeme dönemlerini ve yenileme tarihlerini kaydedin.",
+   "Gerçek makbuza göre her plan için bir kayıt oluşturun, sonraki yenilemeyi yazın. İptal etmek isterseniz faturayı kesen sağlayıcıdan işlem yapın.",
+   "Abonelikleri otomatik bulmaz, faturaları okumaz, ödeme yapmaz veya hizmetleri iptal etmez."
+  ],
+  "04": [
+   "Aile bireylerine göre belgeleri düzenleme",
+   "Belgelere doğru sahipleri ekleyerek ihtiyaç duyulan bilgileri kolayca bulun.",
+   "Ayarlarda üyeleri yönetin ve kayıtları ilgili kişiyle ilişkilendirin. Ayırt edilebilir adlar kullanın ve gerekiyorsa geçerlilik tarihini ekleyin.",
+   "Yalnızca yönetme hakkınız olan bilgileri saklayın. Bu cihaz içi sınıflandırma, paylaşılan hesap veya cihaz senkronizasyonu değildir."
+  ],
+  "05": [
+   "Bilgileri cihazda saklama ve arama",
+   "iPhone ve iPad'deki kişisel kayıtlar üyelik açmadan ve bulut senkronizasyonu olmadan çevrimdışı kullanılabilir.",
+   "Dışarı çıkmadan gerekli bilgileri cihazınıza kaydedin. Cihaz değiştirme veya kaybetme durumuna karşı kendi yedeğinizi hazırlayın.",
+   "Yerel saklama mutlak güvenlik garantisi değildir. Cihaz erişimini ve dışa aktarılan dosyaları koruyun; yedek yoksa geri yükleme garanti edilmez."
+  ],
+  "06": [
+   "Uygulamayı Face ID ile kilitleme",
+   "Uyumlu cihazlarda uygulama ayarlarından Face ID kilidini etkinleştirerek erişimi koruyabilirsiniz.",
+   "Cihazın biyometrik ayarını doğrulayın, kilidi açın ve uygulamayı yeniden açarak çalışmasını kontrol edin. Kimlik doğrulama başarısız olursa ekrandaki yönlendirmeyi izleyin.",
+   "Kilit cihaz güvenliğinin veya yedeklemenin yerini almaz ve her dosyanın ayrı şifrelendiğini garanti etmez."
+  ],
+  "07": [
+   "Belge bitişi ve abonelik yenileme hatırlatmaları",
+   "Belge geçerlilik tarihleri ve düzenli abonelik yenilemeleri cihazda yerel hatırlatmalar sağlayabilir.",
+   "Doğru tarihi yazın, ilgili kaydın hatırlatmasını etkinleştirin ve cihaz bildirimlerine izin verin. Tarih değiştiğinde kaydı da güncelleyin.",
+   "Hatırlatma süresi kayıt türüne ve ayarlara bağlıdır. Uygulama belge yenilemez, ödeme yapmaz veya hizmet iptal etmez."
+  ],
+  "08": [
+   "Yedek dosyasını saklama ve yönetme",
+   "Kendi arşiviniz için .pvault dosyası dışa aktarabilir, daha sonra içe aktarabilirsiniz.",
+   "Ayarlardan dışa aktarın, denetiminizdeki bir konuma kaydedin ve tarihi not edin. Önemli değişikliklerden sonra yeni yedek oluşturun.",
+   "Bu, sürekli bulut senkronizasyonu veya her dosyanın kullanıcı parolasıyla korunduğu anlamına gelmez. Yedekleri gizli dosya olarak koruyun."
+  ],
+  "09": [
+   "Parolalar ve kimlik belgeleri aynı uygulamada",
+   "Hesap bilgilerini ve belgeleri ayrı kayıtlar hâlinde düzenleyin ve adla arayın.",
+   "Hesap için site, kullanıcı adı ve parola; belge için gerekli numara, fotoğraf, geçerlilik ve sahibini yazın. Kopyalamadan önce doğru kaydı kontrol edin.",
+   "Elle kayıt, arama ve kopyalama sunar. Haricî parolayı değiştirmez, adınıza oturum açmaz veya cihazlar arası senkronizasyon garantilemez."
+  ],
+  "10": [
+   "Yerel kayıtlar hakkında sık sorulan sorular",
+   "iPhone ve iPad için hesap kaydı gerektirmeyen, cihazda elle bilgi kaydetme ve arama uygulamasıdır.",
+   "Cihaz değiştirmeden önce yedek dışa aktarın ve içe aktarırken yönlendirmeleri izleyin. Hatırlatmalar için bildirimlere izin verin. İndirme ücretsizdir; uygulama içi satın alma ve güncel fiyatlar App Store'dadır.",
+   "Yedek yoksa cihaz kaybından sonra kurtarma garanti değildir. Uygulama haricî abonelikleri yenilemez veya iptal etmez."
+  ],
+  "11": [
+   "Yedeği dışa ve içe aktarma",
+   "Ayarlardaki dışa ve içe aktarma özellikleriyle .pvault dosyasını denetiminizdeki konuma kaydedin.",
+   "Telefon değişiminden önce dışa aktarın ve dosyanın yerini doğrulayın. Yeni cihazda içe aktarırken dosyayı seçin, önizlemeyi kontrol edin ve birleştirme veya değiştirmeyi seçin. Değiştirme mevcut verilerin üzerine yazar; önce ayrı yedek oluşturun.",
+   "İçe aktarma başarısız olursa özgün dosyayı koruyun, biçim ve erişimi kontrol edin. Yeni kayıtları doğrulamadan eski cihazı veya yedeği silmeyin."
+  ],
+  "12": [
+   "Cihazdaki kişisel verileri silme",
+   "Kapatılacak kayıtlı hesap yoktur. Uygulamayı silmek ile dışa aktarılmış yedekleri silmek farklı işlemlerdir.",
+   "Önce yedeği saklamak isteyip istemediğinize karar verin. iOS'ta verileri koruyan uygulama boşaltma yerine Uygulamayı Sil seçeneğini kullanın. Dışa aktarılan dosyaları ve cihaz yedeklerini ayrıca yönetin.",
+   "Silinen yerel veriler geri getirilemeyebilir. Başka yerlerde tutulan kopyalar ve cihaz yedekleri otomatik silinmez."
+  ]
+ },
+ "ar": {
+  "01": [
+   "تنظيم وثائق الهوية على الهاتف",
+   "رتب بطاقات الهوية وجوازات السفر ورخص القيادة وبطاقات العضوية مع الصور والأرقام وتواريخ الصلاحية اللازمة.",
+   "أضف وثيقة شائعة الاستعمال واختر فئتها وسجّل المعلومات الضرورية. استخدم البحث للعثور على السجل بدلاً من تصفح معرض الصور.",
+   "السجل مرجع خاص وليس وثيقة هوية رقمية رسمية. تحقق لدى الجهة المعنية مما إذا كانت تقبل الصورة."
+  ],
+  "02": [
+   "ترتيب المستندات الخاصة",
+   "اجعل الشهادات ووثائق التأمين والأوراق المهمة سجلات منفصلة بدلاً من خليط صور.",
+   "ضع عنواناً واضحاً وفئة وملاحظات ضرورية لكل مستند. أضف التاريخ عند وجود مدة صلاحية واحتفظ بالأصول المهمة منفصلة.",
+   "لا يستبدل التطبيق المستندات الرسمية أو الأصول المطلوبة. تجنب النسخ غير الضرورية من البيانات الحساسة."
+  ],
+  "03": [
+   "إدارة الاشتراكات والتجديدات يدوياً",
+   "سجّل الرسوم ودورات الدفع ومواعيد التجديد دون ربط حسابك المصرفي.",
+   "أنشئ سجلاً لكل اشتراك بناء على الإيصال الفعلي، ودوّن التجديد القادم. إذا أردت الإلغاء فاستخدم المزود الذي يحصل على الرسوم.",
+   "لا يكتشف الاشتراكات تلقائياً ولا يقرأ الفواتير ولا ينفذ المدفوعات أو عمليات الإلغاء."
+  ],
+  "04": [
+   "تنظيم وثائق أفراد الأسرة",
+   "اربط كل وثيقة بالشخص المناسب لتسهيل العثور عليها.",
+   "أدر أفراد الأسرة من الإعدادات، واربط المستند بالمالك الصحيح. استخدم أسماء واضحة وأضف تواريخ الصلاحية اللازمة.",
+   "احفظ فقط المعلومات التي يحق لك إدارتها. هذا تصنيف محلي وليس حساباً مشتركاً أو مزامنة بين الأجهزة."
+  ],
+  "05": [
+   "حفظ المعلومات والبحث عنها على الجهاز",
+   "يمكن تنظيم سجلات iPhone وiPad الخاصة واستخدامها دون اتصال أو تسجيل حساب أو مزامنة سحابية.",
+   "أدخل المعلومات اللازمة مسبقاً، وابحث في السجلات المحفوظة. أنشئ نسخة احتياطية تحت سيطرتك قبل تبديل الجهاز أو تحسباً لفقده.",
+   "التخزين المحلي ليس ضماناً مطلقاً للأمان. احمِ الجهاز وملفات التصدير؛ لا يُضمن الاسترجاع دون نسخة احتياطية."
+  ],
+  "06": [
+   "قفل التطبيق باستخدام Face ID",
+   "يمكن تفعيل قفل Face ID من إعدادات التطبيق على الأجهزة المتوافقة لحماية الوصول.",
+   "راجع إعدادات القياسات الحيوية على الجهاز، وفعّل القفل ثم أعد فتح التطبيق للتحقق من عمله. عند فشل المصادقة، اتبع الإرشادات التي تظهر.",
+   "القفل لا يستبدل حماية الجهاز أو النسخ الاحتياطي، ولا يضمن تشفير كل ملف على حدة."
+  ],
+  "07": [
+   "تذكيرات انتهاء الصلاحية وتجديد الاشتراكات",
+   "تُستخدم تواريخ صلاحية المستندات وتجديد الاشتراكات لإعداد تذكيرات محلية.",
+   "أدخل التاريخ الصحيح وفعّل التذكير في السجل واسمح بإشعارات الجهاز. حدّث السجل عند تغير التاريخ الفعلي.",
+   "الفترة المسبقة تعتمد على نوع السجل والإعدادات. التطبيق لا يجدد الوثائق ولا يجري مدفوعات أو إلغاءات."
+  ],
+  "08": [
+   "حفظ ملف النسخة الاحتياطية وإدارته",
+   "يمكن تصدير ملف .pvault للاحتفاظ به بنفسك واستيراده لاحقاً.",
+   "صدّر من الإعدادات واحفظ الملف في موقع تتحكم فيه، ودوّن تاريخ إنشائه. بعد تعديلات مهمة أنشئ نسخة جديدة.",
+   "هذا ليس مزامنة سحابية مستمرة ولا ضماناً لحماية كل نسخة بكلمة مرور مستخدم. عامل الملف كمعلومات سرية."
+  ],
+  "09": [
+   "كلمات المرور ووثائق الهوية في تطبيق واحد",
+   "نظّم بيانات الدخول والوثائق في سجلات مختلفة قابلة للبحث بالاسم.",
+   "في سجل الحساب أضف الموقع واسم المستخدم وكلمة المرور، وفي سجل الوثيقة أضف الرقم اللازم والصورة والصلاحية والمالك. تحقق من السجل قبل النسخ.",
+   "يدعم الإدخال اليدوي والبحث والنسخ. لا يغير كلمات مرور الخدمات ولا يسجل الدخول نيابة عنك ولا يَعِد بالمزامنة."
+  ],
+  "10": [
+   "الأسئلة الشائعة عن السجلات المحلية",
+   "متاح لأجهزة iPhone وiPad من دون فتح حساب، ويمكن إدخال السجلات والبحث فيها على الجهاز.",
+   "صدّر نسخة قبل تبديل الجهاز واتبع إرشادات الاستيراد. اسمح بالإشعارات للتذكيرات. التنزيل مجاني؛ راجع الأسعار والمشتريات الحالية داخل App Store.",
+   "لا يُضمن استرجاع البيانات بعد فقد الجهاز دون نسخة احتياطية. لا يجدد الخدمات الخارجية ولا يلغيها."
+  ],
+  "11": [
+   "تصدير النسخة الاحتياطية واستيرادها",
+   "استخدم التصدير والاستيراد من الإعدادات لحفظ ملف .pvault في موقع تحت سيطرتك.",
+   "قبل تبديل الهاتف صدّر الملف وتحقق من موقعه. على الجهاز الجديد اختر الملف عند الاستيراد، وراجع المعاينة ثم اختر الدمج أو الاستبدال. الاستبدال يكتب فوق السجلات الحالية، فاحتفظ بنسخة منفصلة أولاً.",
+   "إذا تعذر الاستيراد احتفظ بالملف الأصلي وتحقق من تنسيقه وإمكانية الوصول إليه. لا تمحُ البيانات القديمة قبل التأكد من السجلات المستعادة."
+  ],
+  "12": [
+   "كيفية حذف معلوماتك المحلية",
+   "ليس هناك حساب مسجل لإغلاقه. حذف التطبيق وحذف النسخ التي صدّرتها عمليتان منفصلتان.",
+   "قرر أولاً ما إذا كنت تريد نسخة احتياطية. اختر حذف التطبيق في iOS وليس إزالة التطبيق مع الاحتفاظ ببياناته. تعامل مع ملفات التصدير ونسخ الجهاز منفصلة.",
+   "قد يتعذر استرجاع البيانات المحلية بعد الحذف. لا تُحذف النسخ المحفوظة في أماكن أخرى أو نسخ الجهاز تلقائياً."
+  ]
+ },
+ "nl": {
+  "01": [
+   "Identiteitsdocumenten op je telefoon organiseren",
+   "Orden identiteitskaarten, paspoorten, rijbewijzen en lidmaatschapskaarten met de nodige foto's, nummers en geldigheidsdata.",
+   "Voeg een veelgebruikt document toe, kies de categorie en vul noodzakelijke gegevens in. Zoek de vermelding later op in plaats van de fotogalerij te doorlopen.",
+   "Het is een privéreferentie, geen officieel digitaal identiteitsbewijs. Vraag de betrokken instantie of ze een foto accepteert."
+  ],
+  "02": [
+   "Privé-documenten ordenen",
+   "Bewaar certificaten, polissen en belangrijke papieren als aparte vermeldingen in plaats van losse foto's.",
+   "Geef elke vermelding een herkenbare titel, categorie en nodige notities. Voeg relevante data toe en bewaar belangrijke originelen apart.",
+   "Dit vervangt officiële documenten of vereiste originelen niet. Maak geen overbodige kopieën van gevoelige gegevens."
+  ],
+  "03": [
+   "Abonnementen en verlengingen handmatig bijhouden",
+   "Leg kosten, betaalperioden en verlengingsdata vast zonder je bankrekening te koppelen.",
+   "Maak een vermelding per programma op basis van het werkelijke betalingsbewijs. Noteer de volgende verlenging. Zeg zo nodig op bij de facturerende aanbieder.",
+   "De app ontdekt geen abonnementen automatisch, leest geen facturen, voert geen betalingen uit en zegt geen diensten op."
+  ],
+  "04": [
+   "Documenten per gezinslid organiseren",
+   "Koppel documenten aan de juiste personen zodat je ze makkelijker terugvindt.",
+   "Beheer gezinsleden in de instellingen en selecteer de bijbehorende persoon op de documentvermelding. Gebruik herkenbare namen en relevante verloopdata.",
+   "Bewaar alleen gegevens die je mag beheren. Het is lokale classificatie, geen gedeeld account of apparaatsynchronisatie."
+  ],
+  "05": [
+   "Gegevens op het apparaat opslaan en raadplegen",
+   "Privévermeldingen op iPhone en iPad zijn zonder registratie of cloudsynchronisatie offline toegankelijk.",
+   "Voeg benodigde informatie vooraf toe en zoek bestaande vermeldingen zonder netwerk. Maak een eigen back-up vóór een toestelwissel of mogelijk verlies.",
+   "Lokale opslag is geen absolute veiligheidsgarantie. Bescherm apparaat en exportbestand; zonder back-up is herstel niet gegarandeerd."
+  ],
+  "06": [
+   "De app vergrendelen met Face ID",
+   "Schakel op compatibele apparaten Face ID in bij de app-instellingen om toegang tot de app te beschermen.",
+   "Controleer biometrie op het apparaat, activeer vergrendeling en open de app opnieuw om het gedrag te testen. Volg bij mislukte authenticatie de aanwijzingen op het scherm.",
+   "De vergrendeling vervangt toestelbeveiliging of back-ups niet en garandeert geen afzonderlijke versleuteling van elk bestand."
+  ],
+  "07": [
+   "Herinneringen voor vervaldatums en verlengingen",
+   "Datums van documenten en verlengingen van terugkerende abonnementen kunnen lokale meldingen opleveren.",
+   "Vul de werkelijke datum in, schakel de herinnering voor de vermelding in en sta apparaatmeldingen toe. Wijzig ook de vermelding wanneer de datum verandert.",
+   "De termijn vooraf hangt af van het type en instellingen. De app vernieuwt geen documenten, voert geen betalingen uit en annuleert geen diensten."
+  ],
+  "08": [
+   "Een back-upbestand bewaren en beheren",
+   "Exporteer een .pvault-bestand naar een eigen locatie en importeer het later zo nodig.",
+   "Exporteer vanuit de instellingen, kies een locatie onder je eigen controle en noteer de datum. Maak een nieuwe export na grote wijzigingen.",
+   "Dit is geen doorlopende cloudsynchronisatie en geen garantie dat iedere export een gebruikerswachtwoord heeft. Behandel back-ups als vertrouwelijke bestanden."
+  ],
+  "09": [
+   "Wachtwoorden en identiteitsdocumenten in één app",
+   "Maak aparte, doorzoekbare vermeldingen van logins en documenten.",
+   "Sla voor accounts website, gebruikersnaam en wachtwoord op en voor documenten nodige nummers, foto's, geldigheid en eigenaar. Controleer de juiste vermelding vóór kopiëren.",
+   "De app ondersteunt handmatig vastleggen, zoeken en kopiëren. Geen automatische toegang, wachtwoordwijziging of synchronisatie tussen apparaten wordt beloofd."
+  ],
+  "10": [
+   "Veelgestelde vragen over lokale vermeldingen",
+   "Voor iPhone en iPad zonder account of registratie: voer informatie handmatig in en zoek op het apparaat.",
+   "Exporteer vóór overstap een back-up en volg de importinstructies op het nieuwe toestel. Sta meldingen toe voor herinneringen. Gratis te downloaden; actuele in-app-aankopen en prijzen staan in de App Store.",
+   "Zonder back-up is herstel bij verlies niet gegarandeerd. De app verlengt of annuleert geen externe diensten."
+  ],
+  "11": [
+   "Back-up exporteren en importeren",
+   "Gebruik exporteren en importeren in de instellingen om het .pvault-bestand op een eigen locatie te bewaren.",
+   "Exporteer vóór vervanging van het toestel en controleer waar het bestand staat. Op de nieuwe iPhone of iPad selecteer je het bestand bij import, bekijk je de voorvertoning en kies je samenvoegen of vervangen. Vervangen overschrijft bestaande gegevens; bewaar die eerst afzonderlijk.",
+   "Bewaar bij een fout het originele bestand en controleer formaat en toegang. Wis het oude apparaat of de back-up niet vóór de nieuwe gegevens zijn gecontroleerd."
+  ],
+  "12": [
+   "Je eigen lokale gegevens verwijderen",
+   "Er is geen account om te sluiten; de app verwijderen en geëxporteerde back-ups verwijderen zijn aparte stappen.",
+   "Bepaal eerst of je een kopie nodig hebt. Kies in iOS Verwijder app en niet alleen Ruim app op; beheer exportbestanden en toestelback-ups afzonderlijk.",
+   "Na verwijdering kunnen lokale gegevens onherstelbaar zijn. Kopieën elders of in toestelback-ups verdwijnen niet automatisch."
+  ]
+ },
+ "nb": {
+  "01": [
+   "Organiser identitetsdokumenter på telefonen",
+   "Sorter ID, pass, førerkort og medlemskort med nødvendige bilder, numre og gyldighetsdatoer.",
+   "Legg til et ofte brukt dokument, velg kategori og fyll inn nødvendige opplysninger. Søk i oppføringer i stedet for å lete i fotoalbumet.",
+   "Dette er en privat referanse, ikke et offisielt digitalt identitetsdokument. Sjekk om mottakeren godtar et bilde."
+  ],
+  "02": [
+   "Organiser private dokumenter",
+   "Opprett egne oppføringer for sertifikater, forsikringspapirer og viktige dokumenter i stedet for blandede bilder.",
+   "Angi gjenkjennelig tittel, kategori og nødvendige notater. Legg til relevante datoer, og oppbevar viktige originaler separat.",
+   "Appen erstatter ikke offisielle dokumenter eller nødvendige originaler. Ikke lag unødvendige kopier av sensitive opplysninger."
+  ],
+  "03": [
+   "Administrer abonnementer og fornyelser manuelt",
+   "Før opp kostnader, betalingsperioder og fornyelsesdatoer uten kobling til bankkonto.",
+   "Opprett en post per plan basert på faktisk kvittering og noter kommende fornyelse. Avslutt hos leverandøren som fakturerer hvis du ønsker det.",
+   "Appen finner ikke abonnementer automatisk, leser ikke fakturaer, gjennomfører ikke betalinger eller oppsigelser."
+  ],
+  "04": [
+   "Organiser familiens dokumenter etter person",
+   "Knytt hvert dokument til riktig familiemedlem slik at det blir lettere å finne.",
+   "Administrer medlemmene i innstillinger og tildel dokumentets rette eier. Bruk tydelige navn og aktuelle utløpsdatoer.",
+   "Lagre bare informasjon du har rett til å håndtere. Dette er lokal organisering, ikke en delt konto eller synkronisering mellom enheter."
+  ],
+  "05": [
+   "Lagre og finn informasjon på enheten",
+   "Private oppføringer på iPhone og iPad kan brukes offline uten registrering eller skysynkronisering.",
+   "Legg inn opplysninger på forhånd og finn eksisterende oppføringer ved behov. Forbered egen sikkerhetskopi før enhetsbytte eller ved tap.",
+   "Lokal lagring er ikke en garanti for full sikkerhet. Beskytt enheten og eksportfilene; uten sikkerhetskopi er gjenoppretting ikke garantert."
+  ],
+  "06": [
+   "Lås appen med Face ID",
+   "På kompatible enheter kan Face ID aktiveres i appens innstillinger for å beskytte tilgangen.",
+   "Kontroller biometriske innstillinger, aktiver låsen, og åpne appen på nytt for å teste den. Følg skjermens anvisninger hvis godkjenning mislykkes.",
+   "Låsen erstatter ikke enhetsbeskyttelse eller sikkerhetskopi og garanterer ikke separat kryptering av hver fil."
+  ],
+  "07": [
+   "Påminnelser om utløp og fornyelse",
+   "Gyldighetsdatoer for dokumenter og fornyelser av abonnementer kan gi lokale påminnelser.",
+   "Registrer riktig dato, aktiver påminnelsen for oppføringen og tillat varsler på enheten. Oppdater posten ved datoendring.",
+   "Varslingstid avhenger av typen oppføring og innstillinger. Appen fornyer ikke dokumenter, betaler ikke gebyrer og sier ikke opp tjenester."
+  ],
+  "08": [
+   "Oppbevar og administrer sikkerhetskopier",
+   "Eksporter en .pvault-fil for egen oppbevaring og senere import.",
+   "Eksporter fra innstillingene, velg en plassering du kontrollerer og noter datoen. Lag ny kopi etter betydelige endringer.",
+   "Det er ikke løpende skysynkronisering og ingen garanti for at alle kopier har brukerpassord. Behandle sikkerhetskopier som sensitive filer."
+  ],
+  "09": [
+   "Passord og identitetsdokumenter i én app",
+   "Organiser innlogginger og dokumenter som separate oppføringer du kan søke etter.",
+   "For innlogging kan du registrere nettsted, brukernavn og passord; for dokumenter nødvendige numre, bilder, gyldighet og eier. Kontroller riktig post før kopiering.",
+   "Appen tilbyr manuell registrering, søk og kopiering. Den endrer ikke eksterne passord, logger ikke inn for deg og lover ikke enhetssynkronisering."
+  ],
+  "10": [
+   "Vanlige spørsmål om lokale oppføringer",
+   "For iPhone og iPad, uten registrert konto: lagre og søk opplysninger direkte på enheten.",
+   "Eksporter en sikkerhetskopi før enhetsbytte og følg importanvisningene. Tillat varsler for påminnelser. Nedlasting er gratis; se aktuelle kjøp og priser i App Store.",
+   "Uten sikkerhetskopi er gjenoppretting etter enhetstap ikke garantert. Appen fornyer eller sier ikke opp eksterne tjenester."
+  ],
+  "11": [
+   "Eksporter og importer sikkerhetskopien",
+   "Bruk eksport og import i innstillingene for å oppbevare .pvault-filen på en plassering du selv kontrollerer.",
+   "Før enhetsbytte, eksporter filen og kontroller plasseringen. På den nye enheten velger du fil ved import, sjekker forhåndsvisningen og velger fletting eller erstatning. Erstatning overskriver eksisterende data: ta en egen kopi først.",
+   "Ved feil, behold originalfilen og kontroller format og tilgang. Ikke slett gamle data eller sikkerhetskopi før de gjenopprettede oppføringene er verifisert."
+  ],
+  "12": [
+   "Slik sletter du lokale opplysninger",
+   "Det er ingen registrert konto å avslutte; å slette appen og eksporterte sikkerhetskopier er forskjellige handlinger.",
+   "Bestem først om sikkerhetskopi skal beholdes. Velg Slett app i iOS, ikke bare avlasting av appen. Håndter eksporterte filer og enhetskopier separat.",
+   "Lokale data kan bli umulige å gjenopprette etter sletting. Kopier andre steder og i enhetskopier slettes ikke automatisk."
+  ]
+ },
+ "cs": {
+  "01": [
+   "Uspořádejte si doklady totožnosti v telefonu",
+   "Roztřiďte průkazy, pasy, řidičské a členské průkazy s potřebnými fotografiemi, čísly a daty platnosti.",
+   "Přidejte často používaný doklad, vyberte kategorii a zadejte nezbytné údaje. Záznam poté vyhledejte místo procházení galerie.",
+   "Jde o soukromou referenci, nikoli úřední digitální doklad. Ověřte u příslušné instituce, zda přijímá fotografii."
+  ],
+  "02": [
+   "Organizace soukromých dokumentů",
+   "Certifikáty, pojistky a další důležité listiny uložte jako samostatné záznamy namísto směsi fotografií.",
+   "Ke každé listině přiřaďte srozumitelný název, typ a potřebné poznámky. U časově omezených dokumentů doplňte datum; originály uschovejte odděleně.",
+   "Aplikace nenahrazuje úřední doklady ani povinné originály. Nevytvářejte nepotřebné kopie citlivých údajů."
+  ],
+  "03": [
+   "Ruční správa předplatných a obnov",
+   "Zaznamenejte náklady, intervaly a termíny obnovy bez připojení bankovního účtu.",
+   "Podle účtenky vytvořte záznam pro každé předplatné a uveďte další obnovení. Pokud chcete skončit, postupujte u poskytovatele, který účtuje platbu.",
+   "Aplikace automaticky neobjevuje předplatná, nečte faktury, neprovádí platby ani zrušení služeb."
+  ],
+  "04": [
+   "Doklady podle členů rodiny",
+   "Přiřaďte každému dokladu správnou osobu, aby šel snadno najít.",
+   "V nastavení spravujte členy a u každého dokumentu zvolte příslušného vlastníka. Použijte rozlišitelné názvy a případně datum platnosti.",
+   "Ukládejte jen údaje, které máte právo spravovat. Jde o místní třídění, nikoli sdílený účet nebo synchronizaci zařízení."
+  ],
+  "05": [
+   "Ukládání a hledání údajů v zařízení",
+   "Soukromé záznamy na iPhonu a iPadu lze spravovat bez registrace a cloudové synchronizace i offline.",
+   "Před odchodem uložte potřebné informace a vyhledávejte v existujících záznamech. Pro výměnu nebo ztrátu zařízení mějte vlastní zálohu.",
+   "Místní úložiště není zárukou naprosté bezpečnosti. Chraňte zařízení i exportované soubory; bez zálohy nemusí být obnova možná."
+  ],
+  "06": [
+   "Zámek aplikace pomocí Face ID",
+   "Na kompatibilním zařízení aktivujte Face ID v nastavení aplikace, aby byl přístup chráněn.",
+   "Ověřte biometrické nastavení zařízení, aktivujte zámek a aplikaci znovu otevřete, abyste ověřili chování. Při neúspěšném ověření se řiďte obrazovkou.",
+   "Zámek nenahrazuje zabezpečení zařízení nebo zálohy a nezaručuje samostatné šifrování jednotlivých souborů."
+  ],
+  "07": [
+   "Připomínky vypršení a obnovení",
+   "Datům platnosti dokumentů a obnov předplatných lze přiřadit místní připomínky.",
+   "Zadejte skutečné datum, zapněte připomínku v záznamu a povolte oznámení na zařízení. Při změně data upravte záznam.",
+   "Předstih závisí na typu záznamu a nastavení. Aplikace neobnovuje doklady, neprovádí platby ani nezruší služby."
+  ],
+  "08": [
+   "Uložení a správa souboru zálohy",
+   "Soubor .pvault lze exportovat, samostatně uchovat a později importovat.",
+   "Exportujte v nastavení, zvolte místo pod vlastní kontrolou a zaznamenejte datum kopie. Po významných změnách proveďte nový export.",
+   "Nejde o průběžnou cloudovou synchronizaci ani o záruku ochrany každého exportu vlastním heslem. Zálohu chraňte jako důvěrný soubor."
+  ],
+  "09": [
+   "Hesla a doklady v jedné aplikaci",
+   "Spravujte přihlašovací údaje a dokumenty v samostatných záznamech, které lze vyhledávat podle jména.",
+   "Pro účet uložte web, uživatelské jméno a heslo; u dokladu číslo, fotografii, platnost a vlastníka jen v potřebném rozsahu. Před kopírováním ověřte správný záznam.",
+   "Aplikace umožňuje ruční evidenci, hledání a kopírování. Nemění hesla na webu, nepřihlašuje se za vás ani neslibuje automatickou synchronizaci."
+  ],
+  "10": [
+   "Časté otázky k místním záznamům",
+   "Aplikace pro iPhone a iPad nepotřebuje účet. Údaje vkládáte a vyhledáváte na zařízení.",
+   "Před výměnou zařízení exportujte zálohu a při importu postupujte podle zobrazených instrukcí. Pro připomínky povolte oznámení. Stažení je zdarma, aktuální nákupy a ceny jsou v App Storu.",
+   "Bez zálohy není po ztrátě zařízení obnova zaručena. Aplikace neobnovuje ani neruší externí služby."
+  ],
+  "11": [
+   "Jak exportovat a importovat zálohu",
+   "V nastavení použijte export a import souboru .pvault na místo, které máte pod kontrolou.",
+   "Před výměnou telefonu exportujte a ověřte umístění souboru. Na novém zařízení vyberte soubor při importu, zkontrolujte náhled a zvolte sloučení nebo nahrazení. Nahrazení přepíše aktuální data, proto je nejprve zálohujte zvlášť.",
+   "Při nezdaru ponechte původní soubor a ověřte formát a přístup. Před kontrolou obnovených záznamů nemažte staré zařízení ani zálohu."
+  ],
+  "12": [
+   "Jak odstranit vlastní místní údaje",
+   "Neexistuje účet ke zrušení; odstranění aplikace a exportovaných záloh jsou rozdílné kroky.",
+   "Nejprve rozhodněte, zda chcete zálohu. V iOS použijte Smazat aplikaci namísto odložení aplikace. Exportované soubory a zálohy zařízení spravujte odděleně.",
+   "Po odstranění mohou být místní údaje neobnovitelné. Kopie uložené jinde nebo v zálohách zařízení se automaticky nesmažou."
+  ]
+ },
+ "pt-br": {
+  "01": [
+   "Organizador de documentos de identidade no celular",
+   "Organize RG, passaportes, carteira de habilitação e cartões de membro com fotos, números e validade necessários.",
+   "Adicione um documento de uso frequente, escolha a categoria e registre os dados relevantes. Consulte a ficha pela busca em vez de procurar na galeria.",
+   "O registro é uma referência pessoal, não um documento de identidade digital oficial. Confirme se a entidade aceita fotos."
+  ],
+  "02": [
+   "Organização de documentos privados",
+   "Guarde certificados, apólices e outros papéis em fichas separadas, em vez de misturar fotos na galeria.",
+   "Dê um título reconhecível, uma categoria e notas pertinentes a cada documento. Quando houver validade, informe a data; conserve originais importantes separadamente.",
+   "A aplicação não substitui documentos oficiais nem originais legalmente necessários. Evite cópias desnecessárias de dados sensíveis."
+  ],
+  "03": [
+   "Gerenciar assinaturas e renovações manualmente",
+   "Registre custos, períodos e próximas renovações sem conectar sua conta bancária.",
+   "Crie uma ficha para cada plano com base no comprovante real. Registre a próxima cobrança e, se quiser cancelar, use o fornecedor responsável.",
+   "Não detecta assinaturas automaticamente, não lê faturas, não efetua pagamentos e não cancela serviços."
+  ],
+  "04": [
+   "Organizar documentos por membro da família",
+   "Associe cada documento à pessoa correspondente para encontrá-lo com facilidade.",
+   "Gerencie os membros nos ajustes e atribua o titular correto a cada ficha. Use nomes claros e registre datas de validade relevantes.",
+   "Guarde apenas informações que você tem autorização para gerenciar. É uma classificação local, não uma conta compartilhada nem sincronização entre aparelhos."
+  ],
+  "05": [
+   "Guardar e consultar informações no próprio aparelho",
+   "Os registros privados no iPhone e iPad funcionam sem cadastro ou sincronização na nuvem, inclusive offline.",
+   "Adicione informações necessárias antes de sair e busque os registros existentes. Prepare uma cópia de segurança própria caso troque ou perca o aparelho.",
+   "Armazenamento local não é segurança absoluta. Proteja o acesso ao aparelho e os arquivos exportados; sem backup, a restauração não é garantida."
+  ],
+  "06": [
+   "Bloquear o aplicativo com Face ID",
+   "Em aparelhos compatíveis, ative o Face ID nas configurações do app para proteger o acesso.",
+   "Confira a biometria do aparelho, ative o bloqueio, saia e reabra o aplicativo para verificar o comportamento. Siga as orientações da tela se a autenticação falhar.",
+   "O bloqueio não substitui a proteção do aparelho ou o backup, nem garante criptografia independente de cada arquivo."
+  ],
+  "07": [
+   "Lembretes de validade e renovação",
+   "Datas de validade de documentos e renovações de planos podem gerar lembretes no aparelho.",
+   "Informe a data real, habilite o lembrete na ficha e permita notificações no dispositivo. Quando a data mudar, atualize a ficha.",
+   "A antecedência depende do tipo de registro e dos ajustes. O aplicativo não renova documentos, realiza cobranças ou cancela serviços."
+  ],
+  "08": [
+   "Guardar e gerenciar arquivos de backup",
+   "O aplicativo exporta um arquivo .pvault que você pode guardar e importar depois.",
+   "Exporte pelos ajustes, escolha um local que você controla e confira a data da cópia. Após alterações importantes, faça novo backup.",
+   "Não se trata de sincronização permanente na nuvem nem de garantia de que cada backup tenha uma senha de usuário. Proteja o arquivo como informação confidencial."
+  ],
+  "09": [
+   "Senhas e documentos no mesmo aplicativo",
+   "Organize credenciais e documentos em fichas distintas, pesquisáveis por nome.",
+   "Uma ficha de conta pode conter site, usuário e senha; documentos podem conter número necessário, foto, validade e titular. Confirme o registro correto antes de copiar.",
+   "O app permite registro manual, busca e cópia. Não troca senhas de serviços, não faz login por você e não promete sincronização."
+  ],
+  "10": [
+   "Perguntas frequentes sobre os registros locais",
+   "Disponível para iPhone e iPad, sem conta nem cadastro, com registros criados e consultados no dispositivo.",
+   "Antes de trocar de aparelho, exporte um backup e siga as instruções na importação. Para lembretes, permita notificações. Grátis para baixar; compras e valores atuais estão na App Store.",
+   "Sem backup, recuperar dados depois de perder o aparelho não é garantido. O aplicativo não renova nem cancela serviços externos."
+  ],
+  "11": [
+   "Como exportar e importar o backup",
+   "Use as opções nos ajustes para guardar seu arquivo .pvault em local que controla.",
+   "Exporte antes da troca e confira onde está o arquivo. No novo aparelho, selecione o arquivo na importação, confira a prévia, depois escolha mesclar ou substituir. Substituir sobrescreve os dados atuais: faça uma cópia separada.",
+   "Se a importação falhar, guarde o arquivo original e confira formato e permissões. Não apague o aparelho anterior ou o backup até conferir os dados restaurados."
+  ],
+  "12": [
+   "Como excluir seus dados locais",
+   "Não existe uma conta para encerrar. Apagar o aplicativo e apagar os backups exportados são operações diferentes.",
+   "Decida primeiro se quer manter uma cópia. No iOS escolha Apagar App, em vez de apenas desinstalá-lo mantendo dados; gerencie separadamente arquivos exportados e cópias do aparelho.",
+   "Depois da exclusão, algumas informações locais podem ser irrecuperáveis. Cópias externas ou backups do aparelho não são excluídos automaticamente."
+  ]
+ },
+ "fi": {
+  "01": [
+   "Järjestä henkilöllisyysasiakirjat puhelimessa",
+   "Luokittele passit, henkilökortit, ajokortit ja jäsenkortit tarvittavine kuvineen, numeroineen ja voimassaolopäivineen.",
+   "Lisää ensin usein tarvitsemasi asiakirja, valitse luokka ja syötä tarpeelliset tiedot. Löydät merkinnän haulla kuvagallerian selaamisen sijaan.",
+   "Yksityinen merkintä ei ole virallinen digitaalinen henkilöllisyystodistus. Tarkista vastaanottajalta, kelpaako valokuva."
+  ],
+  "02": [
+   "Yksityisten asiakirjojen organisointi",
+   "Tallenna todistukset, vakuutusasiakirjat ja muut tärkeät paperit erillisiksi merkinnöiksi kuvagallerian sijaan.",
+   "Anna tunnistettava otsikko, luokka ja tarpeelliset muistiinpanot. Lisää asianmukaiset päivämäärät ja säilytä tärkeät alkuperäiset asiakirjat erillään.",
+   "Sovellus ei korvaa virallisia asiakirjoja tai vaadittuja alkuperäisiä kappaleita. Vältä tarpeettomia arkaluonteisten tietojen kopioita."
+  ],
+  "03": [
+   "Tilausten ja uusimispäivien käsin hallinta",
+   "Merkitse hinnat, maksujaksot ja uusimispäivät yhdistämättä pankkitiliä.",
+   "Luo merkintä kutakin tilausta varten todellisen kuitin perusteella ja merkitse seuraava uusimispäivä. Peruuta tarvittaessa laskuttavan palvelun kautta.",
+   "Sovellus ei havaitse tilauksia automaattisesti, lue laskuja, suorita maksuja tai peruuta palveluja."
+  ],
+  "04": [
+   "Järjestä asiakirjat perheenjäsenittäin",
+   "Liitä asiakirja oikeaan henkilöön, jotta löydät tarvitsemasi merkinnät.",
+   "Hallinnoi jäseniä asetuksissa ja määritä asiakirjalle oikea omistaja. Käytä selkeitä nimiä ja lisää olennaiset voimassaolopäivät.",
+   "Säilytä vain tietoja, joiden hallintaan sinulla on lupa. Kyse on paikallisesta luokittelusta, ei jaetusta tilistä tai laitesynkronoinnista."
+  ],
+  "05": [
+   "Tietojen tallentaminen ja haku laitteella",
+   "iPhonen ja iPadin yksityisiä merkintöjä voi käyttää offline-tilassa ilman rekisteröitymistä tai pilvisynkronointia.",
+   "Lisää tarpeelliset tiedot etukäteen ja etsi tallennettuja merkintöjä ilman yhteyttä. Valmistele oma varmuuskopio laitteen vaihtoa tai katoamista varten.",
+   "Paikallinen tallennus ei takaa täydellistä turvallisuutta. Suojaa laite ja vientitiedostot; ilman varmuuskopiota palautus ei ole taattu."
+  ],
+  "06": [
+   "Sovelluksen lukitseminen Face ID:llä",
+   "Yhteensopivissa laitteissa voit aktivoida Face ID -lukituksen sovelluksen asetuksista.",
+   "Varmista laitteen biometriset asetukset, ota lukko käyttöön ja avaa sovellus uudelleen testataksesi sen. Noudata näytön ohjeita, jos tunnistus epäonnistuu.",
+   "Lukko ei korvaa laitteen suojausta tai varmuuskopiointia eikä takaa jokaisen tiedoston erillistä salausta."
+  ],
+  "07": [
+   "Muistutukset päättymis- ja uusimispäivistä",
+   "Asiakirjojen voimassaolo ja tilausten uusimispäivät mahdollistavat paikalliset muistutukset.",
+   "Syötä oikea päivämäärä, ota merkinnän muistutus käyttöön ja salli laitteen ilmoitukset. Päivitä merkintä päivämäärän muuttuessa.",
+   "Ennakkoaika riippuu merkinnän tyypistä ja asetuksista. Sovellus ei uusi asiakirjoja, suorita maksuja eikä peruuta tilauksia."
+  ],
+  "08": [
+   "Varmuuskopiotiedoston säilytys ja hallinta",
+   "Voit viedä .pvault-tiedoston omaan säilytykseen ja tuoda sen myöhemmin.",
+   "Vie tiedosto asetuksista, valitse hallinnassasi oleva tallennuspaikka ja merkitse päivämäärä. Tee uusi vienti tärkeiden muutosten jälkeen.",
+   "Kyse ei ole jatkuvasta pilvisynkronoinnista eikä takuusta, että jokaisessa tiedostossa on käyttäjän salasana. Suojaa arkaluontoiset varmuuskopiot."
+  ],
+  "09": [
+   "Salasanat ja henkilöllisyysasiakirjat samassa sovelluksessa",
+   "Tee tunnuksista ja dokumenteista erilliset nimellä haettavat merkinnät.",
+   "Tilille voit kirjata sivuston, käyttäjätunnuksen ja salasanan; asiakirjalle tarvittavan numeron, kuvan, voimassaolon ja omistajan. Tarkista oikea merkintä ennen kopiointia.",
+   "Sovellus tukee käsin tallentamista, hakua ja kopiointia. Se ei vaihda ulkoisia salasanoja, kirjaudu puolestasi tai lupaa laitesynkronointia."
+  ],
+  "10": [
+   "Usein kysyttyä paikallisista merkinnöistä",
+   "iPhone- ja iPad-sovellus ilman rekisteröitymistä tai tiliä: tallenna ja hae tietoja omalla laitteella.",
+   "Vie varmuuskopio ennen laitteen vaihtoa ja noudata tuontiohjeita. Salli ilmoitukset muistutuksia varten. Lataus on maksuton; ajankohtaiset ostot ja hinnat näkyvät App Storessa.",
+   "Ilman varmuuskopiota laitekadon jälkeen tapahtuva palautus ei ole taattu. Sovellus ei uusi tai peruuta ulkoisten palvelujen tilauksia."
+  ],
+  "11": [
+   "Varmuuskopion vienti ja tuonti",
+   "Käytä asetusten vienti- ja tuontitoimintoja .pvault-tiedoston säilyttämiseen hallinnassasi.",
+   "Vie tiedosto ennen laitteen vaihtoa ja tarkista sen sijainti. Valitse uudella laitteella tuontitiedosto, tarkista esikatselu ja valitse yhdistäminen tai korvaaminen. Korvaaminen ylikirjoittaa nykyiset tiedot: ota ensin erillinen kopio.",
+   "Jos tuonti epäonnistuu, säilytä alkuperäinen tiedosto ja tarkista tiedostomuoto sekä pääsy. Älä poista aiempia tietoja tai varmuuskopiota ennen uusien tietojen varmistamista."
+  ],
+  "12": [
+   "Omien paikallisten tietojen poistaminen",
+   "Suljettavaa käyttäjätiliä ei ole; sovelluksen ja vietyjen kopioiden poistaminen ovat erillisiä toimia.",
+   "Päätä ensin säilytätkö varmuuskopion. Käytä iOS:n Poista appi -toimintoa, ei pelkkää käyttämättömän sovelluksen siirtämistä sivuun. Hallitse vientitiedostoja ja laitteen varmuuskopioita erikseen.",
+   "Poiston jälkeen paikalliset tiedot eivät välttämättä ole palautettavissa. Muualle tallennetut tai laitevarmuuskopioihin kuuluvat kopiot eivät häviä automaattisesti."
+  ]
+ },
+ "da": {
+  "01": [
+   "Organisér identitetsdokumenter på telefonen",
+   "Sortér pas, ID, kørekort og medlemskort med de nødvendige billeder, numre og gyldighedsdatoer.",
+   "Tilføj et ofte anvendt dokument, vælg type og udfyld de nødvendige oplysninger. Find derefter posten via søgning i stedet for i fotogalleriet.",
+   "Det er en privat reference, ikke et officielt digitalt ID. Spørg myndigheden, om et billede accepteres."
+  ],
+  "02": [
+   "Organisér private dokumenter",
+   "Gem certifikater, forsikringspapirer og vigtige dokumenter som adskilte poster frem for spredte billeder.",
+   "Giv hver post en genkendelig titel, kategori og nødvendige noter. Tilføj datoer, hvor relevante, og opbevar vigtige originaler separat.",
+   "Appen erstatter ikke officielle dokumenter eller nødvendige originaler. Undgå unødvendige kopier af følsomme oplysninger."
+  ],
+  "03": [
+   "Administrér abonnementer og fornyelser manuelt",
+   "Gem priser, betalingsperioder og fornyelser uden at forbinde din bankkonto.",
+   "Opret en post pr. plan ud fra den faktiske kvittering, og notér næste fornyelse. Hvis du vil opsige, gør det hos den udbyder, der fakturerer.",
+   "Appen opdager ikke abonnementer automatisk, læser ikke fakturaer og gennemfører ikke betalinger eller opsigelser."
+  ],
+  "04": [
+   "Organisér familiens dokumenter efter person",
+   "Tildel et dokument det rette familiemedlem for at finde det nemmere.",
+   "Administrér medlemmer i indstillingerne og knyt hver dokumentpost til den rette ejer. Brug tydelige navne og relevante udløbsdatoer.",
+   "Gem kun oplysninger, du må administrere. Dette er lokal kategorisering, ikke en fælles konto eller synkronisering mellem enheder."
+  ],
+  "05": [
+   "Gem og find oplysninger på enheden",
+   "Private poster på iPhone og iPad kan håndteres offline uden oprettelse af konto eller cloudsynkronisering.",
+   "Tilføj nødvendige oplysninger inden du skal bruge dem, og søg blandt allerede gemte poster. Forbered egen sikkerhedskopi før enhedsskift eller ved risiko for tab.",
+   "Lokal lagring garanterer ikke absolut sikkerhed. Beskyt enheden og eksportfilerne; uden en sikkerhedskopi kan gendannelse ikke garanteres."
+  ],
+  "06": [
+   "Lås appen med Face ID",
+   "På kompatible enheder kan du slå Face ID til i appindstillingerne for at beskytte adgangen.",
+   "Kontrollér enhedens biometriske indstillinger, aktivér låsen og åbn appen igen for at teste den. Følg vejledningen på skærmen, hvis godkendelsen mislykkes.",
+   "Låsen erstatter ikke enhedsbeskyttelse eller sikkerhedskopier og garanterer ikke individuel kryptering af alle filer."
+  ],
+  "07": [
+   "Påmindelser om udløb og fornyelse",
+   "Dokumenters gyldighed og tilbagevendende abonnementers fornyelsesdatoer kan udløse lokale påmindelser.",
+   "Registrér den rigtige dato, slå påmindelsen til for posten og tillad notifikationer på enheden. Opdatér datoer, når de ændres.",
+   "Varslingstid afhænger af postens type og indstillinger. Appen fornyer ikke dokumenter, opkræver ikke betaling og opsiger ikke tjenester."
+  ],
+  "08": [
+   "Opbevar og administrér sikkerhedskopier",
+   "Eksportér en .pvault-fil til egen opbevaring og senere import.",
+   "Eksportér under indstillingerne, vælg en placering du kontrollerer og notér datoen. Ved vigtige ændringer skal du eksportere en ny kopi.",
+   "Dette er ikke løbende cloudsynkronisering, og alle kopier er ikke nødvendigvis beskyttet med en brugeradgangskode. Beskyt eksporterne som følsomme filer."
+  ],
+  "09": [
+   "Adgangskoder og ID i samme app",
+   "Opret separate poster til login og dokumenter, som du kan søge efter navn.",
+   "For et login gemmes websted, brugernavn og adgangskode; for dokumenter de nødvendige numre, billeder, gyldighed og ejer. Kontrollér den korrekte post før kopiering.",
+   "Appen tilbyder manuel registrering, søgning og kopiering. Den ændrer ikke eksterne adgangskoder, logger ikke ind på dine vegne og lover ikke synkronisering."
+  ],
+  "10": [
+   "Ofte stillede spørgsmål om lokale poster",
+   "Til iPhone og iPad, uden registrering eller konto: registrér og søg oplysninger på enheden.",
+   "Eksportér en kopi inden enhedsskift og følg vejledningen ved import. Tillad notifikationer til påmindelser. Gratis download; se aktuelle køb og priser i App Store.",
+   "Uden sikkerhedskopi er gendannelse efter tab af enheden ikke garanteret. Appen fornyer eller opsiger ikke eksterne tjenester."
+  ],
+  "11": [
+   "Eksportér og importér sikkerhedskopien",
+   "Brug eksport og import i indstillingerne til at opbevare din .pvault-fil et sted, du kontrollerer.",
+   "Eksportér før telefonen udskiftes, og tjek hvor filen ligger. På den nye enhed vælger du fil, kontrollerer forhåndsvisningen og vælger fletning eller erstatning. Erstatning overskriver de aktuelle poster; gem en særskilt kopi først.",
+   "Hvis importen fejler, behold originalfilen og kontrollér format og adgang. Slet først gamle data og sikkerhedskopier efter kontrol af de gendannede poster."
+  ],
+  "12": [
+   "Slet dine lokale oplysninger",
+   "Der er ingen registreret konto at lukke. Sletning af appen og af eksporterede sikkerhedskopier er forskellige handlinger.",
+   "Afgør først om du vil beholde en kopi. Vælg Slet app i iOS i stedet for blot at fjerne appen og beholde dens data. Håndtér eksportfiler og enhedens sikkerhedskopier separat.",
+   "Lokale data kan være umulige at gendanne efter sletning. Kopier andre steder eller i enhedens sikkerhedskopier slettes ikke automatisk."
+  ]
+ },
+ "hu": {
+  "01": [
+   "Személyazonosító okmányok rendszerezése telefonon",
+   "A szükséges fotókkal, számokkal és lejárati dátumokkal kezeld külön a személyi okmányokat, útleveleket, jogosítványokat és tagsági kártyákat.",
+   "Adj hozzá egy gyakran használt iratot, válassz kategóriát és rögzítsd a szükséges mezőket. A galéria helyett keress rá a bejegyzésre.",
+   "A személyes bejegyzés nem hivatalos digitális okmány. Kérdezd meg az illetékes szervet, elfogad-e fotót."
+  ],
+  "02": [
+   "Magánjellegű dokumentumok rendszerezése",
+   "Tanúsítványokat, biztosítási iratokat és más fontos dokumentumokat külön bejegyzésekben kezelhetsz.",
+   "Adj minden iratnak felismerhető címet, kategóriát és szükséges megjegyzést. Szükség szerint rögzíts dátumot, a fontos eredetiket tartsd külön.",
+   "Nem helyettesíti a hivatalos dokumentumokat vagy a szükséges eredetiket. Kerüld a felesleges érzékeny másolatokat."
+  ],
+  "03": [
+   "Előfizetések és megújítások kézi követése",
+   "Rögzítsd a díjakat, időszakokat és megújítási időpontokat bankszámla összekapcsolása nélkül.",
+   "Készíts a valós bizonylat alapján előfizetésenként bejegyzést, és add meg a következő dátumot. Ha lemondanád, a számlázónál intézd.",
+   "Nem észlel automatikusan előfizetéseket, nem olvas számlákat, és nem hajt végre fizetést vagy lemondást."
+  ],
+  "04": [
+   "Családi dokumentumok személyenként",
+   "Rendeld a dokumentumokat a megfelelő családtaghoz, hogy könnyebb legyen megtalálni őket.",
+   "Kezeld a családtagokat a beállításokban, majd rendeld a dokumentumhoz a megfelelő személyt. Használj egyértelmű nevet és releváns lejárati dátumot.",
+   "Csak olyan adatokat tárolj, amelyek kezelésére jogosult vagy. A besorolás helyi, nem közös fiók vagy eszközszinkronizálás."
+  ],
+  "05": [
+   "Információk tárolása és keresése a készüléken",
+   "Az iPhone és iPad privát bejegyzései offline is kezelhetők regisztráció és felhőszinkronizálás nélkül.",
+   "Előre add meg a szükséges információkat, majd keresd a mentett bejegyzéseket hálózat nélkül. Készíts saját biztonsági mentést készülékcsere vagy elvesztés esetére.",
+   "A helyi tárolás nem jelent teljes biztonságot. Védd az eszközt és exportált fájlokat; mentés nélkül a visszaállítás nem garantált."
+  ],
+  "06": [
+   "Az alkalmazás lezárása Face ID-val",
+   "Kompatibilis készüléken az alkalmazásbeállításokban engedélyezhető a Face ID-zár.",
+   "Ellenőrizd az eszköz biometrikus beállításait, kapcsold be a zárat, és nyisd meg újra az alkalmazást a működés ellenőrzéséhez. Sikertelen hitelesítéskor kövesd a képernyőt.",
+   "A zár nem helyettesíti a készülékvédelmet és a mentést, és nem garantálja minden fájl külön titkosítását."
+  ],
+  "07": [
+   "Lejárati és megújítási emlékeztetők",
+   "Az okmányok lejárata és előfizetések megújítása helyi értesítésekhez használható.",
+   "Írd be a helyes dátumot, engedélyezd a bejegyzés emlékeztetőjét, valamint az eszköz értesítéseit. Dátumváltozáskor frissítsd a bejegyzést.",
+   "Az előzetes idő a típustól és beállításoktól függ. Az alkalmazás nem újít meg dokumentumot, nem fizet és nem mond le szolgáltatást."
+  ],
+  "08": [
+   "Biztonsági mentési fájl kezelése",
+   "Exportálj .pvault fájlt saját tárolásra és későbbi importálásra.",
+   "A beállításokból exportálva válassz ellenőrzésed alatt álló helyet és jegyezd fel a dátumot. Fontos változás után készíts új exportot.",
+   "Ez nem folyamatos felhőszinkronizálás, és nem garantálja, hogy minden export felhasználói jelszóval védett. Bizalmas fájlként kezeld a mentést."
+  ],
+  "09": [
+   "Jelszavak és igazolványok egy alkalmazásban",
+   "A belépések és dokumentumok külön, név szerint kereshető bejegyzésekbe rendezhetők.",
+   "Fióknál webhelyet, felhasználónevet és jelszót, dokumentumnál a szükséges számot, képet, érvényességet és tulajdonost add meg. Másolás előtt ellenőrizd, hogy jó bejegyzést választottál.",
+   "Az alkalmazás kézi rögzítést, keresést és másolást kínál; nem változtat külső jelszót, nem lép be helyetted és nem ígér eszközszinkronizálást."
+  ],
+  "10": [
+   "Gyakori kérdések a helyi bejegyzésekről",
+   "iPhone-ra és iPadre, regisztráció vagy fiók nélkül: kézzel rendszerezheted és keresheted a készülék adatait.",
+   "Készülékcsere előtt exportálj mentést, importáláskor kövesd az utasításokat. Emlékeztetőkhöz engedélyezd az értesítéseket. Ingyenes letöltés; az alkalmazáson belüli vásárlások és aktuális árak az App Store-ban találhatók.",
+   "Mentés nélkül a készülék elvesztése után a helyreállítás nem garantált. Külső szolgáltatást nem újít vagy mond le."
+  ],
+  "11": [
+   "Mentés exportálása és importálása",
+   "A beállítások exportálási és importálási lehetőségeivel tárold a .pvault fájlt saját ellenőrzésed alatt.",
+   "Készülékcsere előtt exportálj, és ellenőrizd a fájl helyét. Az új készüléken importáláskor válaszd ki a fájlt, nézd meg az előnézetet, majd válassz egyesítést vagy cserét. A csere felülírja a jelenlegi adatokat, ezért előbb készíts külön mentést.",
+   "Hiba esetén őrizd meg az eredeti fájlt, és ellenőrizd a formátumot és hozzáférést. A helyreállított bejegyzések ellenőrzéséig ne töröld a régi adatokat vagy mentést."
+  ],
+  "12": [
+   "Saját helyi adatok törlése",
+   "Nincs megszüntetendő regisztrált fiók. Az alkalmazás és az exportált mentések törlése külön műveletek.",
+   "Először mérlegeld, szükség van-e mentésre. Az iOS-ben az App törlését válaszd, ne az adatokat megőrző eltávolítást. Az exportfájlokat és eszközmentéseket külön kezeld.",
+   "Törlés után a helyi adatok visszaállíthatatlanok lehetnek. Más helyeken vagy eszközmentésben tárolt másolatok nem törlődnek automatikusan."
+  ]
+ },
+ "ko": {
+  "01": [
+   "휴대폰에서 신분증 자료 정리하기",
+   "신분증, 여권, 운전면허증, 회원 카드에 필요한 사진, 번호와 만료일을 유형별로 정리합니다.",
+   "자주 쓰는 문서를 하나 추가하고 유형과 필요한 정보를 입력합니다. 사진이 필요하면 저장하고 앨범 대신 기록을 검색합니다.",
+   "개인 참고 기록이며 공식 디지털 신분증이 아닙니다. 사진이 인정되는지는 해당 기관에 문의하세요."
+  ],
+  "02": [
+   "개인 문서 정리함",
+   "증서, 보험 계약서와 중요한 자료를 사진 앨범에 섞어 두지 않고 개별 기록으로 정리합니다.",
+   "알기 쉬운 제목, 유형과 필요한 메모를 작성하고 기간이 있는 문서에는 날짜를 넣습니다. 중요한 원본은 별도로 보관합니다.",
+   "공식 문서나 필요한 원본을 대신하지 않습니다. 불필요한 민감정보 사본은 만들지 마세요."
+  ],
+  "03": [
+   "구독과 갱신일 수동 관리",
+   "은행 계좌에 연결하지 않고 서비스별 비용, 결제 주기와 갱신일을 정리합니다.",
+   "실제 영수증에서 각 요금제 정보를 확인해 기록을 만들고 다음 갱신일을 입력합니다. 취소할 때는 청구 업체를 이용하세요.",
+   "구독의 자동 발견, 청구 내역 읽기, 결제 및 취소 대행은 하지 않습니다."
+  ],
+  "04": [
+   "가족 구성원별 문서 정리",
+   "가족의 문서를 소유자별로 분류해 필요한 기록을 찾기 쉽게 만듭니다.",
+   "설정에서 구성원을 관리하고 각 문서에 맞는 사람을 지정합니다. 구분하기 쉬운 이름을 사용하고 필요하면 만료일도 추가합니다.",
+   "관리할 권한이 있는 정보만 보관하세요. 기기 내 분류이며 공유 계정이나 기기 간 동기화는 아닙니다."
+  ],
+  "05": [
+   "기기에서 정보 저장 및 찾기",
+   "iPhone과 iPad의 개인 기록은 회원가입과 클라우드 동기화 없이 오프라인에서도 정리하고 찾을 수 있습니다.",
+   "외출하기 전에 필요한 정보를 등록하고 네트워크가 없을 때 기존 기록을 검색합니다. 기기 변경이나 분실에 대비해 자신의 백업을 준비하세요.",
+   "기기 내 저장이 절대적인 보호를 보장하지 않습니다. 기기 접근과 백업 파일을 보호하고, 백업이 없으면 복원이 보장되지 않습니다."
+  ],
+  "06": [
+   "Face ID로 앱 잠그기",
+   "호환 기기에서 앱 설정의 Face ID 잠금을 켜 앱 접근을 보호할 수 있습니다.",
+   "기기의 생체 인증 설정을 확인한 뒤 앱 잠금을 켭니다. 앱을 나갔다 다시 열어 동작을 확인하세요. 인증이 실패하면 화면 안내를 따릅니다.",
+   "앱 잠금은 기기 보호와 백업을 대체하지 않으며 각 데이터 파일이 별도 암호화되었다는 보장도 아닙니다."
+  ],
+  "07": [
+   "문서 만료 및 구독 갱신 알림",
+   "문서 유효 기간과 정기 구독의 갱신일에 대한 기기 내 알림을 설정할 수 있습니다.",
+   "정확한 날짜를 입력하고 해당 기록의 알림을 켜고 기기 알림을 허용합니다. 실제 날짜가 바뀌면 기록도 변경하세요.",
+   "알림 시점은 기록 유형과 설정에 따라 다릅니다. 문서를 갱신하거나 요금을 결제하고 구독을 취소하지 않습니다."
+  ],
+  "08": [
+   "백업 파일 저장과 관리",
+   "앱에서 .pvault 파일을 내보내 직접 보관하고 나중에 가져올 수 있습니다.",
+   "설정에서 내보내기를 선택해 직접 관리하는 장소에 보관하고 생성일을 확인합니다. 중요한 기록 변경 후에는 새 파일을 내보냅니다.",
+   "실시간 클라우드 동기화가 아니며 모든 파일이 사용자 비밀번호로 보호된다는 보장이 없습니다. 민감한 파일로 취급하세요."
+  ],
+  "09": [
+   "비밀번호와 신분증을 하나의 앱에서 관리",
+   "로그인과 문서 정보를 별도의 기록으로 저장하고 이름으로 찾을 수 있습니다.",
+   "로그인 기록에는 사이트, 사용자 이름, 비밀번호를, 문서에는 필요한 번호, 사진, 만료일과 소유자를 적습니다. 복사 전에 올바른 기록인지 확인하세요.",
+   "수동 기록, 검색, 복사를 지원합니다. 외부 서비스 로그인이나 비밀번호 변경을 대신하지 않으며 기기 간 동기화를 보장하지 않습니다."
+  ],
+  "10": [
+   "자주 묻는 질문: 기기 내 기록",
+   "iPhone과 iPad에서 사용할 수 있고, 계정 없이 기기에서 정보를 기록하고 검색합니다.",
+   "기기를 변경하기 전에 백업을 내보내고 가져오기 안내를 확인합니다. 알림이 필요하면 기기 알림을 허용하세요. 무료로 다운로드할 수 있으며 현재 앱 내 구입 조건과 가격은 App Store에서 확인합니다.",
+   "백업 없이 기기를 분실하면 복원이 보장되지 않습니다. 외부 구독을 갱신하거나 취소하지 않습니다."
+  ],
+  "11": [
+   "백업 내보내기와 가져오기 방법",
+   "설정의 내보내기와 가져오기를 사용하여 직접 관리하는 위치에 .pvault 파일을 보관합니다.",
+   "기기를 변경하기 전 파일을 내보내고 위치를 확인합니다. 새 기기에 앱을 설치한 뒤 가져오기에서 파일을 선택하고 미리보기를 확인해 병합 또는 교체를 선택합니다. 교체는 현재 기록을 덮어쓰므로 먼저 별도 백업을 만드세요.",
+   "가져오기가 실패하면 원본 파일을 보관하고 파일 형식과 접근 권한을 확인합니다. 새 기기의 자료가 완전한지 확인하기 전에 이전 데이터나 백업을 삭제하지 마세요."
+  ],
+  "12": [
+   "기기에서 자신의 데이터를 삭제하는 방법",
+   "삭제할 등록 계정은 없으며 앱 삭제와 내보낸 백업 파일 삭제는 서로 다른 작업입니다.",
+   "먼저 백업을 남길지 결정하세요. iOS의 앱 정리하기가 아니라 앱 삭제를 선택하고 내보낸 파일 및 기기 백업은 별도로 관리합니다.",
+   "삭제한 로컬 데이터를 복구하지 못할 수 있습니다. 다른 장소에 보관한 사본이나 기기 백업까지 자동 삭제되는 것은 아닙니다."
+  ]
+ },
+ "es": {
+  "01": [
+   "Organizar documentos de identidad en el móvil",
+   "Clasifica documentos de identidad, pasaportes, permisos de conducir y carnés con las fotografías, números y fechas necesarios.",
+   "Añade primero un documento de uso habitual, elige su categoría e introduce los datos imprescindibles. Puedes localizar la ficha mediante búsqueda en vez de recorrer la galería.",
+   "La ficha es una referencia privada, no un documento digital oficial. Consulta al organismo si acepta una fotografía."
+  ],
+  "02": [
+   "Organizar documentos privados",
+   "Conserva certificados, pólizas y papeles importantes como fichas independientes, no como una mezcla de fotos.",
+   "Usa un título reconocible, una categoría y las notas necesarias. Añade fechas cuando corresponda y conserva por separado originales importantes.",
+   "La aplicación no sustituye documentos oficiales ni originales legalmente necesarios. No hagas copias innecesarias de datos sensibles."
+  ],
+  "03": [
+   "Gestionar manualmente suscripciones y renovaciones",
+   "Reúne los costes, periodos y próximas fechas sin conectar tu cuenta bancaria.",
+   "Crea una ficha por plan con datos del recibo real y anota su próxima renovación. Si quieres cancelar, hazlo con el proveedor que factura.",
+   "No detecta automáticamente suscripciones, no lee facturas y no ejecuta pagos ni cancelaciones."
+  ],
+  "04": [
+   "Organizar documentos por miembro de la familia",
+   "Asigna cada documento a la persona correspondiente para encontrarlo más fácilmente.",
+   "Gestiona miembros en ajustes y vincula la ficha de documento al propietario adecuado. Usa nombres fáciles de distinguir y registra las fechas pertinentes.",
+   "Guarda únicamente datos que estés autorizado a gestionar. Esta clasificación local no es una cuenta compartida ni sincronización entre dispositivos."
+  ],
+  "05": [
+   "Guardar y consultar la información en el dispositivo",
+   "Las fichas privadas de iPhone y iPad funcionan sin cuenta ni sincronización en la nube, incluso sin conexión.",
+   "Introduce la información necesaria antes de salir y busca los registros que ya guardaste. Prepara una copia propia para un cambio de dispositivo o una pérdida.",
+   "Guardar localmente no supone seguridad absoluta. Protege el acceso al dispositivo y los archivos exportados; sin copia de seguridad, no se garantiza la recuperación."
+  ],
+  "06": [
+   "Bloquear la aplicación con Face ID",
+   "En dispositivos compatibles, activa Face ID en ajustes para proteger el acceso a la aplicación.",
+   "Comprueba la configuración biométrica del dispositivo, activa el bloqueo y vuelve a abrir la aplicación para verificarlo. Si falla la autenticación, sigue la indicación que aparezca.",
+   "El bloqueo no sustituye la protección del dispositivo o la copia de seguridad ni garantiza cifrado independiente de cada archivo."
+  ],
+  "07": [
+   "Avisos de caducidad y renovación",
+   "Las fechas de validez de documentos y de renovación de planes pueden utilizarse para recordatorios locales.",
+   "Introduce la fecha real, activa el recordatorio del registro y permite las notificaciones. Si cambia la fecha de renovación o caducidad, actualízala.",
+   "La antelación depende del tipo de registro y de los ajustes. No renueva documentos, realiza cargos ni cancela servicios."
+  ],
+  "08": [
+   "Guardar y gestionar una copia de seguridad",
+   "La aplicación permite exportar un archivo .pvault para conservarlo y volver a importarlo.",
+   "Exporta desde ajustes, guarda el archivo en un lugar que controles y anota la fecha. Haz otra copia después de cambios importantes.",
+   "No es una sincronización en la nube ni garantiza que todos los archivos estén protegidos por contraseña de usuario; trata las copias como archivos confidenciales."
+  ],
+  "09": [
+   "Contraseñas y documentos de identidad en la misma app",
+   "Organiza accesos y documentos como fichas distintas que puedes buscar por nombre.",
+   "Para un acceso, guarda sitio, usuario y contraseña; en documentos, introduce el número necesario, foto, caducidad y titular. Comprueba la ficha correcta antes de copiar.",
+   "Ofrece organización manual, búsqueda y copia. No cambia contraseñas ni inicia sesión por ti y no promete sincronizar dispositivos."
+  ],
+  "10": [
+   "Preguntas frecuentes sobre fichas locales",
+   "Disponible para iPhone y iPad. Sin registro ni cuenta, permite guardar y buscar información manualmente.",
+   "Antes de cambiar de dispositivo exporta una copia y sigue los pasos que aparecen al importar. Para recibir recordatorios permite notificaciones. Descarga gratuita, compras y precios actualizados en App Store.",
+   "No garantiza recuperar datos tras perder el dispositivo si no hay una copia. No renueva ni cancela servicios externos."
+  ],
+  "11": [
+   "Exportar e importar una copia",
+   "Utiliza los ajustes de exportación e importación para conservar tu archivo .pvault en un lugar que controles.",
+   "Antes de cambiar de teléfono exporta y localiza el archivo. En el nuevo dispositivo elige el archivo al importar, comprueba la vista previa y selecciona fusionar o reemplazar. Reemplazar sobrescribe los datos actuales; respáldalos por separado.",
+   "Si la importación falla, conserva el archivo original y comprueba formato y acceso. No borres el dispositivo anterior ni la copia hasta verificar los datos restaurados."
+  ],
+  "12": [
+   "Eliminar tus datos locales",
+   "No hay una cuenta de usuario que cerrar: eliminar la app y quitar los archivos exportados son operaciones diferentes.",
+   "Antes de borrar, decide si conservarás una copia. En iOS elige Eliminar app, no solo descargar la app; gestiona por separado archivos exportados y copias del dispositivo.",
+   "Después del borrado, los datos locales podrían ser irrecuperables. Las copias guardadas en otros lugares o en respaldos del dispositivo no se borran automáticamente."
+  ]
+ },
+ "zh-hans": {
+  "01": [
+   "手机里的证件整理工具",
+   "按证件类型整理身份证、护照、驾驶证和会员卡，保存需要的照片、证件号码与有效日期。",
+   "先添加一个常用证件，选择适合的分类，填写必要信息，再保存照片。使用搜索查找记录，而非翻找相册。",
+   "保存的是自己的参考记录，不是官方电子证件。实际办理业务是否接受照片由机构决定。"
+  ],
+  "02": [
+   "私人文件资料整理",
+   "将证书、保单和重要文件作为独立记录管理，避免把所有文件混在一个相册中。",
+   "为每份资料填写便于识别的标题、类型及必要备注；有有效日期的文件单独补上日期。重要纸质原件另外保存。",
+   "不替代官方文件、档案或法律凭证；对不需要的敏感资料不要额外复制。"
+  ],
+  "03": [
+   "手动管理订阅与续费日",
+   "把每项服务的续费日期、成本和周期记在同一处，不必授权银行账户。",
+   "按照实际收据建立一条订阅记录，选择周期、填入下一次更新日期。需要取消时去实际扣款方办理并确认。",
+   "不自动发现订阅、读取账单、执行扣款或代办取消。"
+  ],
+  "04": [
+   "按家庭成员整理证件资料",
+   "让每个家庭成员的证件有自己的归属，找资料时不用逐个翻找。",
+   "先在设置中管理成员，再将证件关联到对应成员。姓名或昵称应易于区分。给需要续期的证件填写日期。",
+   "仅保存有权管理的资料；成员归属是本机分类，不代表共享账户或跨设备同步。"
+  ],
+  "05": [
+   "在设备上保存和查找记录",
+   "手机和 iPad 上的私人记录支持离线整理，无须注册账户或使用云端同步。",
+   "出发前把需要的资料添加到设备；断网时可从应用找到已存记录。换手机或遗失设备前需要有自己保存的备份。",
+   "本机不等于绝对安全；保护设备访问和导出的文件。没有备份时不能保证恢复。"
+  ],
+  "06": [
+   "Face ID 锁定功能说明",
+   "在兼容设备上，通过设置开启 Face ID，增加打开应用时的访问保护。",
+   "先确认设备已设置生物识别，在应用设置开启锁定，退出再打开以检查访问是否受到保护。若认证失败，按实际显示提示处理。",
+   "锁定不替代设备防护或备份；不等于记录文件单独加密，不能保证抵抗所有风险。"
+  ],
+  "07": [
+   "证件到期和订阅续费提醒",
+   "证件有效日期、定期订阅续费日期可用于本地提醒。",
+   "填写正确的有效日期或下一次续费日期，确认该记录的提醒已启用，并允许设备通知。更新实际日期时一起修改记录。",
+   "默认提前时间和可选日期依记录类型及现有设置而定。不会自动换证、扣款或取消服务。"
+  ],
+  "08": [
+   "备份文件的保存与管理",
+   "应用可导出 .pvault 文件，包含已有记录，用于自己保存和后续导入。",
+   "在应用设置导出后，把备份放在自己控制且不易丢失的位置，记录备份日期，发生重要更改后重新导出。",
+   "不能将本机导出描述为实时云同步或保证所有备份都有用户密码；把备份作为敏感文件保护，不要公开上传。"
+  ],
+  "09": [
+   "在同一App管理账号密码和证件",
+   "账号记录与证件记录在一个应用中分别管理，便于按名称查找。",
+   "账号可记录网站、用户名和密码，证件可记录必要编号、照片、有效期及归属人。填表前先确认记录对应的账户或本人。",
+   "应用提供手工记录、搜索和复制，不替你更改网站密码或执行登录；不承诺自动填充或跨设备同步。"
+  ],
+  "10": [
+   "常见问题：本地记录如何使用",
+   "App 面向 iPhone 和 iPad。无需注册，记录保存在设备上，可手动整理、搜索账号密码和证件。",
+   "更换设备时应先导出备份，再根据实际导入提示处理；需要续费提醒时请开启通知。免费下载，内购权益和最新价格以 App Store 显示为准。",
+   "没有远程账户或云同步不能保证遗失设备后恢复；应用不为你续订或取消服务。"
+  ],
+  "11": [
+   "如何导出和导入备份",
+   "使用设置中的导出和导入功能，将 .pvault 文件保存在自己控制的位置。",
+   "换机前先导出并确认文件可找到；新设备安装应用后，通过导入选择文件，查看预览，选择合并或替换。替换会覆盖现有记录，应先单独备份。",
+   "导入失败时保留原文件，核对格式及权限；不要删除原设备或旧备份，直至确认新设备记录齐全。"
+  ],
+  "12": [
+   "如何删除自己的本机资料",
+   "应用没有注册账户，删除应用和已导出的备份是不同操作。",
+   "如果确实要清除资料，先决定是否需要保留备份。选择 iOS 的“删除 App”而不是仅“卸载 App”，并单独管理自己导出的文件和设备备份。",
+   "删除后本机资料可能无法找回，务必确认。不保证删除设备备份或其他地方的复制文件；这需要由你单独处理。"
+  ]
+ },
+ "id": {
+  "01": [
+   "Organisasi dokumen identitas di ponsel",
+   "Kelompokkan kartu identitas, paspor, SIM dan kartu anggota dengan foto, nomor serta tanggal berlaku yang diperlukan.",
+   "Tambahkan satu dokumen yang sering dipakai, pilih kategori, dan isi informasi yang diperlukan. Temukan kembali lewat pencarian alih-alih menelusuri galeri foto.",
+   "Catatan pribadi bukan identitas digital resmi. Pastikan kepada instansi apakah mereka menerima foto."
+  ],
+  "02": [
+   "Organisasi dokumen pribadi",
+   "Susun sertifikat, polis dan berkas penting sebagai catatan terpisah, bukan sekumpulan foto acak.",
+   "Beri judul yang mudah dikenali, kategori dan catatan yang dibutuhkan. Tambahkan tanggal bila relevan dan simpan dokumen asli penting secara terpisah.",
+   "Aplikasi tidak menggantikan dokumen resmi atau dokumen asli yang diperlukan. Hindari salinan informasi sensitif yang tidak perlu."
+  ],
+  "03": [
+   "Kelola langganan dan perpanjangan secara manual",
+   "Catat biaya, periode dan tanggal berikutnya tanpa menghubungkan rekening bank.",
+   "Buat catatan setiap paket berdasarkan bukti pembayaran aktual dan isi tanggal perpanjangan berikutnya. Untuk membatalkan, hubungi penyedia yang menagih.",
+   "Aplikasi tidak menemukan langganan secara otomatis, membaca tagihan, membayar atau membatalkan layanan."
+  ],
+  "04": [
+   "Organisasi dokumen per anggota keluarga",
+   "Hubungkan dokumen dengan orang yang sesuai sehingga lebih mudah ditemukan.",
+   "Atur anggota pada pengaturan dan pilih pemilik yang tepat pada daftar dokumen. Gunakan nama yang jelas dan catat tanggal berlaku yang relevan.",
+   "Simpan hanya informasi yang boleh Anda kelola. Ini klasifikasi lokal, bukan akun bersama atau sinkronisasi antarperangkat."
+  ],
+  "05": [
+   "Simpan dan cari informasi di perangkat",
+   "Catatan pribadi pada iPhone dan iPad dapat dikelola offline tanpa pendaftaran atau sinkronisasi cloud.",
+   "Tambahkan informasi sebelum dibutuhkan dan cari catatan yang tersimpan. Siapkan cadangan sendiri untuk menghadapi pergantian atau kehilangan perangkat.",
+   "Penyimpanan lokal bukan jaminan keamanan mutlak. Lindungi perangkat dan file ekspor; tanpa cadangan, pemulihan tidak dijamin."
+  ],
+  "06": [
+   "Kunci aplikasi dengan Face ID",
+   "Perangkat yang kompatibel dapat mengaktifkan kunci Face ID di pengaturan aplikasi untuk melindungi akses.",
+   "Periksa pengaturan biometrik perangkat, aktifkan kunci dan buka ulang aplikasi untuk memeriksa fungsinya. Jika autentikasi gagal, ikuti petunjuk layar.",
+   "Kunci tidak menggantikan perlindungan perangkat atau cadangan dan tidak menjamin setiap file memperoleh enkripsi tersendiri."
+  ],
+  "07": [
+   "Pengingat masa berlaku dan perpanjangan",
+   "Tanggal berlaku dokumen dan tanggal perpanjangan langganan dapat digunakan untuk pengingat di perangkat.",
+   "Isi tanggal yang tepat, aktifkan pengingat pada catatan dan izinkan notifikasi perangkat. Perbarui catatan jika tanggal berubah.",
+   "Waktu pengingat bergantung pada jenis catatan dan pengaturan. Aplikasi tidak memperpanjang dokumen, melakukan pembayaran, atau membatalkan layanan."
+  ],
+  "08": [
+   "Menyimpan dan mengelola file cadangan",
+   "Ekspor file .pvault untuk disimpan sendiri dan diimpor kembali nanti.",
+   "Ekspor dari pengaturan, pilih lokasi yang Anda kendalikan dan catat tanggalnya. Setelah perubahan penting, buat cadangan baru.",
+   "Ini bukan sinkronisasi cloud berkelanjutan dan tidak menjamin setiap ekspor memiliki kata sandi pengguna. Jaga cadangan sebagai file sensitif."
+  ],
+  "09": [
+   "Kata sandi dan identitas dalam satu aplikasi",
+   "Kelola login dan dokumen sebagai catatan terpisah yang dapat dicari menurut nama.",
+   "Untuk akun, catat situs, nama pengguna dan kata sandi; untuk dokumen, simpan nomor yang diperlukan, foto, tanggal dan pemilik. Periksa catatan yang tepat sebelum menyalin.",
+   "Aplikasi mendukung input manual, pencarian dan penyalinan. Tidak mengganti kata sandi layanan, melakukan login untuk Anda atau menjanjikan sinkronisasi perangkat."
+  ],
+  "10": [
+   "Pertanyaan umum tentang catatan lokal",
+   "Untuk iPhone dan iPad tanpa akun atau pendaftaran: masukkan dan cari catatan pada perangkat.",
+   "Sebelum mengganti perangkat, ekspor cadangan dan ikuti petunjuk saat mengimpor. Izinkan notifikasi untuk pengingat. Gratis diunduh; harga dan pembelian saat ini terlihat di App Store.",
+   "Pemulihan setelah kehilangan perangkat tidak dijamin jika tidak ada cadangan. Aplikasi tidak memperpanjang atau membatalkan layanan lain."
+  ],
+  "11": [
+   "Mengekspor dan mengimpor cadangan",
+   "Gunakan ekspor dan impor di pengaturan untuk menyimpan file .pvault di lokasi yang Anda kendalikan.",
+   "Ekspor sebelum mengganti ponsel dan periksa lokasi file. Di perangkat baru, pilih file saat impor, tinjau pratinjau, lalu pilih gabungkan atau ganti. Mengganti akan menimpa data saat ini; buat cadangan terpisah dulu.",
+   "Jika impor gagal, simpan file asli dan periksa format serta akses. Jangan hapus perangkat lama atau cadangan sebelum memeriksa data yang dipulihkan."
+  ],
+  "12": [
+   "Cara menghapus data lokal sendiri",
+   "Tidak ada akun terdaftar yang perlu ditutup. Menghapus aplikasi dan file cadangan ekspor adalah tindakan terpisah.",
+   "Tentukan terlebih dahulu apakah perlu menyimpan salinan. Di iOS pilih Hapus App, bukan sekadar mengeluarkan aplikasi sambil mempertahankan data. Kelola file ekspor dan cadangan perangkat secara terpisah.",
+   "Data lokal mungkin tidak dapat dikembalikan setelah penghapusan. Salinan di tempat lain atau cadangan perangkat tidak dihapus otomatis."
+  ]
+ },
+ "zh-hant": {
+  "01": [
+   "手機中的證件整理工具",
+   "分類整理身分證、護照、駕照與會員卡，保存需要的照片、證號和有效日期。",
+   "先新增一份常用證件，選擇類別並輸入必要資訊；依需要加入照片，再透過搜尋找回記錄。",
+   "這是個人參考記錄，不是官方電子證件。機構是否接受照片須另外確認。"
+  ],
+  "02": [
+   "私人文件資料整理",
+   "將證書、保單和重要文件分別保存為記錄，而非全部混在相簿。",
+   "設定可辨識的標題、類別及必要備註，有期限的文件補上有效日期。重要紙本原件另外保管。",
+   "不取代正式文件或法律憑證；不要額外複製不需要的敏感資訊。"
+  ],
+  "03": [
+   "手動管理訂閱與續約日",
+   "把每項服務的續約日期、費用及週期集中記錄，不必授權銀行帳戶。",
+   "依實際收據建立一筆訂閱，填寫週期和下次續約日期。若要取消，向實際扣款服務商辦理並確認結果。",
+   "不自動尋找訂閱、讀取帳單、執行扣款或代辦取消。"
+  ],
+  "04": [
+   "依家庭成員管理證件資料",
+   "讓家庭成員的證件有明確歸屬，減少翻找文件的時間。",
+   "先在設定中管理成員，再將證件關聯到對應成員。使用容易區分的姓名或暱稱，需要續期的證件填寫日期。",
+   "僅保存有權管理的資料；成員是裝置上的分類，不是跨裝置共用帳號。"
+  ],
+  "05": [
+   "在裝置上保存與查找記錄",
+   "iPhone 及 iPad 上的私人資料可離線整理，不必註冊帳號或使用雲端同步。",
+   "出發前將必要資料加入裝置，沒有網路也能查找已保存的記錄。換機或裝置遺失時須依賴自行保存的備份。",
+   "本機不代表絕對安全。保護裝置及匯出檔，沒有備份不能保證復原。"
+  ],
+  "06": [
+   "Face ID 鎖定功能說明",
+   "在支援的裝置上於 App 設定開啟 Face ID，為開啟 App 增加存取保護。",
+   "確認裝置的生物辨識已設定，再於 App 開啟鎖定。離開後重新開啟以檢查效果；驗證失敗時依實際畫面處理。",
+   "鎖定不取代裝置保護及備份，亦不表示每份檔案獨立加密或能抵抗所有風險。"
+  ],
+  "07": [
+   "證件到期及訂閱續約提醒",
+   "使用證件有效日期和定期訂閱續約日安排裝置上的提醒。",
+   "輸入正確到期日或下次續約日，確認該筆提醒已開啟並允許通知。日期變更時同步更新私人記錄。",
+   "提前時間依記錄類別和設定而異；不代辦換證、不扣款或取消服務。"
+  ],
+  "08": [
+   "備份檔的保存與管理",
+   "可由 App 匯出 .pvault 檔案，供使用者保留和後續匯入。",
+   "在設定匯出後存放於自行控制且不易遺失的位置，記錄日期，重大異動後重新匯出。",
+   "不等於即時雲端同步，無法保證每個備份都有使用者密碼；視為敏感檔案，不公開上傳。"
+  ],
+  "09": [
+   "在同一 App 管理帳號密碼及證件",
+   "帳號和證件使用獨立記錄，可依名稱快速搜尋。",
+   "帳號可記錄網站、使用者名稱及密碼；證件保存必要編號、照片、有效期和歸屬人。使用前確認記錄對應正確。",
+   "支援手動記錄、搜尋和複製，不代辦網站登入或更改密碼，也不承諾自動填寫或跨裝置同步。"
+  ],
+  "10": [
+   "常見問題：本機記錄如何使用",
+   "App 支援 iPhone 和 iPad，無需註冊帳號，資料存在裝置，可自行整理和搜尋。",
+   "換機前先匯出備份，再按匯入提示操作；需要續約提醒時允許通知。免費下載，內購權益及價格以 App Store 目前顯示為準。",
+   "不提供遠端帳號和雲端同步，遺失裝置後無法保證復原；不替使用者續約或取消服務。"
+  ],
+  "11": [
+   "如何匯出及匯入備份",
+   "使用設定的匯出與匯入功能，在自行控制的位置保存 .pvault 檔案。",
+   "換機前先匯出並確認可找到檔案；新裝置安裝 App 後選擇匯入檔，檢視預覽，再選合併或取代。取代會覆蓋現有記錄，請先另作備份。",
+   "若匯入失敗，保留原始檔並檢查格式與權限。確認新裝置資料齊全前，不要刪除原裝置資料或舊備份。"
+  ],
+  "12": [
+   "如何刪除自己的本機資料",
+   "App 無註冊帳號；刪除 App 與刪除已匯出的備份是不同操作。",
+   "需要清除時，先決定是否保留備份。選擇 iOS 的「刪除 App」而非僅「卸載 App」，自行處理匯出的檔案和裝置備份。",
+   "刪除後本機資料可能無法復原，請事先確認。不保證其他地方的副本或裝置備份一併清除。"
+  ]
+ },
+ "hr": {
+  "01": [
+   "Organizirajte identifikacijske dokumente na telefonu",
+   "Razvrstajte osobne iskaznice, putovnice, vozačke dozvole i članske kartice s potrebnim fotografijama, brojevima i datumima valjanosti.",
+   "Dodajte često korišten dokument, odaberite kategoriju i unesite potrebne podatke. Pronađite zapis pretraživanjem umjesto pregledavanja galerije.",
+   "Ovo je privatna referenca, a ne službeni digitalni identitet. Provjerite kod institucije prihvaća li fotografiju."
+  ],
+  "02": [
+   "Organizacija privatnih dokumenata",
+   "Potvrde, police i važne papire organizirajte u zasebne zapise umjesto pomiješanih fotografija.",
+   "Unesite prepoznatljiv naslov, kategoriju i potrebne bilješke. Dokumentima s rokom dodajte datum i čuvajte važne izvornike odvojeno.",
+   "Ne zamjenjuje službene dokumente ni potrebne izvornike. Izbjegavajte nepotrebne kopije osjetljivih podataka."
+  ],
+  "03": [
+   "Ručno upravljanje pretplatama i obnovama",
+   "Bilježite iznose, cikluse plaćanja i datume obnove bez povezivanja bankovnog računa.",
+   "Izradite zapis za svaku pretplatu prema pravom računu i zapišite sljedeću obnovu. Ako želite otkazati, učinite to kod pružatelja naplate.",
+   "Aplikacija ne otkriva pretplate automatski, ne čita račune, ne plaća niti otkazuje usluge."
+  ],
+  "04": [
+   "Organizirajte dokumente po članovima obitelji",
+   "Dodijelite dokumente odgovarajućoj osobi radi lakšeg pronalaženja.",
+   "U postavkama upravljajte članovima i povežite dokument s pripadajućom osobom. Koristite jasne nazive i relevantne rokove.",
+   "Čuvajte samo podatke kojima ste ovlašteni upravljati. To je lokalno razvrstavanje, a ne dijeljeni račun ili sinkronizacija uređaja."
+  ],
+  "05": [
+   "Spremite i pronađite informacije na uređaju",
+   "Privatni zapisi na iPhoneu i iPadu dostupni su izvan mreže bez registracije ili sinkronizacije u oblaku.",
+   "Unesite potrebne podatke unaprijed i pretražujte postojeće zapise. Pripremite vlastitu sigurnosnu kopiju za slučaj zamjene ili gubitka uređaja.",
+   "Lokalna pohrana nije jamstvo potpune sigurnosti. Zaštitite uređaj i izvezene datoteke; bez kopije oporavak nije zajamčen."
+  ],
+  "06": [
+   "Zaključavanje aplikacije pomoću Face ID-ja",
+   "Na kompatibilnim uređajima uključite zaključavanje Face ID u postavkama aplikacije.",
+   "Provjerite biometrijske postavke uređaja, aktivirajte zaključavanje i ponovno otvorite aplikaciju kako biste ga provjerili. Ako autentifikacija ne uspije, slijedite upute na zaslonu.",
+   "Zaključavanje nije zamjena za zaštitu uređaja ili sigurnosnu kopiju i ne jamči zasebno šifriranje svake datoteke."
+  ],
+  "07": [
+   "Podsjetnici na rok valjanosti i obnovu",
+   "Datumi valjanosti dokumenata i obnove pretplata mogu se koristiti za lokalne podsjetnike.",
+   "Unesite točan datum, uključite podsjetnik u zapisu i dozvolite obavijesti na uređaju. Pri promjeni datuma prilagodite zapis.",
+   "Vrijeme unaprijed ovisi o vrsti zapisa i postavkama. Aplikacija ne obnavlja dokumente, ne provodi plaćanja ni otkazivanje."
+  ],
+  "08": [
+   "Čuvanje i upravljanje sigurnosnom kopijom",
+   "Aplikacija omogućuje izvoz datoteke .pvault koju samostalno čuvate i kasnije uvozite.",
+   "Izvezite datoteku u postavkama, odaberite mjesto koje nadzirete i zabilježite datum. Nakon važnih promjena napravite novi izvoz.",
+   "To nije stalna sinkronizacija u oblaku niti je zajamčeno da svaki izvoz ima korisničku lozinku. Kopije čuvajte kao povjerljive datoteke."
+  ],
+  "09": [
+   "Lozinke i identifikacijski dokumenti u jednoj aplikaciji",
+   "Prijave i dokumente organizirajte kao odvojene zapise koje možete pronaći po nazivu.",
+   "Za pristup zapišite stranicu, korisničko ime i lozinku; za dokument potrebni broj, fotografije, valjanost i vlasnika. Provjerite pravi zapis prije kopiranja.",
+   "Aplikacija podržava ručni unos, pretragu i kopiranje. Ne mijenja vanjske lozinke, ne prijavljuje vas i ne jamči sinkronizaciju uređaja."
+  ],
+  "10": [
+   "Česta pitanja o lokalnim zapisima",
+   "Za iPhone i iPad, bez registracije ili računa: ručno unosite i pretražujte zapise na uređaju.",
+   "Prije zamjene uređaja izvezite sigurnosnu kopiju i pri uvozu slijedite upute. Za podsjetnike dopustite obavijesti. Preuzimanje je besplatno; aktualne kupnje u aplikaciji i cijene dostupne su u App Storeu.",
+   "Bez kopije oporavak nakon gubitka uređaja nije zajamčen. Aplikacija ne obnavlja ni otkazuje vanjske usluge."
+  ],
+  "11": [
+   "Izvoz i uvoz sigurnosne kopije",
+   "U postavkama koristite izvoz i uvoz kako biste .pvault datoteku čuvali pod svojom kontrolom.",
+   "Prije zamjene telefona provjerite mjesto izvezene datoteke. Na novom uređaju odaberite datoteku pri uvozu, provjerite pregled i odaberite spajanje ili zamjenu. Zamjena prepisuje trenutne podatke pa prvo izradite zasebnu kopiju.",
+   "U slučaju pogreške sačuvajte originalnu datoteku te provjerite format i pristup. Nemojte brisati stare podatke ili sigurnosnu kopiju dok ne provjerite obnovljene zapise."
+  ],
+  "12": [
+   "Kako izbrisati vlastite lokalne podatke",
+   "Nema registriranog računa za zatvaranje. Brisanje aplikacije i izvezenih sigurnosnih kopija različiti su postupci.",
+   "Prvo odlučite želite li kopiju. Na iOS-u odaberite Izbriši aplikaciju, a ne samo uklanjanje uz zadržavanje podataka. Odvojeno upravljajte izvezenim datotekama i sigurnosnim kopijama uređaja.",
+   "Nakon brisanja lokalne podatke možda nećete moći vratiti. Kopije na drugim mjestima ili u sigurnosnoj kopiji uređaja ne uklanjaju se automatski."
+  ]
+ },
+ "he": {
+  "01": [
+   "ארגון מסמכי זהות בטלפון",
+   "סדרו תעודות זהות, דרכונים, רישיונות נהיגה וכרטיסי חבר עם תמונות, מספרים ותאריכי תוקף נחוצים.",
+   "הוסיפו מסמך נפוץ, בחרו קטגוריה ומלאו פרטים נדרשים. מצאו את הרשומה בחיפוש במקום לדפדף בגלריית התמונות.",
+   "זו רשומת עזר פרטית ולא מסמך זהות דיגיטלי רשמי. בדקו עם הגוף הרלוונטי אם תמונה מתקבלת."
+  ],
+  "02": [
+   "ארגון מסמכים פרטיים",
+   "שמרו תעודות, פוליסות וניירות חשובים כרשומות נפרדות במקום אוסף תמונות מעורבב.",
+   "תנו לכל מסמך כותרת מזוהה, קטגוריה והערות דרושות. הוסיפו תאריך מתאים ושמרו מסמכי מקור חשובים בנפרד.",
+   "האפליקציה אינה מחליפה מסמכים רשמיים או מסמכי מקור נדרשים. הימנעו מעותקים מיותרים של מידע רגיש."
+  ],
+  "03": [
+   "ניהול ידני של מנויים וחידושים",
+   "רשמו מחירים, מחזורי תשלום ותאריכי חידוש ללא חיבור לחשבון בנק.",
+   "צרו רשומה לכל תכנית בהתאם לקבלה בפועל והוסיפו את החידוש הבא. אם תרצו לבטל, עשו זאת אצל הספק המחייב.",
+   "אין גילוי אוטומטי של מנויים, קריאת חשבוניות, ביצוע תשלומים או ביטול שירותים."
+  ],
+  "04": [
+   "ארגון מסמכים לפי בני משפחה",
+   "שייכו כל מסמך לאדם המתאים כדי למצוא אותו ביתר קלות.",
+   "נהלו חברים בהגדרות ושייכו את המסמך לבעליו. בחרו שמות ברורים והוסיפו תאריכי תוקף רלוונטיים.",
+   "שמרו רק נתונים שאתם רשאים לנהל. זהו סיווג מקומי ולא חשבון משותף או סנכרון בין מכשירים."
+  ],
+  "05": [
+   "שמירה וחיפוש של מידע במכשיר",
+   "רשומות פרטיות ב-iPhone וב-iPad ניתנות לניהול גם ללא רשת, ללא הרשמה או סנכרון בענן.",
+   "הזינו מראש מידע נחוץ וחפשו ברשומות שנשמרו. הכינו גיבוי בשליטתכם לפני החלפת מכשיר או למקרה של אובדן.",
+   "שמירה מקומית אינה ביטחון מוחלט. הגנו על המכשיר וקובצי הייצוא; ללא גיבוי לא מובטח שחזור."
+  ],
+  "06": [
+   "נעילת האפליקציה באמצעות Face ID",
+   "במכשיר תואם ניתן להפעיל בהגדרות האפליקציה נעילת Face ID להגנה על הגישה.",
+   "בדקו את הגדרות הזיהוי הביומטרי של המכשיר, הפעילו את הנעילה ופתחו שוב את האפליקציה כדי לבדוק אותה. במקרה של כשל אימות, פעלו לפי ההנחיות במסך.",
+   "הנעילה אינה מחליפה הגנה על המכשיר או גיבוי, ואינה מבטיחה הצפנה עצמאית של כל קובץ."
+  ],
+  "07": [
+   "תזכורות תפוגה וחידוש מנוי",
+   "תאריכי תוקף של מסמכים וימי חידוש של מנויים יכולים לשמש לתזכורות מקומיות.",
+   "הזינו את התאריך הנכון, הפעילו את התזכורת ברשומה ואפשרו התראות במכשיר. כאשר התאריך משתנה, עדכנו את הרשומה.",
+   "משך ההתראה מראש תלוי בסוג הרשומה ובהגדרות. האפליקציה אינה מחדשת מסמכים, משלמת או מבטלת שירותים."
+  ],
+  "08": [
+   "שמירה וניהול של קובץ גיבוי",
+   "אפשר לייצא קובץ .pvault לשמירה בשליטתכם ולייבא אותו בהמשך.",
+   "ייצאו בהגדרות, שמרו במקום שנמצא בשליטתכם ורשמו את התאריך. לאחר שינויים חשובים בצעו ייצוא חדש.",
+   "אין מדובר בסנכרון ענן מתמשך או בהבטחה שכל קובץ מוגן בסיסמת משתמש. שמרו על הגיבויים כקבצים רגישים."
+  ],
+  "09": [
+   "סיסמאות ומסמכי זהות באפליקציה אחת",
+   "ארגנו נתוני כניסה ומסמכים ברשומות שונות שניתן לחפש לפי שם.",
+   "רשמו בחשבון אתר, שם משתמש וסיסמה; במסמך רשמו מספר נחוץ, תמונה, תוקף ובעלים. בדקו את הרשומה לפני העתקה.",
+   "האפליקציה מציעה תיעוד ידני, חיפוש והעתקה. היא אינה משנה סיסמאות בשירותים אחרים, אינה מתחברת עבורכם ואינה מבטיחה סנכרון."
+  ],
+  "10": [
+   "שאלות נפוצות על רשומות מקומיות",
+   "לאייפון ולאייפד, ללא הרשמה או חשבון: הזינו וחפשו מידע במכשיר.",
+   "ייצאו גיבוי לפני החלפת מכשיר, ופעלו לפי ההנחיות בעת הייבוא. לקבלת תזכורות אפשרו התראות. ההורדה חינם, מחירים ורכישות עדכניים מופיעים ב-App Store.",
+   "ללא גיבוי, שחזור לאחר אובדן מכשיר אינו מובטח. האפליקציה אינה מחדשת או מבטלת שירותים חיצוניים."
+  ],
+  "11": [
+   "איך לייצא ולייבא גיבוי",
+   "השתמשו בייצוא ובייבוא בהגדרות כדי לשמור את קובץ .pvault במקום בשליטתכם.",
+   "לפני החלפת מכשיר ייצאו את הקובץ וודאו היכן אפשר למצוא אותו. במכשיר החדש בחרו בקובץ לייבוא, בדקו את התצוגה המקדימה ובחרו מיזוג או החלפה. החלפה דורסת את הנתונים הקיימים; גַּבּוּ אותם תחילה בנפרד.",
+   "אם הייבוא נכשל, שמרו את הקובץ המקורי וודאו את הפורמט והרשאות הגישה. אל תמחקו נתונים ישנים או גיבוי עד שתוודאו את הרשומות ששוחזרו."
+  ],
+  "12": [
+   "איך למחוק את המידע המקומי שלכם",
+   "אין חשבון רשום לסגור. מחיקת האפליקציה ומחיקת קובצי הגיבוי שייצאתם הן פעולות שונות.",
+   "קבעו קודם אם נדרש עותק. ב-iOS בחרו מחיקת יישום ולא רק הסרתו עם שמירת הנתונים. נהלו בנפרד קובצי ייצוא וגיבויי מכשיר.",
+   "לא תמיד אפשר לשחזר מידע מקומי לאחר מחיקה. עותקים במקומות אחרים או בגיבוי מכשיר אינם נמחקים אוטומטית."
+  ]
+ },
+ "it": {
+  "01": [
+   "Organizzare i documenti di identità sul telefono",
+   "Raccogli documenti di identità, passaporti, patenti e tessere con foto, numeri e data di validità necessari.",
+   "Aggiungi un documento usato spesso, scegli la categoria e inserisci i dati utili. Cerca la scheda invece di scorrere la galleria fotografica.",
+   "La scheda è un riferimento privato, non un documento digitale ufficiale. Verifica se l'ente accetta una fotografia."
+  ],
+  "02": [
+   "Archivio personale dei documenti",
+   "Organizza certificati, polizze e documenti importanti in schede separate anziché confonderli in una galleria.",
+   "Assegna un titolo riconoscibile, una categoria e note pertinenti. Se il documento ha una scadenza, aggiungi la data e conserva separatamente gli originali importanti.",
+   "Non sostituisce documenti ufficiali o originali previsti dalla legge. Evita copie superflue di dati sensibili."
+  ],
+  "03": [
+   "Gestire manualmente abbonamenti e rinnovi",
+   "Tieni insieme costi, periodicità e scadenze senza collegare il conto bancario.",
+   "Crea una scheda per ogni piano in base alla ricevuta, registrando il prossimo rinnovo. Per disdire, rivolgiti al fornitore che effettua l'addebito.",
+   "Non rileva automaticamente abbonamenti, non legge le fatture, non esegue pagamenti e non disdice contratti."
+  ],
+  "04": [
+   "Organizzare i documenti per familiare",
+   "Associa ogni documento alla persona interessata per ritrovarlo facilmente.",
+   "Gestisci i membri nelle impostazioni e associa le schede al titolare corretto. Usa nomi distinguibili e inserisci date di validità pertinenti.",
+   "Conserva solo dati che sei autorizzato a gestire. È un'organizzazione locale, non un account condiviso o sincronizzato."
+  ],
+  "05": [
+   "Conservare e consultare le informazioni sul dispositivo",
+   "Le schede private su iPhone e iPad si organizzano senza registrazione né sincronizzazione cloud e restano consultabili offline.",
+   "Prima di uscire inserisci le informazioni utili e cerca le schede già salvate. Tieni una copia di sicurezza in caso di cambio o smarrimento del dispositivo.",
+   "L'archiviazione locale non garantisce sicurezza assoluta. Proteggi il dispositivo e gli archivi esportati; senza backup il ripristino non è garantito."
+  ],
+  "06": [
+   "Bloccare l'app con Face ID",
+   "Sui dispositivi compatibili puoi attivare Face ID nelle impostazioni dell'app per proteggere l'accesso.",
+   "Controlla la biometria del dispositivo, attiva il blocco e riapri l'app per verificarne il funzionamento. Segui le indicazioni a schermo se l'autenticazione fallisce.",
+   "Il blocco non sostituisce la sicurezza del dispositivo o i backup e non garantisce la cifratura indipendente dei singoli file."
+  ],
+  "07": [
+   "Promemoria di scadenza e rinnovo",
+   "Le date dei documenti e dei rinnovi degli abbonamenti possono generare promemoria sul dispositivo.",
+   "Inserisci la data effettiva, attiva il promemoria della scheda e consenti le notifiche. Aggiorna la scheda quando la data cambia.",
+   "L'anticipo dipende dal tipo di scheda e dalle impostazioni. L'app non rinnova documenti, esegue addebiti o disdice servizi."
+  ],
+  "08": [
+   "Conservare e gestire il file di backup",
+   "Puoi esportare un file .pvault da custodire e importare in seguito.",
+   "Esporta dalle impostazioni, scegli uno spazio di archiviazione sotto il tuo controllo e annota la data. Dopo modifiche importanti esegui un nuovo export.",
+   "Non è sincronizzazione cloud continua, né è garantita una password personale su ogni esportazione. Tratta i backup come file riservati."
+  ],
+  "09": [
+   "Password e documenti nella stessa app",
+   "Organizza credenziali e documenti in schede diverse, ricercabili per nome.",
+   "Per gli accessi salva sito, nome utente e password; per i documenti numero necessario, foto, validità e titolare. Controlla la scheda corretta prima di copiare.",
+   "L'app offre registrazione manuale, ricerca e copia. Non cambia le password, non accede per te ai servizi e non promette sincronizzazione automatica."
+  ],
+  "10": [
+   "Domande frequenti sulle schede locali",
+   "Disponibile per iPhone e iPad, senza registrazione o account, con schede inserite e cercate direttamente sul dispositivo.",
+   "Prima di passare a un nuovo telefono esporta una copia e segui le istruzioni di importazione. Per i promemoria consenti le notifiche. Download gratuito; acquisti in-app e prezzi aggiornati in App Store.",
+   "In assenza di backup non garantisce il recupero dopo la perdita del dispositivo. Non rinnova o disdice abbonamenti esterni."
+  ],
+  "11": [
+   "Esportare e importare il backup",
+   "Usa le opzioni di esportazione e importazione nelle impostazioni per salvare il .pvault in un luogo sotto il tuo controllo.",
+   "Prima di cambiare telefono esporta e verifica il percorso del file. Sul nuovo dispositivo importa il file, controlla l'anteprima e scegli unione o sostituzione. Sostituire sovrascrive i dati presenti: esegui prima un backup separato.",
+   "Se l'importazione fallisce, conserva il file originale e verifica formato e accesso. Non cancellare il vecchio dispositivo o backup finché non hai verificato i dati ripristinati."
+  ],
+  "12": [
+   "Eliminare i dati locali",
+   "Non c'è un account da chiudere. Eliminare l'app e i file precedentemente esportati sono operazioni distinte.",
+   "Decidi prima se conservare una copia. Su iOS scegli Elimina app e non solo disinstalla mantenendo i dati. Gestisci separatamente esportazioni e backup del dispositivo.",
+   "Dopo l'eliminazione, i dati locali potrebbero non essere recuperabili. Le copie conservate altrove o nei backup del dispositivo non scompaiono automaticamente."
+  ]
+ },
+ "de": {
+  "01": [
+   "Ausweis-App für private Dokumente",
+   "Organisieren Sie Ausweise, Reisepässe, Führerscheine und Mitgliedskarten mit den benötigten Fotos, Nummern und Gültigkeitsdaten.",
+   "Legen Sie zunächst einen häufig benötigten Ausweis an, wählen Sie die Kategorie und erfassen Sie notwendige Daten und Fotos. Finden Sie den Eintrag über die Suche statt in der Fotogalerie.",
+   "Die gespeicherte Referenz ist kein amtlicher digitaler Ausweis. Ob ein Foto akzeptiert wird, entscheidet die zuständige Stelle."
+  ],
+  "02": [
+   "Private Dokumentenablage",
+   "Zertifikate, Versicherungsverträge und wichtige Unterlagen bekommen eigene Einträge statt eines großen Stapels von Fotos.",
+   "Vergeben Sie einen verständlichen Titel, eine Kategorie und nötige Notizen. Bei zeitlich begrenzten Dokumenten ergänzen Sie das Datum. Bewahren Sie wichtige Originale separat auf.",
+   "Die App ersetzt keine amtlichen Dokumente oder rechtlich erforderlichen Originale. Vermeiden Sie unnötige Kopien sensibler Daten."
+  ],
+  "03": [
+   "Abonnements und Verlängerungen manuell verwalten",
+   "Erfassen Sie Preise, Abrechnungsintervalle und nächste Termine ohne Zugriff auf Ihr Bankkonto.",
+   "Erstellen Sie anhand der jeweiligen Rechnung einen Eintrag pro Plan, einschließlich Preis und Verlängerungsdatum. Kündigen Sie bei Bedarf direkt beim abrechnenden Anbieter.",
+   "Die App entdeckt keine Abos automatisch, liest keine Rechnungen und führt weder Zahlungen noch Kündigungen durch."
+  ],
+  "04": [
+   "Dokumente für Familienmitglieder organisieren",
+   "Ordnen Sie Dokumente den rechtmäßigen Personen zu, damit sie leichter wiederzufinden sind.",
+   "Verwalten Sie die Mitglieder in den Einstellungen und verknüpfen Sie den passenden Dokumenteintrag. Nutzen Sie eindeutige Namen und ergänzen Sie relevante Verlängerungsdaten.",
+   "Erfassen Sie nur Informationen, die Sie verwalten dürfen. Die Zuordnung ist eine lokale Ordnung, kein gemeinsames Konto oder Gerätesynchronisierung."
+  ],
+  "05": [
+   "Daten auf dem eigenen Gerät speichern",
+   "Private Einträge auf dem iPhone oder iPad lassen sich ohne Anmeldung und ohne Cloud-Synchronisierung offline verwalten.",
+   "Speichern Sie benötigte Informationen vor der Reise und suchen Sie offline in vorhandenen Einträgen. Halten Sie für einen Gerätewechsel eine eigene Sicherung bereit.",
+   "Lokale Speicherung bedeutet keine absolute Sicherheit. Schützen Sie Gerät und Exportdatei; ohne Sicherung ist eine Wiederherstellung nicht garantiert."
+  ],
+  "06": [
+   "Face-ID-Sperre für die App",
+   "Auf kompatiblen Geräten kann eine Face-ID-Sperre in den App-Einstellungen eingerichtet werden.",
+   "Prüfen Sie die biometrischen Geräteeinstellungen und aktivieren Sie die Sperre in der App. Öffnen Sie diese erneut und prüfen Sie, ob der Zugriff geschützt ist. Folgen Sie bei fehlgeschlagener Authentifizierung der Bildschirmanzeige.",
+   "Die Sperre ersetzt weder Geräteschutz noch Sicherung und garantiert nicht die unabhängige Verschlüsselung einzelner Dateien."
+  ],
+  "07": [
+   "Erinnerungen an Ablauf und Verlängerung",
+   "Gültigkeitsdaten von Dokumenten und nächste Termine wiederkehrender Abos können lokale Erinnerungen auslösen.",
+   "Tragen Sie die richtigen Daten ein, aktivieren Sie die Erinnerung am jeweiligen Eintrag und erlauben Sie Benachrichtigungen. Bei geänderten Terminen aktualisieren Sie die Angaben.",
+   "Der Vorlauf richtet sich nach Eintragstyp und Einstellungen. Die App verlängert keine Dokumente oder Abos und führt keine Zahlungen aus."
+  ],
+  "08": [
+   "Backup-Datei sicher aufbewahren",
+   "Die App kann einen .pvault-Export zum selbstständigen Aufbewahren und späteren Import erstellen.",
+   "Exportieren Sie in den Einstellungen, wählen Sie einen von Ihnen kontrollierten sicheren Speicherort und notieren Sie das Erstellungsdatum. Nach einer wichtigen Änderung exportieren Sie erneut.",
+   "Es handelt sich nicht um laufende Cloud-Synchronisierung; nicht jeder Export ist durch ein eigenes Benutzerpasswort geschützt. Behandeln Sie Sicherungen als vertrauliche Dateien."
+  ],
+  "09": [
+   "Passwörter und Ausweise in einer App",
+   "Verwalten Sie Zugangsdaten und Dokumente als unterschiedliche, durchsuchbare Einträge.",
+   "Für einen Login können Webseite, Benutzername und Passwort erfasst werden; für ein Dokument die benötigte Nummer, Fotos, Gültigkeit und Person. Vor dem Kopieren prüfen Sie den richtigen Eintrag.",
+   "Die App speichert, sucht und kopiert manuell. Sie ändert keine Passwörter, meldet Sie nicht bei anderen Diensten an und verspricht keine Gerätesynchronisierung."
+  ],
+  "10": [
+   "Häufige Fragen zur lokalen Datenablage",
+   "Password & ID Wallet ist für iPhone und iPad verfügbar. Sie benötigen keine Registrierung und organisieren Informationen manuell.",
+   "Beim Gerätewechsel sichern Sie die Daten erst als Datei und befolgen beim Import die Anzeige. Für Erinnerungen erlauben Sie Mitteilungen. Die App ist kostenlos herunterladbar; aktuelle In-App-Käufe stehen im App Store.",
+   "Eine Wiederherstellung nach Verlust ist ohne Sicherung nicht garantiert. Die App verlängert oder kündigt keine externen Verträge."
+  ],
+  "11": [
+   "Backup exportieren und wieder importieren",
+   "Export und Import in den Einstellungen ermöglichen Ihnen, die .pvault-Datei selbst zu verwalten.",
+   "Exportieren Sie vor dem Gerätewechsel und stellen Sie sicher, dass die Datei auffindbar ist. Installieren Sie die App auf dem neuen Gerät, wählen Sie beim Import die Datei, prüfen Sie die Vorschau und wählen Sie Zusammenführen oder Ersetzen. Ersetzen überschreibt vorhandene Daten: vorher separat sichern.",
+   "Bei einem Fehler alte Datei behalten und Format sowie Dateizugriff prüfen. Erst nach Kontrolle der neuen Einträge alte Daten entfernen."
+  ],
+  "12": [
+   "Eigene lokale Daten löschen",
+   "Die App benötigt kein Konto; das Löschen der App und das Löschen exportierter Sicherungen sind getrennte Vorgänge.",
+   "Entscheiden Sie zuerst, ob Sie eine Sicherung behalten möchten. Verwenden Sie auf iOS App löschen statt nur App auslagern. Verwalten Sie exportierte Dateien und Geräte-Backups gesondert.",
+   "Nach dem Löschen können lokale Daten verloren sein. Kopien an anderen Orten oder Geräte-Backups werden dadurch nicht automatisch entfernt."
+  ]
+ }
+}

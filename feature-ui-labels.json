@@ -1,0 +1,232 @@
+{
+ "ar": {
+  "settings.export": "تصدير البيانات",
+  "settings.import": "استيراد البيانات",
+  "settings.import.merge": "دمج البيانات المستوردة",
+  "settings.import.replace": "استبدال جميع البيانات الحالية",
+  "settings.faceid.title": "قفل Face ID",
+  "document.owner": "المالك",
+  "document.validity": "صلاحية المستند",
+  "settings.membership.upgrade": "ترقية"
+ },
+ "cs": {
+  "settings.export": "Export dat",
+  "settings.import": "Importovat data",
+  "settings.import.merge": "Sloučit import",
+  "settings.import.replace": "Nahradit všechna aktuální data",
+  "settings.faceid.title": "Zámek Face ID",
+  "document.owner": "vlastník",
+  "document.validity": "Platnost dokumentu",
+  "settings.membership.upgrade": "Upgrade"
+ },
+ "da": {
+  "settings.export": "Eksporter data",
+  "settings.import": "Importer data",
+  "settings.import.merge": "Fletimport",
+  "settings.import.replace": "Erstat alle aktuelle data",
+  "settings.faceid.title": "Face ID-lås",
+  "document.owner": "Ejer",
+  "document.validity": "Dokumentets gyldighed",
+  "settings.membership.upgrade": "Opgradering"
+ },
+ "de": {
+  "settings.export": "Daten exportieren",
+  "settings.import": "Daten importieren",
+  "settings.import.merge": "Import zusammenführen",
+  "settings.import.replace": "Alle aktuellen Daten ersetzen",
+  "settings.faceid.title": "Face ID-Sperre",
+  "document.owner": "Zugeordnet zu",
+  "document.validity": "Gültigkeit des Dokuments",
+  "settings.membership.upgrade": "Upgrade"
+ },
+ "en": {
+  "settings.export": "Export Data",
+  "settings.import": "Import Data",
+  "settings.import.merge": "Merge Import",
+  "settings.import.replace": "Replace All Current Data",
+  "settings.faceid.title": "Face ID Lock",
+  "document.owner": "Owner",
+  "document.validity": "Document Validity",
+  "settings.membership.upgrade": "Upgrade"
+ },
+ "es": {
+  "settings.export": "Exportar datos",
+  "settings.import": "Importar datos",
+  "settings.import.merge": "Importar combinando",
+  "settings.import.replace": "Reemplazar todos los datos actuales",
+  "settings.faceid.title": "Bloqueo con Face ID",
+  "document.owner": "Titular del documento",
+  "document.validity": "Validez del documento",
+  "settings.membership.upgrade": "Mejorar"
+ },
+ "fi": {
+  "settings.export": "Vie tiedot",
+  "settings.import": "Tuo tiedot",
+  "settings.import.merge": "yhdistämisen tuonti",
+  "settings.import.replace": "Korvaa kaikki nykyiset tiedot",
+  "settings.faceid.title": "Face ID -lukko",
+  "document.owner": "Omistaja",
+  "document.validity": "Asiakirjan voimassaolo",
+  "settings.membership.upgrade": "Päivitys"
+ },
+ "fr": {
+  "settings.export": "Exporter les données",
+  "settings.import": "Importer des données",
+  "settings.import.merge": "Fusionner les données",
+  "settings.import.replace": "Remplacer toutes les données actuelles",
+  "settings.faceid.title": "Verrouillage Face ID",
+  "document.owner": "Propriétaire",
+  "document.validity": "Validité du document",
+  "settings.membership.upgrade": "Passer à Pro"
+ },
+ "he": {
+  "settings.export": "ייצוא נתונים",
+  "settings.import": "ייבוא נתונים",
+  "settings.import.merge": "מיזוג ייבוא",
+  "settings.import.replace": "החלף את כל הנתונים הנוכחיים",
+  "settings.faceid.title": "מנעול Face ID",
+  "document.owner": "בעלים",
+  "document.validity": "תוקף המסמך",
+  "settings.membership.upgrade": "שדרוג"
+ },
+ "hr": {
+  "settings.export": "Izvoz podataka",
+  "settings.import": "Uvoz podataka",
+  "settings.import.merge": "Spoji uvoz",
+  "settings.import.replace": "Zamijeni sve trenutne podatke",
+  "settings.faceid.title": "Face ID Brava",
+  "document.owner": "Vlasnik",
+  "document.validity": "Valjanost dokumenta",
+  "settings.membership.upgrade": "Nadogradnja"
+ },
+ "hu": {
+  "settings.export": "Adatok exportálása",
+  "settings.import": "Adatok importálása",
+  "settings.import.merge": "Importálás egyesítése",
+  "settings.import.replace": "Cserélje ki az összes aktuális adatot",
+  "settings.faceid.title": "Face ID zár",
+  "document.owner": "Tulajdonos",
+  "document.validity": "A dokumentum érvényessége",
+  "settings.membership.upgrade": "Frissítés"
+ },
+ "id": {
+  "settings.export": "Ekspor Data",
+  "settings.import": "Impor Data",
+  "settings.import.merge": "Gabungkan Impor",
+  "settings.import.replace": "Ganti Semua Data Saat Ini",
+  "settings.faceid.title": "Kunci Face ID",
+  "document.owner": "Pemilik",
+  "document.validity": "Validitas Dokumen",
+  "settings.membership.upgrade": "Tingkatkan"
+ },
+ "it": {
+  "settings.export": "Esporta dati",
+  "settings.import": "Importa dati",
+  "settings.import.merge": "Unisci importazione",
+  "settings.import.replace": "Sostituisci tutti i dati correnti",
+  "settings.faceid.title": "Blocco con Face ID",
+  "document.owner": "Proprietario",
+  "document.validity": "Validità del documento",
+  "settings.membership.upgrade": "Aggiornamento"
+ },
+ "ja": {
+  "settings.export": "データを書き出す",
+  "settings.import": "データを読み込む",
+  "settings.import.merge": "マージして読み込む",
+  "settings.import.replace": "現在のすべてのデータを置き換え",
+  "settings.faceid.title": "Face IDロック",
+  "document.owner": "所有者",
+  "document.validity": "書類の有効期間",
+  "settings.membership.upgrade": "アップグレード"
+ },
+ "ko": {
+  "settings.export": "데이터 내보내기",
+  "settings.import": "데이터 가져오기",
+  "settings.import.merge": "병합 가져오기",
+  "settings.import.replace": "현재 데이터 모두 바꾸기",
+  "settings.faceid.title": "Face ID 잠금",
+  "document.owner": "소유자",
+  "document.validity": "문서 유효성",
+  "settings.membership.upgrade": "업그레이드"
+ },
+ "nb": {
+  "settings.export": "Eksporter data",
+  "settings.import": "Importer data",
+  "settings.import.merge": "Slå sammen import",
+  "settings.import.replace": "Erstatt alle gjeldende data",
+  "settings.faceid.title": "Face ID-lås",
+  "document.owner": "Eier",
+  "document.validity": "Dokumentets gyldighet",
+  "settings.membership.upgrade": "Oppgradering"
+ },
+ "nl": {
+  "settings.export": "Gegevens exporteren",
+  "settings.import": "Gegevens importeren",
+  "settings.import.merge": "Import samenvoegen",
+  "settings.import.replace": "Vervang alle huidige gegevens",
+  "settings.faceid.title": "Gezichts-ID-vergrendeling",
+  "document.owner": "Eigenaar",
+  "document.validity": "Documentgeldigheid",
+  "settings.membership.upgrade": "Upgraden"
+ },
+ "pl": {
+  "settings.export": "Eksportuj dane",
+  "settings.import": "Importuj dane",
+  "settings.import.merge": "Połącz import",
+  "settings.import.replace": "Zastąp wszystkie bieżące dane",
+  "settings.faceid.title": "Blokada Face ID",
+  "document.owner": "Właściciel",
+  "document.validity": "Ważność dokumentu",
+  "settings.membership.upgrade": "Uaktualnij"
+ },
+ "pt-br": {
+  "settings.export": "Exportar os Dados",
+  "settings.import": "Importar Dados",
+  "settings.import.merge": "Mesclar Importação",
+  "settings.import.replace": "Substituir todos os dados atuais",
+  "settings.faceid.title": "Bloqueio de ID facial",
+  "document.owner": "Dono",
+  "document.validity": "Validade do Documento",
+  "settings.membership.upgrade": "Actualização"
+ },
+ "sv": {
+  "settings.export": "Exportera data",
+  "settings.import": "Importera data",
+  "settings.import.merge": "Sammanfoga import",
+  "settings.import.replace": "Ersätt alla aktuella data",
+  "settings.faceid.title": "Face ID-lås",
+  "document.owner": "Ägare",
+  "document.validity": "Dokumentets giltighet",
+  "settings.membership.upgrade": "Uppgradering"
+ },
+ "tr": {
+  "settings.export": "Verileri Dışa Aktar",
+  "settings.import": "Verileri İçe Aktarma",
+  "settings.import.merge": "Birleştirme İçe Aktarma",
+  "settings.import.replace": "Mevcut Tüm Verileri Değiştir",
+  "settings.faceid.title": "Yüz Kimliği Kilidi",
+  "document.owner": "Sahibi",
+  "document.validity": "Belge Geçerliliği",
+  "settings.membership.upgrade": "Yükseltmesi"
+ },
+ "zh-hans": {
+  "settings.export": "导出数据",
+  "settings.import": "导入数据",
+  "settings.import.merge": "合并导入",
+  "settings.import.replace": "替换当前全部数据",
+  "settings.faceid.title": "Face ID 锁定",
+  "document.owner": "归属人",
+  "document.validity": "证件有效期",
+  "settings.membership.upgrade": "升级"
+ },
+ "zh-hant": {
+  "settings.export": "匯出資料",
+  "settings.import": "匯入資料",
+  "settings.import.merge": "合併匯入",
+  "settings.import.replace": "取代目前全部資料",
+  "settings.faceid.title": "Face ID 鎖定",
+  "document.owner": "歸屬人",
+  "document.validity": "證件有效期限",
+  "settings.membership.upgrade": "升級"
+ }
+}
