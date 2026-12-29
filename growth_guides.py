@@ -1,0 +1,61 @@
+"""Localized, individually edited user guides. Append to existing site only."""
+import html, json, pathlib, xml.etree.ElementTree as ET
+BASE="https://wallet.haoapps.tech"
+LOCALES={
+"en":("English","Home","Practical guides","Steps","Example","How the app helps","Source","Related feature","Download on the App Store"),
+"de":("Deutsch","Startseite","Anleitungen","Schritte","Beispiel","So hilft die App","Quelle","Passende Funktion","Im App Store laden"),
+"ja":("日本語","ホーム","使い方ガイド","手順","入力例","アプリでできること","出典","関連機能","App Storeで入手"),
+"fr":("Français","Accueil","Guides pratiques","Étapes","Exemple","Ce que permet l’app","Source","Fonction associée","Télécharger sur l’App Store"),
+"es":("Español","Inicio","Guías prácticas","Pasos","Ejemplo","Cómo ayuda la aplicación","Fuente","Función relacionada","Descargar en App Store"),
+"zh-hans":("简体中文","首页","实用指南","操作步骤","示例","密码证件夹能做什么","参考来源","相关功能","在 App Store 下载"),
+"zh-hant":("繁體中文","首頁","實用指南","操作步驟","範例","密碼證件夾能做什麼","參考來源","相關功能","在 App Store 下載")
+}
+def locpath(slug, loc): return ("/" if loc=="en" else "/"+loc+"/")+"guides/"+slug+"/"
+def esc(t): return html.escape(t,quote=True)
+def generate(root):
+    root=pathlib.Path(root)
+    data=json.loads((root/"growth-guides.json").read_text())
+    paths=[]
+    cards=[]
+    for slug, item in data.items():
+        for lang, labels in LOCALES.items():
+            native,home,guides,steps,example,app,source,related,download=labels
+            title,desc,intro,bullets,ex,about=item[lang]
+            path=locpath(slug,lang)
+            alternates="\n".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{locpath(slug,l)}">' for l in LOCALES)
+            alternates+=f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{locpath(slug,"en")}">'
+            langlinks=" · ".join(f'<a href="{locpath(slug,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())
+            siblings="".join(f'<li><a href="{locpath(k,lang)}">{esc(v[lang][0])}</a></li>' for k,v in data.items() if k!=slug)
+            body=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)} | Password &amp; ID Wallet</title>
+<meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE}{path}">{alternates}
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}">
+<link rel="stylesheet" href="/assets/style.css?v=5"><link rel="icon" href="/assets/app-icon.png">
+<style>.guide {{max-width:720px;margin:auto;padding:30px 20px 48px;overflow-wrap:anywhere}}.guide h1{{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15}}.guide h2{{font-size:1.4rem;margin-top:30px}}.guide li{{margin-bottom:10px}}.guide nav{{margin:18px 0}}.guide .langlinks{{line-height:2}}.guide a{{text-decoration:underline}}</style></head>
+<body><main class="guide"><nav><a href="{"/" if lang=="en" else "/"+lang+"/"}">{home}</a> · <a href="/blog/">{guides}</a></nav><h1>{esc(title)}</h1><p>{esc(desc)}</p><p>{esc(intro)}</p>
+<h2>{steps}</h2><ol>{"".join(f"<li>{esc(x)}</li>" for x in bullets)}</ol>
+<h2>{example}</h2><p>{esc(ex)}</p><h2>{app}</h2><p>{esc(about)}</p><p><a href="{item["related"]}">{related}</a> · <a href="https://apps.apple.com/app/id6793384013">{download}</a></p>
+<p><a href="{item["source"]}">{source}</a></p><h2>{guides}</h2><ul>{siblings}</ul>
+<p class="langlinks">{langlinks}</p></main></body></html>'''
+            dest=root/path.strip("/")/"index.html";dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(body,encoding="utf-8")
+            paths.append(path)
+        cards.append("<li>"+esc(item["en"][0])+" — "+" · ".join(f'<a href="{locpath(slug,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())+"</li>")
+    blog=root/"blog/index.html"
+    text=blog.read_text()
+    section='<section id="localized-guides"><div class="wrap"><h2>Practical guides</h2><ul>'+"".join(cards)+"</ul></div></section>"
+    if '<section id="localized-guides">' in text:
+        import re
+        text=re.sub(r'<section id="localized-guides">.*?</section>',section,text,flags=re.S)
+    else:
+        assert "</body>" in text
+        # Insert before existing footer to preserve its role.
+        assert "<footer>" in text
+        text=text.replace("<footer>", section+"<footer>",1)
+    blog.write_text(text)
+    sm=root/"sitemap.xml";xml=sm.read_text()
+    ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
+    old={n.text for n in ET.fromstring(xml).findall("s:url/s:loc",ns)}
+    extra=[f'  <url><loc>{BASE}{p}</loc><lastmod>2026-12-29</lastmod></url>' for p in paths if BASE+p not in old]
+    if extra: sm.write_text(xml.replace("</urlset>","\n"+"\n".join(extra)+"\n</urlset>"))
+    return paths
+if __name__=="__main__": print(len(generate(pathlib.Path(__file__).parent)))
