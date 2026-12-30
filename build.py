@@ -9,7 +9,8 @@ TERMS = "https://password.haoapps.tech/terms.html"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 # human-visitor-beacon
-BEACON_HTML = '''<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>'''
+BEACON_HTML = '''<!-- human-visitor-beacon -->
+<script>(function(){try{var u='https://hit.haoapps.tech/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'');if(navigator.sendBeacon){navigator.sendBeacon(u);}else{new Image().src=u;}}catch(e){}})();</script>'''
 
 def head(title, desc, path, img="/assets/app-icon.png", hreflang=""):
     return f'''<!DOCTYPE html>
@@ -600,3 +601,10 @@ paths = ["/","/zh-hans/","/zh-hant/","/ja/","/de/","/fr/","/es/","/id-vault-app/
 open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>2026-12-02</lastmod></url>" for p in paths) + "\n</urlset>\n")
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 print("sitemap+robots done,", len(paths), "urls")
+
+# Individually authored localized growth guides
+from growth_guides import generate
+generate(ROOT)
+
+from growth_features import feature_generate
+feature_generate(ROOT)
