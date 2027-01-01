@@ -36,6 +36,7 @@ def generate(root):
     data=json.loads((root/"growth-guides.json").read_text())
     paths=[]
     cards=[]
+    modified={}
     for slug, item in data.items():
         for lang, labels in LOCALES.items():
             native,home,guides,steps,example,app,source,related,download=labels
@@ -47,7 +48,12 @@ def generate(root):
             alternates="\n".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{locpath(slug,l)}">' for l in LOCALES)
             alternates+=f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{locpath(slug,"en")}">'
             langlinks=" · ".join(f'<a href="{locpath(slug,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())
-            siblings="".join(f'<li><a href="{locpath(k,lang)}">{esc(v[lang][0])}</a></li>' for k,v in list((k,v) for k,v in data.items() if k!=slug)[:3])
+            choices=[(k,v) for k,v in data.items() if k!=slug]
+            if item.get("expansion"):
+                selections=item["related_guides"]
+                assert len(selections)==3 and len(set(selections))==3 and slug not in selections
+                choices=[(k,data[k]) for k in selections]
+            siblings="".join(f'<li><a href="{locpath(k,lang)}">{esc(v[lang][0])}</a></li>' for k,v in choices[:3])
             body=f'''<!doctype html><html lang="{lang}" dir="{"rtl" if lang in ("ar","he") else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | Password &amp; ID Wallet</title>
 <meta name="description" content="{esc(desc)}"><link rel="canonical" href="{BASE}{path}">{alternates}
@@ -57,11 +63,15 @@ def generate(root):
 <body><main class="guide"><nav><a href="{homepage(lang)}">{home}</a> · <a href="{indexpath(lang)}">{guides}</a></nav><h1>{esc(title)}</h1><p>{esc(desc)}</p><p>{esc(intro)}</p>{tool(slug,lang)}
 <h2>{steps}</h2><ol>{"".join(f"<li>{esc(x)}</li>" for x in bullets)}</ol>
 <h2>{example}</h2><p>{esc(ex)}</p><h2>{app}</h2><p>{esc(about)}</p><p><a href="{item["related"]}">{related}</a> · <a href="https://apps.apple.com/app/id6793384013">{download}</a></p>
-<p><a href="{esc(reference)}">{source}</a></p><h2>{guides}</h2><ul>{siblings}</ul>
+{f'<p><a href="{esc(reference)}">{source}</a></p>' if reference else ''}<h2>{guides}</h2><ul>{siblings}</ul>
 <p class="langlinks">{langlinks}</p></main></body></html>'''
             dest=root/path.strip("/")/"index.html";dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(body,encoding="utf-8")
             paths.append(path)
-        cards.append("<li>"+esc(item["en"][0])+" — "+" · ".join(f'<a href="{locpath(slug,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())+"</li>")
+            modified[path]=item.get("lastmod","2026-12-29")
+        if item.get("expansion"):
+            cards.append(f'<li><a href="{locpath(slug,"en")}">{esc(item["en"][0])}</a></li>')
+        else:
+            cards.append("<li>"+esc(item["en"][0])+" — "+" · ".join(f'<a href="{locpath(slug,l)}" hreflang="{l}" lang="{l}">{esc(v[0])}</a>' for l,v in LOCALES.items())+"</li>")
     for lang,labels in LOCALES.items():
         native,home,guides,steps,example,app,source,related,download=labels
         path=indexpath(lang)
@@ -86,7 +96,7 @@ def generate(root):
     sm=root/"sitemap.xml";xml=sm.read_text()
     ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
     old={n.text for n in ET.fromstring(xml).findall("s:url/s:loc",ns)}
-    extra=[f'  <url><loc>{BASE}{p}</loc><lastmod>2026-12-29</lastmod></url>' for p in paths if BASE+p not in old]
+    extra=[f'  <url><loc>{BASE}{p}</loc><lastmod>{modified.get(p,"2026-12-29")}</lastmod></url>' for p in paths if BASE+p not in old]
     if extra: sm.write_text(xml.replace("</urlset>","\n"+"\n".join(extra)+"\n</urlset>"))
     return paths
 if __name__=="__main__": print(len(generate(pathlib.Path(__file__).parent)))

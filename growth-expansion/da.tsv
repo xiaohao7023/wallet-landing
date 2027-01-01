@@ -1,0 +1,23 @@
+Reference til sygeforsikringskort|Navn eller alias, forsikringsselskab, medlemsreference, kortdato|Bekræft oplysninger hos forsikringsselskabet og opbevar helbredsoplysninger separat.|Forsikring A · ref 42
+Organisering af køretøjsdokumenter|Køretøjsnavn, myndighed, registreringsreference, gyldighed|Kontrollér originalen før fornyelse; en kopi erstatter ikke officiel registrering.|Bil A · ref 31
+Tjek pas før rejsen|Alias, udstedelsesland, pasreference, udløbsdato|Kontrollér originalpasset og officielle indrejsekrav; et foto er ikke et rejsedokument.|Rejsende A · ref 82
+Kørekortreference|Alias, myndighed, kategori, gyldighed|Brug det krævede officielle kørekort; en privat note beviser ikke førerret.|Fører A · kategori B
+Fornyelse af erhvervslicens|Erhverv, udsteder, registreringsreference, kontroldato|Bekræft krav og dokumenter hos den udstedende myndighed.|Licens A · udsteder B
+Studiekortreference|Skole, alias, studiereference, gyldighed|Kontrollér aktuel studiestatus før brug af rabat.|Skole A · ref 63
+Reference til bibliotekskort|Bibliotek, medlemsreference, alias, gyldighed|Kontrollér kontoen og brug bibliotekets officielle kort ved lån.|Bibliotek A · ref 17
+Find den rette loyalitetskonto|Program, medlemsreference, loginmail, formål|Bekræft kontoen ved kassen; en note beregner ikke point eller indløser dem.|Program A · ref 91
+Serienumre på husholdningsapparater|Model, serie, købsdato, kvitteringens placering|Læs typeskiltet og gem kvitteringen; kontrollér garantien hos sælgeren.|Vaskemaskine A · serie 53
+Tjek visum før rejsen|Destination, visumtype, ansøgningsreference, gyldighed|Indrejsekrav og opholdstid kan adskille sig fra datoen; tjek officielle kilder.|Rejse A · ref 14
+Gavekortreference|Udsteder, maskeret kortnummer, kvittering, angivet dato|Tjek saldo hos udstederen; skriv ikke fulde indløsningskoder eller PIN i offentlige lister.|Butik A · kort 72
+Reference til medarbejderkort|Organisation, kortalias, udsteder, afleveringsdato|Følg arbejdsgiverens sikkerhedsregler; en kopi giver ikke adgang.|Organisation A · kort 44
+Find brugernavnet på en konto|Tjeneste, brugernavn eller mail, loginmetode, gendannelsesreference|Brug officiel kontohjælp og bekræft den rigtige konto før kodeordsskift.|Tjeneste A · projektkonto
+Konti før telefonskift|Vigtig tjeneste, login, gendannelse, bekræftelsesstatus|Kontrollér adgang og sikkerhedskopi før du afleverer den gamle telefon.|Mail A · begge enheder kontrolleret
+Knyt login til den rigtige tjeneste|Officielt tjenestenavn, loginmetode, alias, officiel adresse|Nogle tjenester bruger Apple eller Google i stedet for et selvstændigt kodeord. Tjek metoden.|Tjeneste A · Log ind med Apple
+Organiser husstandens konti|Tjeneste, godkendt kontoejer, login, ansvar|Respektér vilkårene og aftal ansvar; lokale poster synkroniseres ikke mellem familiemedlemmer.|Internet A · ejer A
+Bankloginreference|Bank, kontoalias, officiel loginmetode, officiel hjælp|Brug bankens officielle app; skriv aldrig PIN eller engangskoder i offentlige lister.|Bank A · daglig konto
+Knyt mailalias til login|Tjeneste, nøjagtigt alias, gendannelsesmail, formål|Bekræft hvilket alias tjenesten genkender, før du ændrer det.|Butik A · indkøbsalias
+Organiser abonnementskvitteringer|Tjeneste, faktureringsudbyder, kvitteringsreference, beløb og interval|Afstem opkrævningen med den faktiske kvittering; appen henter ikke fakturaer eller bestrider betalinger.|Tjeneste A · kvittering 42
+Oversigt over tilbagevendende tjenester|Tjeneste, betaler, interval, bekræftet fornyelse|Sammenhold kvitteringer, abonnementslister og kontoudtog for at finde manglende eller dobbelte tjenester. Notér betaler og interval for hver tjeneste.|Lagring A · årligt
+Betaler af familieabonnement|Tjeneste, plan, betalerens alias, fornyelse|Bekræft hvem der administrerer abonnementet, og undgå dubletter for hvert medlem.|Musik A · familie · ansvarlig A
+Tjek studenterabonnement|Tjeneste, plan, statusdato, fornyelse|Tjek om ny dokumentation kræves, og hvad der ændres efter studiestatus ophører.|Tjeneste A · før semesterafslutning
+Abonnementer efter kortskift|Tjeneste, faktureringskanal, næste fornyelse, ændringsstatus|Opdatér betaling hos udbyderen; skriv ikke fulde kortnumre eller sikkerhedskoder i offentlige formularer.|Video A · betaling opdateret

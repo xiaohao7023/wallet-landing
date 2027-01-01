@@ -1,0 +1,23 @@
+Sağlık sigortası kartı referansı|Ad veya takma ad, sigorta şirketi, üyelik referansı, kart tarihi|Güncel bilgileri sigorta şirketinden doğrulayın, sağlık verilerini ayrı saklayın.|Sigorta A · ref. 42
+Araç kayıt belgelerini düzenleme|Araç adı, kurum, kayıt referansı, geçerlilik|Yenilemeden önce orijinali kontrol edin; kopya resmi tescilin yerine geçmez.|Araç A · ref. 31
+Seyahat öncesi pasaport kontrolü|Takma ad, veren ülke, pasaport referansı, son geçerlilik|Orijinal pasaport ve resmi giriş koşullarını kontrol edin; fotoğraf seyahat belgesi değildir.|Yolcu A · ref. 82
+Ehliyet bilgisi referansı|Takma ad, veren kurum, ehliyet sınıfı, geçerlilik|Gerekli resmi ehliyeti kullanın; özel kayıt sürüş yetkisini kanıtlamaz.|Sürücü A · B sınıfı
+Mesleki lisans yenileme kontrolü|Meslek, kurum, kayıt referansı, kontrol tarihi|Yenileme koşullarını ve belgeleri veren kurumdan doğrulayın.|Lisans A · kurum B
+Öğrenci kartı bilgileri|Okul, takma ad, öğrenci referansı, geçerlilik|Öğrenci indiriminden önce güncel durumunuzu doğrulayın.|Okul A · ref. 63
+Kütüphane kartı referansı|Kütüphane, üyelik referansı, takma ad, geçerlilik|Hesabı kontrol edin ve ödünç alma için resmi kartı kullanın.|Kütüphane A · ref. 17
+Sadakat hesabı üyelik bilgileri|Program, üye referansı, giriş e-postası, amaç|Kasada doğru hesabı doğrulayın; özel not puan hesaplamaz veya kullanmaz.|Program A · ref. 91
+Ev aletlerinin seri numaraları|Model, seri numarası, alış tarihi, fiş konumu|Cihaz etiketini okuyun ve fişi saklayın; garantiyi satıcıyla kontrol edin.|Çamaşır makinesi A · seri 53
+Yolculuktan önce vize kontrolü|Varış yeri, vize türü, başvuru referansı, geçerlilik|Giriş koşulları ve kalış süresi geçerlilikten farklı olabilir; resmi kaynakları kontrol edin.|Seyahat A · ref. 14
+Hediye kartı referansı|Veren kuruluş, maskelenmiş numara, fiş konumu, tarih|Bakiyeyi veren kuruluştan kontrol edin; tam kullanım kodu veya PIN'i açık listelere yazmayın.|Mağaza A · kart 72
+Çalışan kartı bilgileri|Kuruluş, kart takma adı, veren bölüm, iade tarihi|İşverenin güvenlik politikasını izleyin; kopya erişim yetkisi sağlamaz.|Kuruluş A · kart 44
+Hesap kullanıcı adını bulma|Hizmet, kullanıcı adı veya e-posta, giriş yöntemi, kurtarma referansı|Resmi hesap desteğini kullanın ve parola değiştirmeden önce doğru hesabı doğrulayın.|Hizmet A · proje hesabı
+Telefon değişiminden önce hesap kontrolü|Önemli hizmet, giriş, kurtarma, doğrulama durumu|Eski telefonu teslim etmeden önce yeni cihazda erişimi ve yedekleri kontrol edin.|Posta A · iki cihaz doğrulandı
+Girişi doğru hizmetle eşleştirme|Resmi hizmet adı, giriş yöntemi, hesap takma adı, resmi adres|Bazı hizmetler ayrı parola yerine Apple veya Google kullanır; yöntemi kontrol edin.|Hizmet A · Apple ile giriş
+Ev hesaplarını düzenleme|Hizmet, yetkili hesap sahibi, giriş yöntemi, sorumluluk|Koşullara uyun ve sorumluları belirleyin; yerel kayıtlar aile arasında otomatik eşitlenmez.|İnternet A · sahip A
+Banka girişi referansı|Banka, hesap takma adı, resmi giriş, resmi destek|Bankanın resmi uygulamasını kullanın; PIN veya tek kullanımlık kodları açık listelere yazmayın.|Banka A · günlük hesap
+E-posta takma adını girişle eşleştirme|Hizmet, tam takma ad, kurtarma e-postası, amaç|Değiştirmeden önce hizmetin tanıdığı takma adı doğrulayın.|Mağaza A · alışveriş takma adı
+Abonelik makbuzlarını düzenleme|Hizmet, faturalandıran kuruluş, makbuz referansı, tutar ve dönem|Ödemeyi gerçek makbuzla eşleştirin; uygulama faturaları çekmez veya itiraz oluşturmaz.|Hizmet A · makbuz 42
+Düzenli hizmetlerin envanteri|Hizmet, ödeyen, dönem, doğrulanmış yenileme|Eksik veya mükerrer hizmetleri bulmak için makbuzları, abonelik listelerini ve hesap özeti açıklamalarını karşılaştırın. Her hizmetin ödeyenini ve dönemini not edin.|Depolama A · yıllık
+Aile aboneliğini kimin ödediği|Hizmet, plan, ödeyen takma adı, yenileme|Planı kimin yönettiğini doğrulayın; her aile üyesi için aynı aboneliği çoğaltmayın.|Müzik A · aile planı
+Öğrenci aboneliğini gözden geçirme|Hizmet, plan, öğrenci durum kontrolü, yenileme|Yeni öğrenci belgesi gerekip gerekmediğini ve durum bitince değişen koşulları kontrol edin.|Hizmet A · dönem sonundan önce
+Kart değişiminden sonra abonelikler|Hizmet, ödeme kanalı, sonraki yenileme, değişiklik durumu|Ödeme yöntemini sağlayıcıda değiştirin; açık formlara tam kart numarası veya güvenlik kodu yazmayın.|Video A · ödeme güncellendi

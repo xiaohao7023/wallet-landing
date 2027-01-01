@@ -1,0 +1,23 @@
+Referanse til helseforsikringskort|Navn eller alias, forsikringsselskap, medlemsreferanse, kortdato|Bekreft opplysningene hos forsikringsselskapet og oppbevar helseopplysninger separat.|Forsikring A · ref 42
+Organisere kjøretøydokumenter|Kjøretøynavn, myndighet, registreringsreferanse, gyldighet|Kontroller originalen før fornyelse; en kopi erstatter ikke offisiell registrering.|Bil A · ref 31
+Passkontroll før reisen|Alias, utstederland, passreferanse, utløpsdato|Kontroller originalpass og offisielle innreisekrav; et bilde er ikke et reisedokument.|Reisende A · ref 82
+Førerkortreferanse|Alias, myndighet, førerkortklasse, gyldighet|Bruk det nødvendige offisielle førerkortet; en privat notat bekrefter ikke førerrett.|Fører A · klasse B
+Fornye yrkeslisens|Yrke, utsteder, registreringsreferanse, kontrolldato|Avklar krav og dokumentasjon med utstedende instans.|Lisens A · utsteder B
+Studentkortreferanse|Skole, alias, studentreferanse, gyldighet|Kontroller gjeldende studentstatus før du bruker en rabatt.|Skole A · ref 63
+Bibliotekkortreferanse|Bibliotek, medlemsreferanse, alias, gyldighet|Kontroller kontoen og bruk bibliotekets offisielle kort ved lån.|Bibliotek A · ref 17
+Finn riktig lojalitetskonto|Program, medlemsreferanse, innloggingspost, formål|Bekreft kontoen i kassen; en privat notat beregner eller løser ikke inn poeng.|Program A · ref 91
+Serienummer på husholdningsapparater|Modell, serienummer, kjøpsdato, kvitteringssted|Les typeskiltet og spar kvitteringen; sjekk garantien hos selgeren.|Vaskemaskin A · serie 53
+Visumkontroll før en reise|Reisemål, visumtype, søknadsreferanse, gyldighet|Innreiseregler og lovlig oppholdstid kan avvike fra datoen; kontroller offisielle kilder.|Reise A · ref 14
+Gavekortreferanse|Utsteder, maskert kortnummer, kvittering, angitt dato|Kontroller saldo hos utstederen; skriv ikke hele innløsningskoder eller PIN i offentlige lister.|Butikk A · kort 72
+Referanse til ansattkort|Organisasjon, kortalias, utstedende avdeling, returdato|Følg arbeidsgivers sikkerhetsregler; en kopi gir ikke tilgang.|Organisasjon A · kort 44
+Finn brukernavnet til en konto|Tjeneste, brukernavn eller e-post, innlogging, gjenoppretting|Bruk offisiell kontohjelp og bekreft riktig konto før passordbytte.|Tjeneste A · prosjektkonto
+Kontosjekk før telefonbytte|Viktig tjeneste, innlogging, gjenoppretting, verifiseringsstatus|Kontroller tilgang og sikkerhetskopi før du gir fra deg den gamle telefonen.|E-post A · begge enheter sjekket
+Koble innlogging til riktig tjeneste|Offisielt tjenestenavn, innlogging, alias, offisiell adresse|Noen tjenester bruker Apple eller Google i stedet for eget passord. Kontroller metoden.|Tjeneste A · Logg på med Apple
+Organiser husstandens kontoer|Tjeneste, autorisert kontoeier, innloggingsmetode, ansvar|Følg vilkår og avtal ansvar; lokale poster synkroniseres ikke mellom familiemedlemmer.|Internett A · eier A
+Referanse til bankinnlogging|Bank, kontoalias, offisiell innlogging, offisiell hjelp|Bruk bankens offisielle app; ikke oppgi PIN eller engangskoder i offentlige lister.|Bank A · hverdagskonto
+Koble e-postalias til innlogging|Tjeneste, nøyaktig alias, gjenopprettingspost, formål|Bekreft hvilket alias tjenesten kjenner igjen før du endrer det.|Butikk A · handlealias
+Organisere abonnementskvitteringer|Tjeneste, faktureringspart, kvitteringsreferanse, beløp og intervall|Avstem belastningen mot faktisk kvittering; appen henter ikke fakturaer eller bestrider belastninger.|Tjeneste A · kvittering 42
+Oversikt over løpende tjenester|Tjeneste, betaler, intervall, bekreftet fornyelse|Sammenlign kvitteringer, abonnementslister og kontoutskrifter for å finne manglende eller doble tjenester. Noter betaler og intervall for hver tjeneste.|Lagring A · årlig
+Betaler for familieabonnement|Tjeneste, plan, betalerens alias, fornyelse|Bekreft hvem som administrerer planen og unngå duplikater per familiemedlem.|Musikk A · familie · ansvarlig A
+Kontroller studentabonnement|Tjeneste, plan, statusdato, fornyelse|Kontroller om ny dokumentasjon kreves og hva som skjer når studentstatus opphører.|Tjeneste A · før semesterslutt
+Abonnementer etter kortbytte|Tjeneste, faktureringskanal, neste fornyelse, endringsstatus|Oppdater betaling hos faktureringsparten; ikke oppgi hele kortnummer eller sikkerhetskoder i offentlige skjemaer.|Video A · betaling oppdatert

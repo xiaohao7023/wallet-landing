@@ -1,0 +1,23 @@
+Referens till sjukförsäkringskort|Namn eller alias, försäkringsgivare, medlemsreferens, kortdatum|Kontrollera uppgifterna hos försäkringsgivaren och förvara medicinska uppgifter separat.|Försäkring A · ref 42
+Ordna fordonsdokument|Fordonsnamn, myndighet, registreringsreferens, giltighet|Kontrollera originalet före förnyelse; en kopia ersätter inte registreringsbeviset.|Bil A · ref 31
+Passkontroll före resa|Alias, utfärdandeland, passreferens, utgångsdatum|Kontrollera originalpass och officiella inresekrav; ett foto är inte en resehandling.|Resenär A · ref 82
+Körkortsreferens|Alias, myndighet, körkortsklass, giltighet|Använd det officiella körkort som krävs; en anteckning visar inte körbehörighet.|Förare A · klass B
+Förnya yrkeslicens|Yrke, utfärdare, registreringsreferens, granskningsdatum|Kontrollera kraven och intygen hos utfärdaren.|Licens A · utfärdare B
+Studentkortsreferens|Skola, alias, studentreferens, giltighet|Kontrollera aktuell studentstatus innan du använder en rabatt.|Skola A · ref 63
+Bibliotekskortsreferens|Bibliotek, medlemsreferens, alias, giltighet|Kontrollera kontot och använd bibliotekets officiella kort vid lån.|Bibliotek A · ref 17
+Hitta rätt lojalitetskonto|Programnamn, medlemsreferens, inloggningsmejl, syfte|Bekräfta kontot i kassan; en privat anteckning räknar inte poäng.|Program A · ref 91
+Serienummer för hushållsapparater|Modell, serienummer, inköpsdatum, kvittoplats|Läs märkplåten och spara kvittot; kontrollera garantin hos säljaren.|Tvättmaskin A · serie 53
+Visumkontroll före resa|Destination, visumtyp, ansökningsreferens, giltighet|Inresevillkor och tillåten vistelsetid kan skilja sig från giltigheten; kontrollera officiella källor.|Resa A · ref 14
+Presentkortsreferens|Utfärdare, maskerat kortnummer, kvittoplats, angivet datum|Kontrollera saldo hos utfärdaren; skriv inte fullständiga koder eller PIN-koder i offentliga listor.|Butik A · kort 72
+Referens till passerkort|Organisation, kortalias, utfärdande avdelning, returdatum|Följ arbetsgivarens säkerhetsregler; en kopia ger inte åtkomst.|Organisation A · kort 44
+Hitta användarnamnet för ett konto|Tjänst, användarnamn eller mejl, inloggningssätt, återställningsreferens|Använd officiell kontohjälp och identifiera rätt konto före lösenordsbyte.|Tjänst A · projektkonto
+Konton inför telefonbyte|Viktig tjänst, inloggning, återställning, verifieringsstatus|Kontrollera åtkomst och säkerhetskopior innan du lämnar den gamla telefonen.|E-post A · båda enheter kontrollerade
+Koppla inloggning till rätt tjänst|Officiellt tjänstenamn, inloggningssätt, alias, officiell adress|Vissa tjänster använder Apple eller Google i stället för eget lösenord. Kontrollera metoden.|Tjänst A · Logga in med Apple
+Ordna hushållets konton|Tjänst, behörig kontoinnehavare, inloggning, ansvar|Respektera villkoren och bestäm ansvar; lokala poster synkas inte automatiskt mellan familjemedlemmar.|Internet A · ägare A
+Bankinloggningsreferens|Bank, kontoalias, officiell inloggning, officiell hjälp|Använd bankens officiella app; ange aldrig PIN eller engångskod i offentliga listor.|Bank A · vardagskonto
+Koppla mejlalias till inloggningar|Tjänst, exakt alias, återställningsmejl, syfte|Bekräfta vilket alias tjänsten känner igen innan du byter det.|Butik A · inköpsalias
+Ordna prenumerationskvitton|Tjänst, fakturerare, kvittoreferens, belopp och intervall|Stäm av debiteringen mot det riktiga kvittot; appen hämtar inte fakturor eller bestrider avgifter.|Tjänst A · kvitto 42
+Inventera återkommande tjänster|Tjänst, betalare, intervall, bekräftat förnyelsedatum|Jämför kvitton, prenumerationslistor och kontoutdrag för att hitta saknade eller dubbla tjänster. Anteckna betalare och intervall för varje tjänst.|Lagring A · årsvis
+Betalningsansvarig för familjeprenumeration|Tjänst, plan, betalaralias, förnyelse|Kontrollera vem som administrerar planen och undvik dubbla poster för varje familjemedlem.|Musik A · familj · ansvarig A
+Kontrollera studentprenumeration|Tjänst, plan, kontroll av behörighet, förnyelse|Kontrollera om nytt studentintyg krävs och vad som ändras när behörigheten upphör.|Tjänst A · före terminsslut
+Prenumerationer efter kortbyte|Tjänst, faktureringsväg, nästa förnyelse, verifierad ändring|Ändra betalning hos leverantören; ange inte fullständigt kortnummer eller säkerhetskod i offentliga formulär.|Video A · betalning uppdaterad

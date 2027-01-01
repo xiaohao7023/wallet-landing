@@ -1,0 +1,23 @@
+Sairausvakuutuskortin viitetiedot|Nimi tai alias, vakuuttaja, jäsenviite, kortin päiväys|Tarkista ajantasaiset tiedot vakuuttajalta ja säilytä terveystiedot erillään.|Vakuutus A · viite 42
+Ajoneuvon rekisteriasiakirjat|Ajoneuvon nimi, viranomainen, rekisteriviite, voimassaolo|Tarkista alkuperäinen ennen uusimista; kopio ei korvaa virallista asiakirjaa.|Auto A · viite 31
+Passin tarkistus ennen matkaa|Alias, myöntäjämaa, passiviite, voimassaoloaika|Tarkista alkuperäinen passi ja viralliset maahantuloehdot; kuva ei ole matkustusasiakirja.|Matkustaja A · viite 82
+Ajokortin viitetiedot|Alias, viranomainen, ajokorttiluokka, voimassaolo|Käytä vaadittua virallista korttia; henkilökohtainen muistiinpano ei vahvista ajo-oikeutta.|Kuljettaja A · B-luokka
+Ammattiluvan uusimisen tarkistus|Ammatti, myöntäjä, rekisteriviite, tarkistuspäivä|Varmista uusimisen vaatimukset ja todistukset myöntäjältä.|Lupa A · myöntäjä B
+Opiskelijakortin tiedot|Oppilaitos, alias, opiskelijaviite, voimassaolo|Varmista ajantasainen opiskelijastatus ennen opiskelijaedun käyttöä.|Oppilaitos A · viite 63
+Kirjastokortin viitetiedot|Kirjasto, jäsenviite, alias, voimassaolo|Tarkista tili ja käytä kirjaston hyväksymää virallista korttia.|Kirjasto A · viite 17
+Kanta-asiakastilin viite|Ohjelma, jäsenviite, kirjautumissähköposti, käyttötarkoitus|Varmista oikea tili kassalla; muistiinpano ei laske eikä lunasta pisteitä.|Ohjelma A · viite 91
+Kodinkoneiden sarjanumerot|Malli, sarjanumero, ostopäivä, kuitin sijainti|Lue tyyppikilpi ja säilytä kuitti; tarkista takuuehdot myyjältä.|Pesukone A · sarja 53
+Viisumin tarkistus ennen matkaa|Kohde, viisumityyppi, hakemusviite, voimassaolo|Maahantuloehdot ja sallittu oleskeluaika voivat erota voimassaoloajasta; tarkista viralliset lähteet.|Matka A · viite 14
+Lahjakortin viitetiedot|Myöntäjä, peitetty korttinumero, kuitin sijainti, päivämäärä|Tarkista saldo myöntäjältä; älä lisää koko lunastuskoodia tai PIN-koodia julkiseen listaan.|Kauppa A · kortti 72
+Työntekijäkortin viitetiedot|Organisaatio, kortin alias, myöntävä osasto, palautuspäivä|Noudata työnantajan turvallisuussääntöjä; kopio ei anna kulkuoikeutta.|Organisaatio A · kortti 44
+Tilin käyttäjänimen löytäminen|Palvelu, käyttäjänimi tai sähköposti, kirjautumistapa, palautusviite|Käytä virallista tilitukea ja varmista oikea tili ennen salasanan vaihtoa.|Palvelu A · projektitili
+Tilit ennen puhelimen vaihtoa|Tärkeä palvelu, kirjautumistapa, palautus, vahvistustila|Tarkista käyttöoikeudet ja varmuuskopiot ennen vanhan laitteen luovuttamista.|Sähköposti A · molemmat laitteet tarkistettu
+Yhdistä kirjautuminen oikeaan palveluun|Palvelun virallinen nimi, kirjautumistapa, alias, virallinen osoite|Jotkin palvelut käyttävät Apple- tai Google-kirjautumista erillisen salasanan sijaan. Tarkista tapa.|Palvelu A · Kirjaudu Applella
+Kotitalouden tilien viitteet|Palvelu, valtuutettu tilinhaltija, kirjautuminen, vastuu|Noudata ehtoja ja sovi vastuusta; paikalliset tiedot eivät synkronoidu perheen kesken.|Internet A · omistaja A
+Pankkikirjautumisen viitetiedot|Pankki, tilin alias, virallinen kirjautumistapa, tuki|Käytä pankin virallista sovellusta; älä syötä PIN- tai kertakäyttökoodeja julkisiin listoihin.|Pankki A · käyttötili
+Sähköpostialiaksen yhdistäminen tiliin|Palvelu, tarkka alias, palautussähköposti, käyttötarkoitus|Varmista palvelun tunnistama alias ennen muuttamista.|Kauppa A · ostosalias
+Tilauskuittien järjestäminen|Palvelu, laskuttaja, kuittiviite, määrä ja laskutusväli|Vertaa veloitusta todelliseen kuittiin; sovellus ei hae laskuja tai riitauta maksuja.|Palvelu A · kuitti 42
+Toistuvien palvelujen luettelo|Palvelu, maksaja, laskutusväli, vahvistettu uusiminen|Vertaa kuitteja, tilauslistoja ja tilitapahtumien kuvauksia, jotta löydät unohtuneet tai päällekkäiset palvelut. Merkitse maksaja ja laskutusväli kullekin palvelulle.|Tallennus A · vuosittain
+Perhetilauksen maksaja|Palvelu, tilaus, maksajan alias, uusiminen|Varmista, kuka hallinnoi tilausta, ja vältä samasta tilauksesta tehtyjä kopioita per jäsen.|Musiikki A · perhetilaus
+Opiskelijatilauksen tarkistus|Palvelu, tilaus, kelpoisuustarkistus, uusiminen|Tarkista uusi todistusvaatimus ja hinnan muutos opiskelijastatuksen päättyessä.|Palvelu A · ennen lukukauden loppua
+Tilaukset maksukortin vaihdon jälkeen|Palvelu, laskutuskanava, seuraava uusiminen, muutoksen tila|Päivitä maksutapa laskuttajalla; älä syötä koko korttinumeroa tai turvakoodia julkiseen lomakkeeseen.|Video A · maksu päivitetty

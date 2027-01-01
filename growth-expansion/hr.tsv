@@ -1,0 +1,23 @@
+Podaci kartice zdravstvenog osiguranja|Ime ili nadimak, osiguravatelj, referenca člana, datum kartice|Aktualne podatke provjerite kod osiguravatelja, a medicinske podatke čuvajte odvojeno.|Osiguranje A · ref. 42
+Organizacija dokumenata vozila|Naziv vozila, tijelo, registracijska referenca, valjanost|Prije obnove provjerite original; kopija ne zamjenjuje službeni dokument.|Auto A · ref. 31
+Provjera putovnice prije putovanja|Nadimak, država izdavanja, referenca, rok valjanosti|Provjerite originalnu putovnicu i službene uvjete ulaska; fotografija nije putna isprava.|Putnik A · ref. 82
+Referenca vozačke dozvole|Nadimak, tijelo, kategorija, valjanost|Koristite traženu službenu dozvolu; privatna bilješka ne potvrđuje pravo vožnje.|Vozač A · B kategorija
+Obnova stručne licence|Zanimanje, izdavatelj, registracijska referenca, datum provjere|Uvjet obnove i dokaze provjerite kod izdavatelja.|Licenca A · tijelo B
+Organizacija studentske iskaznice|Škola, nadimak, studentska referenca, valjanost|Prije popusta provjerite aktualni studentski status.|Škola A · ref. 63
+Referenca knjižnične iskaznice|Knjižnica, članska referenca, nadimak, valjanost|Provjerite račun i pri posudbi koristite službenu iskaznicu knjižnice.|Knjižnica A · ref. 17
+Referenca računa vjernosti|Program, članska referenca, e-pošta za prijavu, svrha|Potvrdite račun na blagajni; bilješka ne obračunava ni ne troši bodove.|Program A · ref. 91
+Serijski brojevi kućanskih uređaja|Model, serijski broj, datum kupnje, mjesto računa|Pročitajte oznaku i čuvajte račun; jamstvo provjerite kod prodavatelja.|Perilica A · serija 53
+Provjera vize prije putovanja|Odredište, vrsta vize, referenca zahtjeva, valjanost|Uvjeti ulaska i trajanje boravka mogu se razlikovati od datuma; provjerite službene izvore.|Putovanje A · ref. 14
+Referenca darovne kartice|Izdavatelj, maskirani broj, račun, datum|Stanje provjerite kod izdavatelja; ne unosite cijele kodove ili PIN u javne popise.|Trgovina A · kartica 72
+Referenca zaposleničke iskaznice|Organizacija, nadimak iskaznice, odjel, datum povrata|Slijedite sigurnosna pravila poslodavca; kopija ne daje pravo pristupa.|Organizacija A · kartica 44
+Pronađite korisničko ime računa|Usluga, korisničko ime ili e-pošta, prijava, referenca oporavka|Koristite službenu pomoć i potvrdite pravi račun prije promjene lozinke.|Usluga A · projektni račun
+Računi prije promjene telefona|Važna usluga, prijava, oporavak, status provjere|Provjerite pristup i sigurnosne kopije prije predaje starog uređaja.|Pošta A · oba uređaja provjerena
+Povežite prijavu s pravom uslugom|Službeni naziv, način prijave, nadimak, službena adresa|Neke usluge koriste Apple ili Google umjesto zasebne lozinke. Provjerite metodu.|Usluga A · prijava Apple
+Organiziranje kućnih računa|Usluga, ovlašteni vlasnik, prijava, odgovornost|Poštujte uvjete i dogovorite odgovornost; lokalni zapisi ne sinkroniziraju se među članovima obitelji.|Internet A · vlasnik A
+Referenca bankovne prijave|Banka, nadimak računa, službena prijava, podrška|Koristite službenu aplikaciju banke, ne unosite PIN ni jednokratne kodove u javne popise.|Banka A · svakodnevni račun
+Povezivanje pseudonima e-pošte s prijavom|Usluga, točan pseudonim, e-pošta za oporavak, svrha|Prije promjene provjerite koji pseudonim usluga prepoznaje.|Trgovina A · pseudonim za kupnje
+Organiziranje računa pretplata|Usluga, naplatitelj, referenca računa, iznos i interval|Usporedite terećenje sa stvarnim računom; aplikacija ne preuzima račune niti osporava naplate.|Usluga A · račun 42
+Popis ponavljajućih usluga|Usluga, platitelj, interval, potvrđena obnova|Usporedite račune, popise pretplata i opise bankovnih transakcija kako biste pronašli izostavljene ili dvostruke usluge. Za svaku zabilježite platitelja i interval.|Pohrana A · godišnje
+Platitelj obiteljske pretplate|Usluga, paket, nadimak platitelja, obnova|Provjerite tko upravlja paketom i ne duplicirajte pretplatu za svakog člana.|Glazba A · obitelj
+Provjera studentske pretplate|Usluga, paket, datum provjere statusa, obnova|Provjerite treba li novi dokaz i što se mijenja istekom studentskog statusa.|Usluga A · prije kraja semestra
+Pretplate nakon promjene kartice|Usluga, kanal naplate, sljedeća obnova, status promjene|Ažurirajte plaćanje kod naplatitelja; u javne obrasce ne unosite cijeli broj kartice ni sigurnosni kod.|Video A · plaćanje ažurirano

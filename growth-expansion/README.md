@@ -1,0 +1,4 @@
+# Wallet guide expansion, 2027-01-01
+23 independent tasks, each written with specific needed fields, source verification/action and illustrative examples in all 23 current guide languages. No personal inputs or private data are collected by these documents. App capabilities are accurately separated from the user's manual checklist.
+Rebuild from repository root: python3 growth-expansion/compile.py && python3 build.py
+The existing generator rewrites inconsequential repeated blank lines in twelve unchanged prior feature pages; those unrelated files are deliberately omitted from publication. This has no rendering impact. All original sitemap URLs and prior guide content are preserved. New guides are discoverable via local guide indexes and reciprocal language alternates. The public blog preserves its pre-existing links and adds English guide links rather than repeating 529 links in one page. A new sitemap URL is not a claim of search-engine indexing.

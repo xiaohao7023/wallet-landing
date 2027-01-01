@@ -1,0 +1,23 @@
+Údaje průkazu zdravotního pojištění|Jméno nebo alias, pojišťovna, reference člena, datum karty|Ověř aktuální údaje u pojišťovny a zdravotní informace uchovávej odděleně.|Pojištění A · ref 42
+Doklady k registraci vozidla|Název vozidla, úřad, referenční číslo, platnost|Před obnovením zkontroluj originál; kopie nenahrazuje oficiální registraci.|Auto A · ref 31
+Kontrola pasu před cestou|Alias, země vydání, reference pasu, platnost|Zkontroluj originál a oficiální podmínky vstupu; fotografie není cestovní doklad.|Cestující A · ref 82
+Údaje řidičského průkazu|Alias, úřad, skupina oprávnění, platnost|Použij požadovaný oficiální průkaz; soukromá poznámka nepotvrzuje oprávnění řídit.|Řidič A · skupina B
+Obnovení profesní licence|Povolání, vydávající instituce, reference, datum kontroly|Ověř požadavky a podklady přímo u vydávající instituce.|Licence A · instituce B
+Údaje studentského průkazu|Škola, alias, reference studenta, platnost|Před využitím slevy ověř aktuální status studenta.|Škola A · ref 63
+Reference čtenářského průkazu|Knihovna, reference člena, alias, platnost|Ověř účet a pro výpůjčky používej oficiální průkaz knihovny.|Knihovna A · ref 17
+Najít účet věrnostního programu|Program, reference člena, přihlašovací e-mail, účel|U pokladny potvrď správný účet; poznámka nepočítá ani neuplatňuje body.|Program A · ref 91
+Sériová čísla domácích spotřebičů|Model, sériové číslo, datum nákupu, umístění dokladu|Přečti výrobní štítek a uchovej doklad; podmínky záruky ověř u prodejce.|Pračka A · série 53
+Kontrola víza před cestou|Cíl, druh víza, reference žádosti, platnost|Podmínky vstupu a povolená délka pobytu se mohou lišit od platnosti; ověř úřední zdroje.|Cesta A · ref 14
+Reference dárkové karty|Vydavatel, zakryté číslo, doklad, uvedené datum|Zůstatek ověř u vydavatele; do veřejného seznamu nepiš úplný kód ani PIN.|Obchod A · karta 72
+Údaje zaměstnaneckého průkazu|Organizace, alias průkazu, vydávající oddělení, datum vrácení|Dodržuj bezpečnostní pravidla zaměstnavatele; kopie nenahrazuje přístupový průkaz.|Organizace A · průkaz 44
+Najít uživatelské jméno účtu|Služba, uživatelské jméno nebo e-mail, metoda přihlášení, obnova|Použij oficiální pomoc a před změnou hesla potvrď správný účet.|Služba A · projektový účet
+Účty před výměnou telefonu|Důležitá služba, přihlášení, obnova, stav ověření|Před předáním starého telefonu ověř přístup a zálohy na novém.|Pošta A · obě zařízení ověřena
+Přiřadit přihlášení ke správné službě|Oficiální název, metoda přihlášení, alias účtu, oficiální adresa|Některé služby používají Apple nebo Google místo vlastního hesla. Nejprve ověř metodu.|Služba A · přihlášení Apple
+Účty domácnosti|Služba, oprávněný vlastník, přihlášení, odpovědnost|Dodržuj podmínky a dohodni odpovědnost; místní záznamy se mezi členy rodiny nesynchronizují.|Internet A · vlastník A
+Údaje k bankovnímu přihlášení|Banka, alias účtu, oficiální přihlášení, podpora|Používej oficiální aplikaci banky a veřejně nezadávej PIN ani jednorázové kódy.|Banka A · běžný účet
+Přiřadit e-mailový alias k účtu|Služba, přesný alias, obnovovací schránka, účel|Před změnou ověř, který alias služba rozpoznává.|Obchod A · nákupní alias
+Uspořádat doklady o předplatném|Služba, fakturující subjekt, reference dokladu, částka a interval|Porovnej platbu se skutečným dokladem; aplikace nestahuje faktury ani nereklamuje platby.|Služba A · doklad 42
+Seznam opakovaných služeb|Služba, plátce, interval, ověřené obnovení|Porovnej doklady, seznamy předplatných a popisy plateb, abys našel chybějící nebo duplicitní služby. U každé zaznamenej plátce a interval.|Úložiště A · ročně
+Plátce rodinného předplatného|Služba, tarif, alias plátce, obnovení|Ověř správce tarifu a nevytvářej duplicitní záznam pro každého člena.|Hudba A · rodina
+Kontrola studentského předplatného|Služba, tarif, datum ověření statusu, obnovení|Ověř, zda je třeba nový doklad a co nastane po skončení statusu.|Služba A · před koncem semestru
+Předplatná po výměně platební karty|Služba, platební kanál, další obnovení, potvrzení změny|Změň platbu u poskytovatele; do veřejných formulářů nezadávej celé číslo karty ani bezpečnostní kód.|Video A · platba změněna
